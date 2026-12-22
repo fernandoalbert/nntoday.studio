@@ -1,0 +1,413 @@
+/**
+ * Mesin berita dunia NN Today.
+ * Mengambil judul + ringkasan dari RSS resmi, lalu membuat dunia.html.
+ * Tidak menyalin isi penuh artikel: pembaca diarahkan ke sumber aslinya.
+ *
+ * Jalankan manual: node scripts/fetch-news.mjs
+ * Otomatis: .github/workflows/berita-harian.yml (setiap hari)
+ */
+import { mkdir, readFile, writeFile } from "node:fs/promises";
+import { dirname, resolve } from "node:path";
+import { fileURLToPath } from "node:url";
+
+const root = resolve(dirname(fileURLToPath(import.meta.url)), "..");
+const MAX_ITEMS = 30;
+const MAX_PER_SOURCE = 4;
+const SUMMARY_LIMIT = 260;
+
+const FEEDS = [
+  { source: "BBC World", url: "https://feeds.bbci.co.uk/news/world/rss.xml", home: "https://www.bbc.com/news/world", lang: "EN", art: "dunia" },
+  { source: "Al Jazeera", url: "https://www.aljazeera.com/xml/rss/all.xml", home: "https://www.aljazeera.com", lang: "EN", art: "dunia" },
+  { source: "The Guardian", url: "https://www.theguardian.com/world/rss", home: "https://www.theguardian.com/world", lang: "EN", art: "dunia" },
+  { source: "NPR", url: "https://feeds.npr.org/1004/rss.xml", home: "https://www.npr.org", lang: "EN", art: "dunia" },
+  { source: "The New York Times", url: "https://rss.nytimes.com/services/xml/rss/nyt/World.xml", home: "https://www.nytimes.com/section/world", lang: "EN", art: "dunia" },
+  { source: "BBC Indonesia", url: "https://feeds.bbci.co.uk/indonesia/rss.xml", home: "https://www.bbc.com/indonesia", lang: "ID", art: "nasional" },
+  { source: "Tempo", url: "https://rss.tempo.co/nasional", home: "https://www.tempo.co", lang: "ID", art: "nasional" },
+  { source: "CNN Indonesia", url: "https://www.cnnindonesia.com/rss", home: "https://www.cnnindonesia.com", lang: "ID", art: "nasional" },
+];
+
+const namedEntities = {
+  amp: "&", lt: "<", gt: ">", quot: '"', apos: "'", nbsp: " ",
+  ndash: "\u2013", mdash: "\u2014", hellip: "\u2026",
+  lsquo: "\u2018", rsquo: "\u2019", ldquo: "\u201c", rdquo: "\u201d",
+};
+
+function decodeEntities(value) {
+  return String(value)
+    .replace(/&#x([0-9a-f]+);/gi, (_, hex) => String.fromCodePoint(parseInt(hex, 16)))
+    .replace(/&#(\d+);/g, (_, dec) => String.fromCodePoint(parseInt(dec, 10)))
+    .replace(/&([a-z]+);/gi, (match, name) => namedEntities[name.toLowerCase()] ?? match);
+}
+
+function clean(raw) {
+  if (!raw) {
+    return "";
+  }
+  const text = String(raw)
+    .replace(/<!\[CDATA\[([\s\S]*?)\]\]>/g, "$1")
+    .replace(/<script[\s\S]*?<\/script>/gi, " ")
+    .replace(/<style[\s\S]*?<\/style>/gi, " ")
+    .replace(/<[^>]+>/g, " ");
+  return decodeEntities(text).replace(/\s+/g, " ").trim();
+}
+
+function tag(block, name) {
+  const escaped = name.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+  const match = block.match(new RegExp(`<${escaped}(?:\\s[^>]*)?>([\\s\\S]*?)</${escaped}>`, "i"));
+  return match ? match[1] : "";
+}
+
+function itemLink(block) {
+  const plain = clean(tag(block, "link"));
+  if (plain) {
+    return plain;
+  }
+  const href = block.match(/<link[^>]*href="([^"]+)"[^>]*>/i);
+  return href ? decodeEntities(href[1]).trim() : "";
+}
+
+function safeUrl(value) {
+  try {
+    const url = new URL(value);
+    return url.protocol === "http:" || url.protocol === "https:" ? url.toString() : "";
+  } catch {
+    return "";
+  }
+}
+
+function truncate(value, limit) {
+  if (value.length <= limit) {
+    return value;
+  }
+  const cut = value.slice(0, limit);
+  const space = cut.lastIndexOf(" ");
+  return `${cut.slice(0, space > 120 ? space : limit).trim()}\u2026`;
+}
+
+function escapeHtml(value) {
+  return String(value)
+    .replace(/&/g, "&amp;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;");
+}
+
+function normalizeTitle(value) {
+  return value.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^a-z0-9]/g, "").slice(0, 90);
+}
+
+function parseFeed(xml, feed) {
+  const items = [];
+  let blocks = [...xml.matchAll(/<item\b[\s\S]*?<\/item>/gi)].map((match) => match[0]);
+  if (blocks.length === 0) {
+    blocks = [...xml.matchAll(/<entry\b[\s\S]*?<\/entry>/gi)].map((match) => match[0]);
+  }
+  for (const block of blocks) {
+    const title = clean(tag(block, "title"));
+    const link = safeUrl(itemLink(block));
+    if (!title || !link) {
+      continue;
+    }
+    const rawSummary = tag(block, "description") || tag(block, "summary") || tag(block, "content:encoded");
+    const summary = truncate(clean(rawSummary), SUMMARY_LIMIT);
+    const rawDate = clean(tag(block, "pubDate")) || clean(tag(block, "published")) || clean(tag(block, "updated")) || clean(tag(block, "dc:date"));
+    const date = rawDate ? new Date(rawDate) : null;
+    const timestamp = date && !Number.isNaN(date.getTime()) ? date.getTime() : 0;
+    items.push({
+      title,
+      link,
+      summary,
+      source: feed.source,
+      sourceHome: feed.home,
+      lang: feed.lang,
+      art: feed.art,
+      publishedAt: timestamp ? new Date(timestamp).toISOString() : "",
+      timestamp,
+    });
+  }
+  return items;
+}
+
+async function fetchFeed(feed) {
+  try {
+    const response = await fetch(feed.url, {
+      headers: { "user-agent": "NNTodayBot/1.0 (+https://nntoday.studio)", accept: "application/rss+xml, application/xml, text/xml" },
+      signal: AbortSignal.timeout(15000),
+    });
+    if (!response.ok) {
+      console.warn(`[lewati] ${feed.source}: HTTP ${response.status}`);
+      return [];
+    }
+    const xml = await response.text();
+    const items = parseFeed(xml, feed);
+    console.log(`[ok] ${feed.source}: ${items.length} item`);
+    return items;
+  } catch (error) {
+    console.warn(`[lewati] ${feed.source}: ${error.message}`);
+    return [];
+  }
+}
+
+const dateFormatter = new Intl.DateTimeFormat("id-ID", {
+  day: "numeric", month: "short", year: "numeric", hour: "2-digit", minute: "2-digit", timeZone: "Asia/Jakarta",
+});
+
+function formatDate(iso) {
+  if (!iso) {
+    return "Baru diperbarui";
+  }
+  return `${dateFormatter.format(new Date(iso))} WIB`;
+}
+
+const shortFormatter = new Intl.DateTimeFormat("id-ID", { day: "numeric", month: "short", timeZone: "Asia/Jakarta" });
+
+function formatShortDate(iso) {
+  return iso ? shortFormatter.format(new Date(iso)) : "Terkini";
+}
+
+const collected = (await Promise.all(FEEDS.map(fetchFeed))).flat();
+const seen = new Set();
+const perSource = new Map();
+const items = [];
+
+for (const item of collected.sort((a, b) => b.timestamp - a.timestamp)) {
+  const key = normalizeTitle(item.title);
+  if (!key || seen.has(key)) {
+    continue;
+  }
+  const count = perSource.get(item.source) || 0;
+  if (count >= MAX_PER_SOURCE) {
+    continue;
+  }
+  seen.add(key);
+  perSource.set(item.source, count + 1);
+  items.push(item);
+  if (items.length >= MAX_ITEMS) {
+    break;
+  }
+}
+
+const updatedAt = new Date().toISOString();
+const updatedLabel = `${dateFormatter.format(new Date(updatedAt))} WIB`;
+const sources = [...new Set(items.map((item) => item.source))];
+
+const cards = items.map((item) => `
+        <article class="feed-card">
+          <div class="feed-top">
+            <img class="feed-thumb" src="assets/img/${item.art}.svg" alt="" width="44" height="44" loading="lazy">
+            <span class="source-badge">${escapeHtml(item.source)}</span>
+            <span class="lang-chip">${escapeHtml(item.lang)}</span>
+            <time class="feed-time" datetime="${escapeHtml(item.publishedAt)}">${escapeHtml(formatDate(item.publishedAt))}</time>
+          </div>
+          <h3><a href="${escapeHtml(item.link)}" target="_blank" rel="noopener noreferrer nofollow">${escapeHtml(item.title)}</a></h3>
+          ${item.summary ? `<p>${escapeHtml(item.summary)}</p>` : ""}
+          <a class="feed-link" href="${escapeHtml(item.link)}" target="_blank" rel="noopener noreferrer nofollow">Baca di ${escapeHtml(item.source)}
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M7 17 17 7M9 7h8v8"/></svg>
+          </a>
+        </article>`).join("\n");
+
+const sourceLinks = sources.map((source) => {
+  const feed = FEEDS.find((entry) => entry.source === source);
+  return `<a href="${escapeHtml(feed?.home || "#")}" target="_blank" rel="noopener noreferrer nofollow">${escapeHtml(source)}</a>`;
+}).join(" \u00b7 ");
+
+const homePicks = [];
+const homeSources = new Set();
+for (const item of items) {
+  if (!homeSources.has(item.source)) {
+    homePicks.push(item);
+    homeSources.add(item.source);
+  }
+  if (homePicks.length === 3) {
+    break;
+  }
+}
+
+const homeRows = homePicks.map((item) => `
+              <article class="row">
+                <a class="thumb" href="${escapeHtml(item.link)}" target="_blank" rel="noopener noreferrer nofollow" tabindex="-1" aria-hidden="true">
+                  <img src="assets/img/${item.art}.svg" alt="" width="92" height="72" loading="lazy">
+                </a>
+                <div>
+                  <span class="kicker">${escapeHtml(item.source)}</span>
+                  <h3><a href="${escapeHtml(item.link)}" target="_blank" rel="noopener noreferrer nofollow">${escapeHtml(item.title)}</a></h3>
+                  <div class="meta"><span>${escapeHtml(formatShortDate(item.publishedAt))}</span><span class="sep"></span><span>${escapeHtml(item.lang)}</span></div>
+                </div>
+              </article>`).join("\n");
+
+const page = `<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dunia - NN Today</title>
+  <meta name="description" content="Berita dunia terkini dari berbagai penjuru: politik, ekonomi, teknologi, dan kehidupan, dirangkum dengan tautan ke sumber aslinya.">
+  <meta property="og:title" content="Dunia - NN Today">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23c62828'/%3E%3Ctext x='32' y='42' font-family='Georgia,serif' font-size='26' font-weight='bold' fill='white' text-anchor='middle'%3ENN%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-base="">
+  <a class="skip" href="#konten">Lewati ke konten</a>
+
+  <div class="topbar">
+    <div class="wrap topbar-in">
+      <div class="topbar-left">
+        <span class="live"><i></i> Live</span><span class="dot"></span>
+        <span>${escapeHtml(updatedLabel)}</span><span class="dot"></span><span>Jakarta, Indonesia</span>
+      </div>
+      <div class="topbar-right">
+        <a href="tentang.html">Tentang</a><a href="kontak.html">Kontak</a>
+        <a href="mailto:fernandodamanik968@gmail.com?subject=Tips%20untuk%20NN%20Today">Kirim Tips</a>
+      </div>
+    </div>
+  </div>
+
+  <header class="masthead">
+    <div class="wrap masthead-in">
+      <button class="nav-toggle" aria-label="Buka menu" aria-expanded="false" aria-controls="mainnav">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+      <a class="brand" href="index.html" aria-label="NN Today - Beranda">
+        <span class="brand-mark">NN</span>
+        <span class="brand-text"><strong>NN Today</strong><small>Kabar hari ini, jernih</small></span>
+      </a>
+      <div class="masthead-actions">
+        <form class="search" role="search" data-search-form>
+          <label class="sr-only" for="q">Cari berita</label>
+          <input id="q" type="search" name="q" placeholder="Cari berita...">
+          <button type="submit" aria-label="Cari"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></button>
+        </form>
+        <a class="btn-sub" href="index.html#newsletter">Berlangganan</a>
+      </div>
+    </div>
+    <nav class="mainnav" id="mainnav" aria-label="Navigasi utama">
+      <div class="wrap mainnav-in">
+        <a href="index.html">Beranda</a>
+        <a href="dunia.html" class="active">Dunia</a>
+        <a href="kategori.html?kategori=nasional">Nasional</a>
+        <a href="kategori.html?kategori=bisnis">Bisnis</a>
+        <a href="kategori.html?kategori=teknologi">Teknologi</a>
+        <a href="kategori.html?kategori=olahraga">Olahraga</a>
+        <a href="kategori.html?kategori=hiburan">Hiburan</a>
+        <a href="kategori.html?kategori=gaya">Gaya Hidup</a>
+        <span class="nav-spacer"></span>
+        <a href="kontak.html" class="nav-cta">Hubungi Redaksi</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="konten" class="page">
+    <div class="wrap">
+      <header class="world-hero">
+        <img src="assets/img/dunia.svg" alt="Ilustrasi dunia">
+        <div class="world-hero-text">
+          <span class="kicker">Dunia</span>
+          <h1>Berita dari semua penjuru dunia.</h1>
+          <p>Judul dan ringkasan terbaru dari media internasional dan Indonesia, diperbarui otomatis setiap hari. Klik berita untuk membaca di sumber aslinya.</p>
+          <div class="meta">
+            <strong>Diperbarui ${escapeHtml(updatedLabel)}</strong><span class="sep"></span>
+            <span>${items.length} berita</span><span class="sep"></span>
+            <span>${sources.length} sumber</span>
+          </div>
+        </div>
+      </header>
+
+      <div class="sec-head" style="margin-top:38px;">
+        <h2 class="sec-title">Terkini dari dunia</h2>
+        <a class="sec-more" href="kategori.html">Arsip portal
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+      </div>
+
+      <div class="news-feed">
+${cards}
+      </div>
+
+      <div class="feed-note">
+        <p><strong>Tentang halaman ini.</strong> NN Today menampilkan judul dan ringkasan singkat dengan atribusi. Hak cipta isi berita tetap milik masing-masing penerbit; tautan mengarah ke situs aslinya.</p>
+        <p><strong>Sumber:</strong> ${sourceLinks}</p>
+        <p>Halaman ini dibuat otomatis oleh <code>scripts/fetch-news.mjs</code> setiap hari.</p>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div>
+          <a class="brand" href="index.html"><span class="brand-mark">NN</span><span class="brand-text"><strong>NN Today</strong><small>Kabar hari ini, jernih</small></span></a>
+          <p>Portal media online yang menyajikan berita dan cerita pilihan: nasional, bisnis, teknologi, olahraga, hiburan, dan gaya hidup.</p>
+        </div>
+        <div>
+          <h4>Rubrik</h4>
+          <ul>
+            <li><a href="kategori.html?kategori=nasional">Nasional</a></li>
+            <li><a href="kategori.html?kategori=bisnis">Bisnis</a></li>
+            <li><a href="kategori.html?kategori=teknologi">Teknologi</a></li>
+            <li><a href="kategori.html?kategori=olahraga">Olahraga</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Lainnya</h4>
+          <ul>
+            <li><a href="kategori.html?kategori=hiburan">Hiburan</a></li>
+            <li><a href="kategori.html?kategori=gaya">Gaya Hidup</a></li>
+            <li><a href="dunia.html">Dunia</a></li>
+            <li><a href="kategori.html">Semua Berita</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Redaksi</h4>
+          <ul>
+            <li><a href="tentang.html">Tentang Kami</a></li>
+            <li><a href="kontak.html">Kontak</a></li>
+            <li><a href="mailto:fernandodamanik968@gmail.com?subject=Tips%20untuk%20NN%20Today">Kirim Tips</a></li>
+            <li><a href="mailto:fernandodamanik968@gmail.com?subject=Kerja%20sama%20dengan%20NN%20Today">Kerja Sama</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; <span data-year>2026</span> NN Today. Semua hak dilindungi.</span>
+        <nav aria-label="Tautan footer"><a href="tentang.html">Tentang</a><a href="kontak.html">Kontak</a><a href="#konten">Kembali ke atas</a></nav>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/app.js"></script>
+</body>
+</html>
+`;
+
+await mkdir(resolve(root, "data"), { recursive: true });
+await writeFile(resolve(root, "data", "berita.json"), JSON.stringify({
+  updatedAt,
+  sources: FEEDS.map(({ source, home, lang }) => ({ source, home, lang })),
+  items: items.map(({ timestamp, ...item }) => item),
+}, null, 2) + "\n", "utf8");
+await writeFile(resolve(root, "dunia.html"), page, "utf8");
+
+// Perbarui blok "Dari Dunia" di beranda bila penandanya tersedia.
+try {
+  const indexPath = resolve(root, "index.html");
+  let indexHtml = await readFile(indexPath, "utf8");
+  const start = "<!-- BERITA-DUNIA:START -->";
+  const end = "<!-- BERITA-DUNIA:END -->";
+  const startAt = indexHtml.indexOf(start);
+  const endAt = indexHtml.indexOf(end);
+  if (startAt !== -1 && endAt > startAt) {
+    indexHtml = indexHtml.slice(0, startAt + start.length) + "\n" + homeRows + "\n              " + indexHtml.slice(endAt);
+    await writeFile(indexPath, indexHtml, "utf8");
+    console.log("Beranda diperbarui dengan 3 berita dunia terbaru.");
+  }
+} catch (error) {
+  console.warn(`[lewati] beranda: ${error.message}`);
+}
+
+console.log(`\nSelesai: ${items.length} berita dari ${sources.length} sumber -> dunia.html`);
+if (items.length === 0) {
+  process.exitCode = 1;
+}

@@ -1,0 +1,327 @@
+{
+  "updatedAt": "2026-12-22T13:23:07.574Z",
+  "sources": [
+    {
+      "source": "BBC World",
+      "home": "https://www.bbc.com/news/world",
+      "lang": "EN"
+    },
+    {
+      "source": "Al Jazeera",
+      "home": "https://www.aljazeera.com",
+      "lang": "EN"
+    },
+    {
+      "source": "The Guardian",
+      "home": "https://www.theguardian.com/world",
+      "lang": "EN"
+    },
+    {
+      "source": "NPR",
+      "home": "https://www.npr.org",
+      "lang": "EN"
+    },
+    {
+      "source": "The New York Times",
+      "home": "https://www.nytimes.com/section/world",
+      "lang": "EN"
+    },
+    {
+      "source": "BBC Indonesia",
+      "home": "https://www.bbc.com/indonesia",
+      "lang": "ID"
+    },
+    {
+      "source": "Tempo",
+      "home": "https://www.tempo.co",
+      "lang": "ID"
+    },
+    {
+      "source": "CNN Indonesia",
+      "home": "https://www.cnnindonesia.com",
+      "lang": "ID"
+    }
+  ],
+  "items": [
+    {
+      "title": "H-4 Natal, ASDP Catat Penumpang ke Sumatra 162 Ribu Orang",
+      "link": "https://www.cnnindonesia.com/ekonomi/20261222195908-92-1442028/h-4-natal-asdp-catat-penumpang-ke-sumatra-162-ribu-orang",
+      "summary": "ASDP mencatat jumlah kumulatif penumpang yang menyeberang dari Jawa menuju Sumatra mencapai 162.591 orang selama periode H-7 hingga H-4 Natal 2026.",
+      "source": "CNN Indonesia",
+      "sourceHome": "https://www.cnnindonesia.com",
+      "lang": "ID",
+      "art": "nasional",
+      "publishedAt": "2026-12-22T13:20:04.000Z"
+    },
+    {
+      "title": "Macron Usul Pasukan Multinasional Jaga Perbatasan Lebanon Selatan",
+      "link": "https://www.cnnindonesia.com/internasional/20261222120628-134-1441754/macron-usul-pasukan-multinasional-jaga-perbatasan-lebanon-selatan",
+      "summary": "Presiden Prancis Emmanuel Macron menyerukan pengerahan pasukan multinasional baru untuk menjaga keamanan Lebanon selatan.",
+      "source": "CNN Indonesia",
+      "sourceHome": "https://www.cnnindonesia.com",
+      "lang": "ID",
+      "art": "nasional",
+      "publishedAt": "2026-12-22T13:15:10.000Z"
+    },
+    {
+      "title": "VIDEO: Presiden Prabowo Ucapkan Terima Kasih Kepada Kapolri Suyudi",
+      "link": "https://www.cnnindonesia.com/tv/20261222194758-400-1442013/video-presiden-prabowo-ucapkan-terima-kasih-kepada-kapolri-suyudi",
+      "summary": "Presiden Prabowo Subianto kembali mengucapkan rasa terima kasihnya mewakili Rakyat Indonesia kepada Kapolri Jenderal Suyudi atas terungkapnya kasus penyadapan.",
+      "source": "CNN Indonesia",
+      "sourceHome": "https://www.cnnindonesia.com",
+      "lang": "ID",
+      "art": "nasional",
+      "publishedAt": "2026-12-22T13:15:03.000Z"
+    },
+    {
+      "title": "North Korean leader Kim calls for further expansion of nuclear forces in 2027",
+      "link": "https://www.npr.org/2026/12/22/g-s1-160808/north-korean-leader-kim-calls-for-further-expansion-of-nuclear-forces-in-2027",
+      "summary": "The year-end party meeting follows an active year of North Korean military demonstrations including tests of intermediate-range missiles designed to overwhelm missile defenses in South Korea and Japan.<br><br>",
+      "source": "NPR",
+      "sourceHome": "https://www.npr.org",
+      "lang": "EN",
+      "art": "dunia",
+      "publishedAt": "2026-12-22T13:13:23.000Z"
+    },
+    {
+      "title": "Pertamina Peringati Satu Abad Panas Bumi RI, Warisan Energi Masa Depan",
+      "link": "https://www.cnnindonesia.com/ekonomi/20261222195624-85-1442017/pertamina-peringati-satu-abad-panas-bumi-ri-warisan-energi-masa-depan",
+      "summary": "Pertamina merayakan 100 tahun panas bumi Indonesia di Kamojang. Acara ini menekankan pentingnya energi bersih dan kolaborasi untuk masa depan.",
+      "source": "CNN Indonesia",
+      "sourceHome": "https://www.cnnindonesia.com",
+      "lang": "ID",
+      "art": "nasional",
+      "publishedAt": "2026-12-22T13:13:02.000Z"
+    },
+    {
+      "title": "Australia says criminal groups, not state actors, are behind a wave of cyberattacks",
+      "link": "https://www.npr.org/2026/12/22/g-s1-160806/australia-says-criminal-groups-not-state-actors-are-behind-a-wave-of-cyberattacks",
+      "summary": "Officials believe the hackers seek financial gain, not widespread disruption.",
+      "source": "NPR",
+      "sourceHome": "https://www.npr.org",
+      "lang": "EN",
+      "art": "dunia",
+      "publishedAt": "2026-12-22T13:10:33.000Z"
+    },
+    {
+      "title": "Burnham confirms he wants new second chamber to be elected by regional list system – UK politics live",
+      "link": "https://www.theguardian.com/politics/live/2026/dec/22/energy-support-poorer-households-andy-burnham-labour-kemi-badenoch-conservatives-uk-politics-latest-news",
+      "summary": "<p>Prime minister gives details on how a senate of the nations and regions, his planned replacement for the House of Lords, would work</p><p><strong>Andy Burnham</strong> has suggested that the government may tighten the law to stop anyone thinking that…",
+      "source": "The Guardian",
+      "sourceHome": "https://www.theguardian.com/world",
+      "lang": "EN",
+      "art": "dunia",
+      "publishedAt": "2026-12-22T13:09:55.000Z"
+    },
+    {
+      "title": "Judge Issues Arrest Warrants Over 2020 Beirut Port Explosion",
+      "link": "https://www.nytimes.com/2026/12/22/world/middleeast/lebanon-beirut-port-explosion-2020-arrest-warrants.html",
+      "summary": "The decision, years after an explosion that killed over 200 people, came despite sustained political pressure that has threatened to delay the investigation.",
+      "source": "The New York Times",
+      "sourceHome": "https://www.nytimes.com/section/world",
+      "lang": "EN",
+      "art": "dunia",
+      "publishedAt": "2026-12-22T13:09:37.000Z"
+    },
+    {
+      "title": "Sixth man jailed for abusing Joanne Young after she was drugged by ex-husband",
+      "link": "https://www.theguardian.com/society/2026/dec/22/man-mohammed-hassan-jailed-sexual-assault-joanne-young",
+      "summary": "<p>Platforms used for sexual offending should disclose perpetrators’ exchanges, says judge at sentencing of Mohammed Hassan</p><p>Digital platforms used to arrange sexual offending should disclose all exchanges made by perpetrators, a judge has said, as the…",
+      "source": "The Guardian",
+      "sourceHome": "https://www.theguardian.com/world",
+      "lang": "EN",
+      "art": "dunia",
+      "publishedAt": "2026-12-22T13:06:30.000Z"
+    },
+    {
+      "title": "For First Time Since 1940s, Steelworks in Ukrainian City Go Cold",
+      "link": "https://www.nytimes.com/2026/12/22/world/europe/ukraine-steel-kryvyi-rih.html",
+      "summary": "The hometown of President Volodymyr Zelensky is preparing for the potential loss of thousands of jobs at a plant that has become a target for Russia’s economic warfare.",
+      "source": "The New York Times",
+      "sourceHome": "https://www.nytimes.com/section/world",
+      "lang": "EN",
+      "art": "dunia",
+      "publishedAt": "2026-12-22T13:04:17.000Z"
+    },
+    {
+      "title": "Wessex Water faces prosecution over alleged illegal sewage discharges",
+      "link": "https://www.theguardian.com/environment/2026/dec/22/wessex-water-prosecution-alleged-sewage-discharges",
+      "summary": "<p>Case is the first to come from criminal investigation into suspected widespread sewage dumping by water firms</p><p>The Environment Agency is prosecuting Wessex Water for alleged illegal sewage discharges, in the first case arising from a criminal…",
+      "source": "The Guardian",
+      "sourceHome": "https://www.theguardian.com/world",
+      "lang": "EN",
+      "art": "dunia",
+      "publishedAt": "2026-12-22T13:02:28.000Z"
+    },
+    {
+      "title": "Mobile alarms, security upgrades and de-escalation training: life for MPs after Helen Haines’ alleged attack",
+      "link": "https://www.theguardian.com/australia-news/2026/dec/23/safety-for-politicians-parliament-helen-haines-alleged-attack-ntwnfb",
+      "summary": "<p>Australian politicians face ‘monumentally increased’ abuse and death threats since independent MP for Indi lost both her legs</p><ul><li><p>Get our <a href=\"https://www.theguardian.com/email-newsletters?CMP=cvau_sfl\">daily political email</a>, <a…",
+      "source": "The Guardian",
+      "sourceHome": "https://www.theguardian.com/world",
+      "lang": "EN",
+      "art": "dunia",
+      "publishedAt": "2026-12-22T13:01:04.000Z"
+    },
+    {
+      "title": "Deadly Israeli attacks on Gaza surge as Eisenkot set to meet Trump in US",
+      "link": "https://www.aljazeera.com/news/2026/12/22/deadly-israeli-attacks-on-gaza-surge-as-eisenkot-set-to-meet-trump-in-us?traffic_source=rss",
+      "summary": "Israel's new prime minister refuses to halt Gaza attacks before Florida talks as daily killings rise.",
+      "source": "Al Jazeera",
+      "sourceHome": "https://www.aljazeera.com",
+      "lang": "EN",
+      "art": "dunia",
+      "publishedAt": "2026-12-22T13:00:55.000Z"
+    },
+    {
+      "title": "Death toll in Serbia blasts rises to 20 as Russia denies involvement",
+      "link": "https://www.aljazeera.com/news/2026/12/22/death-toll-in-serbia-blasts-rises-to-20-as-russia-denies-involvement?traffic_source=rss",
+      "summary": "Kremlin firmly denies Russian involvement in the incident outside Serbia’s capital earlier this month.",
+      "source": "Al Jazeera",
+      "sourceHome": "https://www.aljazeera.com",
+      "lang": "EN",
+      "art": "dunia",
+      "publishedAt": "2026-12-22T12:58:29.000Z"
+    },
+    {
+      "title": "Serbia blast death toll rises to 20 as Russia denies involvement",
+      "link": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o?at_medium=RSS&at_campaign=rss",
+      "summary": "Serbian authorities have not ruled out sabotage, and Russia has vehemently denied a US report that it had any involvement.",
+      "source": "BBC World",
+      "sourceHome": "https://www.bbc.com/news/world",
+      "lang": "EN",
+      "art": "dunia",
+      "publishedAt": "2026-12-22T12:57:35.000Z"
+    },
+    {
+      "title": "Iran blames US for deadly drone strike in Iraq",
+      "link": "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o?at_medium=RSS&at_campaign=rss",
+      "summary": "The US has not yet commented on the accusation that it struck a car in southern Iraq on Monday, killing three Iranians and an Iraqi.",
+      "source": "BBC World",
+      "sourceHome": "https://www.bbc.com/news/world",
+      "lang": "EN",
+      "art": "dunia",
+      "publishedAt": "2026-12-22T12:47:13.000Z"
+    },
+    {
+      "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+      "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+      "summary": "China and the European Commission criticised the bill, with Beijing's Commerce Ministry warning it would take countermeasures if the US presses ahead.",
+      "source": "BBC World",
+      "sourceHome": "https://www.bbc.com/news/world",
+      "lang": "EN",
+      "art": "dunia",
+      "publishedAt": "2026-12-22T12:47:12.000Z"
+    },
+    {
+      "title": "Al-Hilal’s Watkins dismisses Premier League return amid Man United link",
+      "link": "https://www.aljazeera.com/sports/2026/12/22/al-hilals-watkins-dismisses-premier-league-return-amid-man-united-link?traffic_source=rss",
+      "summary": "England striker Ollie Watkins rules out Premier League return from Saudi Pro League.",
+      "source": "Al Jazeera",
+      "sourceHome": "https://www.aljazeera.com",
+      "lang": "EN",
+      "art": "dunia",
+      "publishedAt": "2026-12-22T12:46:51.000Z"
+    },
+    {
+      "title": "Major Xbox outage stops some gamers from logging in and playing games",
+      "link": "https://www.bbc.co.uk/news/articles/cqvggl7ee3j3o?at_medium=RSS&at_campaign=rss",
+      "summary": "Xbox said it was investigating and \"working to get things back to normal as soon as possible\".",
+      "source": "BBC World",
+      "sourceHome": "https://www.bbc.com/news/world",
+      "lang": "EN",
+      "art": "dunia",
+      "publishedAt": "2026-12-22T12:44:31.000Z"
+    },
+    {
+      "title": "119th Congress comes to a close. And, Trump aims to expand federal childcare program",
+      "link": "https://www.npr.org/2026/12/22/g-s1-160794/up-first-newsletter-119th-congress-trump-gadi-eisenkot-subsidies-stay-at-home-parents",
+      "summary": "The 119th Congress, in many ways, fell short of Republicans' expectations. And, Trump wants to include stay-at-home parents of working spouses in a program meant for low-income working families.",
+      "source": "NPR",
+      "sourceHome": "https://www.npr.org",
+      "lang": "EN",
+      "art": "dunia",
+      "publishedAt": "2026-12-22T12:16:06.000Z"
+    },
+    {
+      "title": "Migrant recounts ordeal at traffickers’ detention camp on Thai island",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/migrant-recounts-ordeal-at-traffickers-detention-camp-on-thai-island?traffic_source=rss",
+      "summary": "A migrant rescued from an uninhabited Thai island told Al Jazeera they were kidnapped, beaten and held for ransom.",
+      "source": "Al Jazeera",
+      "sourceHome": "https://www.aljazeera.com",
+      "lang": "EN",
+      "art": "dunia",
+      "publishedAt": "2026-12-22T12:15:54.000Z"
+    },
+    {
+      "title": "War and Drought Escalate India’s Farmer Suicide Crisis",
+      "link": "https://www.nytimes.com/video/world/asia/100000011295555/india-farmer-suicide-drought-el-nino.html",
+      "summary": "A record-breaking El Niño and the war in Iran have devastated farmers in India’s agricultural hub of Maharashtra, driving many into deep debt and a mental health crisis.",
+      "source": "The New York Times",
+      "sourceHome": "https://www.nytimes.com/section/world",
+      "lang": "EN",
+      "art": "dunia",
+      "publishedAt": "2026-12-22T12:04:39.000Z"
+    },
+    {
+      "title": "Philip Young Sentenced to Life in Prison for Drugging and Raping Wife With Other Men",
+      "link": "https://www.nytimes.com/2026/12/21/world/europe/uk-drug-rape-sentencing-joanne-young.html",
+      "summary": "Philip Young, who invited men to sexually assault his unconscious wife, will serve at least 24 years, a judge ruled. The case echoed that of Gisèle Pelicot in France.",
+      "source": "The New York Times",
+      "sourceHome": "https://www.nytimes.com/section/world",
+      "lang": "EN",
+      "art": "dunia",
+      "publishedAt": "2026-12-22T11:25:32.000Z"
+    },
+    {
+      "title": "Eks Menag Yaqut Cholil Qoumas divonis enam tahun penjara dan denda Rp300 juta – Mengapa institusi agama tidak kebal korupsi?",
+      "link": "https://www.bbc.com/indonesia/articles/crjee30xxxwvo?at_medium=RSS&at_campaign=rss",
+      "summary": "Eks Menag Yaqut Cholil Qoumas divonis enam tahun pidana penjara dan denda Rp300 juta. Putusan hukum ini menambah daftar panjang kasus korupsi yang pernah terjadi di Kementerian Agama. Mengapa lembaga agama tidak benar-benar kebal korupsi?",
+      "source": "BBC Indonesia",
+      "sourceHome": "https://www.bbc.com/indonesia",
+      "lang": "ID",
+      "art": "nasional",
+      "publishedAt": "2026-12-22T10:54:26.000Z"
+    },
+    {
+      "title": "'Mau seperti apa kondisinya, saya ikhlaskan' – Duka Desa Situsaeur setelah puluhan warganya jadi korban kecelakaan KM Virgo",
+      "link": "https://www.bbc.com/indonesia/articles/c6vggelnjn00o?at_medium=RSS&at_campaign=rss",
+      "summary": "Dari ratusan korban KM Virgo Transport 8 yang tenggelam di Laut Jawa, sembilan orang berasal dari sebuah desa di Kabupaten Garut, bernama Desa Situsaeur.",
+      "source": "BBC Indonesia",
+      "sourceHome": "https://www.bbc.com/indonesia",
+      "lang": "ID",
+      "art": "nasional",
+      "publishedAt": "2026-12-22T09:34:26.000Z"
+    },
+    {
+      "title": "MK batasi kemudahan Proyek Strategis Nasional, tegaskan hak warga dan perlindungan lingkungan",
+      "link": "https://www.bbc.com/indonesia/articles/crvggdn58jlvo?at_medium=RSS&at_campaign=rss",
+      "summary": "MK antara lain menegaskan bahwa penetapan suatu proyek sebagai PSN tidak menghilangkan kewajiban pemerintah untuk melindungi lahan pertanian pangan berkelanjutan, menjaga ketahanan dan kedaulatan pangan, serta memperhatikan hak-hak masyarakat yang terdampak.",
+      "source": "BBC Indonesia",
+      "sourceHome": "https://www.bbc.com/indonesia",
+      "lang": "ID",
+      "art": "nasional",
+      "publishedAt": "2026-12-22T07:06:26.000Z"
+    },
+    {
+      "title": "Serangan Israel di Gaza tewaskan tujuh orang, setelah Eisenkot bertemu dengan Board of Peace untuk bahas penghentian perang",
+      "link": "https://www.bbc.com/indonesia/articles/c68770gqj49wo?at_medium=RSS&at_campaign=rss",
+      "summary": "Militer Israel mengatakan mereka menargetkan pejuang Hamas dalam serangan tersebut, salah satunya menewaskan seorang anak yang berlindung di gedung kantor PBB yang tertutup.",
+      "source": "BBC Indonesia",
+      "sourceHome": "https://www.bbc.com/indonesia",
+      "lang": "ID",
+      "art": "nasional",
+      "publishedAt": "2026-12-22T05:23:31.000Z"
+    },
+    {
+      "title": "UN Security Council backs interim secretary-general",
+      "link": "https://www.npr.org/2026/12/21/nx-s1-6085739/un-security-council-backs-interim-secretary-general",
+      "summary": "The Security Council has failed to agree on who should replace Secretary General Antonio Guterres, so now it is suggesting a caretaker will oversee the world body starting Jan. 1.",
+      "source": "NPR",
+      "sourceHome": "https://www.npr.org",
+      "lang": "EN",
+      "art": "dunia",
+      "publishedAt": "2026-12-22T04:12:42.000Z"
+    }
+  ]
+}

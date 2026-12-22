@@ -683,6 +683,14 @@ button { font: inherit; cursor: pointer; }
   font-weight: 700;
   font-size: 20px;
   letter-spacing: -0.03em;
+  overflow: hidden;
+}
+
+.row .thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
 }
 
 .row .kicker { margin-bottom: 3px; font-size: 10px; }
@@ -1191,6 +1199,129 @@ button { font: inherit; cursor: pointer; }
 .error-page p { color: var(--muted); margin-bottom: 24px; }
 
 /* ==========================================================================
+   World / daily feed
+   ========================================================================== */
+
+.world-hero {
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  gap: 34px;
+  align-items: center;
+  padding-bottom: 34px;
+  border-bottom: 1px solid var(--line);
+}
+.world-hero img {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+.world-hero h1 { font-size: clamp(30px, 4vw, 46px); margin: 6px 0 12px; letter-spacing: -0.02em; }
+.world-hero p { color: var(--muted); max-width: 62ch; font-size: 16px; }
+.world-hero .meta { margin-top: 14px; }
+
+.news-feed {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+}
+.feed-card {
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 20px;
+  background: #fff;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease, transform 0.15s ease;
+}
+.feed-card:hover {
+  border-color: var(--line-strong);
+  box-shadow: var(--shadow);
+  transform: translateY(-2px);
+}
+.feed-top { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.feed-thumb {
+  width: 44px;
+  height: 44px;
+  border-radius: 9px;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+.source-badge {
+  font-size: 10.5px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.07em;
+  color: var(--accent);
+}
+.lang-chip {
+  font-size: 9.5px;
+  font-weight: 700;
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  padding: 1px 5px;
+  color: var(--muted);
+  letter-spacing: 0.05em;
+}
+.feed-time { font-size: 11.5px; color: var(--muted-2); margin-left: auto; }
+.feed-card h3 { font-size: 19px; line-height: 1.3; }
+.feed-card h3 a:hover { color: var(--accent); }
+.feed-card p { font-size: 13.8px; color: var(--muted); margin: 0; }
+.feed-link {
+  margin-top: auto;
+  padding-top: 6px;
+  font-size: 12.5px;
+  font-weight: 600;
+  color: var(--ink);
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+.feed-link:hover { color: var(--accent); }
+
+.feed-note {
+  border-top: 1px solid var(--line);
+  margin-top: 36px;
+  padding-top: 24px;
+  color: var(--muted);
+  font-size: 13px;
+  max-width: 88ch;
+}
+.feed-note p { margin-bottom: 8px; }
+.feed-note a { color: var(--accent); text-decoration: underline; text-underline-offset: 3px; }
+.feed-note code {
+  background: var(--paper-2);
+  border: 1px solid var(--line);
+  padding: 1px 5px;
+  border-radius: 4px;
+  font-size: 12px;
+}
+
+/* Article illustrations */
+
+.article-cover-img {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  max-height: 420px;
+  object-fit: cover;
+  border-radius: var(--radius);
+  margin: 26px 0 8px;
+  display: block;
+}
+
+.lead-img img,
+.feature-img img {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  border-radius: var(--radius);
+  display: block;
+}
+.feature-img img { aspect-ratio: 16 / 11; }
+
+/* ==========================================================================
    Utilities
    ========================================================================== */
 
@@ -1297,4 +1428,21 @@ button { font: inherit; cursor: pointer; }
   .topbar, .masthead, .mainnav, .ticker, .footer, .sidebar, .share-mini, .related, .progress { display: none !important; }
   .article-layout { display: block; }
   body { font-size: 12pt; }
+}
+
+@media (max-width: 1060px) {
+  .news-feed { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .mainnav a { padding: 13px 10px; font-size: 12.5px; }
+  .mainnav a.nav-cta { display: none; }
+}
+
+@media (max-width: 900px) {
+  .world-hero { grid-template-columns: 1fr; }
+  .world-hero img { order: -1; max-height: 280px; }
+}
+
+@media (max-width: 720px) {
+  .news-feed { grid-template-columns: 1fr; }
+  .feed-time { margin-left: 0; width: 100%; }
+  .article-cover-img { max-height: 240px; }
 }

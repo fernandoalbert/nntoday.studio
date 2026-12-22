@@ -1,0 +1,56 @@
+name: Berita Dunia Harian
+
+on:
+  schedule:
+    # Setiap hari pukul 05.00 WIB (22.00 UTC hari sebelumnya)
+    - cron: "0 22 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: berita-harian
+  cancel-in-progress: false
+
+jobs:
+  update:
+    name: Ambil dan publikasikan berita dunia
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Siapkan Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Ambil berita dari RSS
+        run: node scripts/fetch-news.mjs
+
+      - name: Commit perubahan
+        id: commit
+        run: |
+          git config user.name "NN Today Bot"
+          git config user.email "bot@nntoday.studio"
+          git add dunia.html data/berita.json index.html
+          if git diff --cached --quiet; then
+            echo "Tidak ada perubahan."
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+          else
+            git commit -m "chore: perbarui berita dunia $(date -u +'%Y-%m-%d')"
+            git push
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Minta GitHub Pages membangun ulang
+        if: steps.commit.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          gh api --method POST "repos/${GITHUB_REPOSITORY}/pages/builds" > /dev/null \
+            && echo "Build GitHub Pages diminta." \
+            || echo "Permintaan build gagal; GitHub Pages mungkin tetap memperbarui otomatis."
