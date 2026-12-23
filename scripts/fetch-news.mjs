@@ -29,9 +29,9 @@ const FEEDS = [
   { source: "Arab News", url: "https://www.arabnews.com/rss.xml", home: "https://www.arabnews.com", lang: "EN", art: "dunia" },
   { source: "UN News", url: "https://news.un.org/feed/subscribe/en/news/all/rss.xml", home: "https://news.un.org/en/", lang: "EN", art: "dunia" },
   { source: "El Pais", url: "https://feeds.elpais.com/mrss-s/pages/ep/site/english.elpais.com/portada", home: "https://english.elpais.com", lang: "EN", art: "dunia" },
-  { source: "BBC Indonesia", url: "https://feeds.bbci.co.uk/indonesia/rss.xml", home: "https://www.bbc.com/indonesia", lang: "ID", art: "nasional" },
-  { source: "Tempo", url: "https://rss.tempo.co/nasional", home: "https://www.tempo.co", lang: "ID", art: "nasional" },
-  { source: "CNN Indonesia", url: "https://www.cnnindonesia.com/rss", home: "https://www.cnnindonesia.com", lang: "ID", art: "nasional" },
+  { source: "BBC Indonesia", url: "https://feeds.bbci.co.uk/indonesia/rss.xml", home: "https://www.bbc.com/indonesia", lang: "ID", art: "transportasi-publik" },
+  { source: "Tempo", url: "https://rss.tempo.co/nasional", home: "https://www.tempo.co", lang: "ID", art: "transportasi-publik" },
+  { source: "CNN Indonesia", url: "https://www.cnnindonesia.com/rss", home: "https://www.cnnindonesia.com", lang: "ID", art: "transportasi-publik" },
 ];
 
 const namedEntities = {
@@ -202,7 +202,7 @@ const sources = [...new Set(items.map((item) => item.source))];
 const cards = items.map((item) => `
         <article class="feed-card">
           <div class="feed-top">
-            <img class="feed-thumb" src="assets/img/${item.art}.svg" alt="" width="44" height="44" loading="lazy">
+            <img class="feed-thumb" src="assets/img/${item.art}.jpg" alt="" width="44" height="44" loading="lazy">
             <span class="source-badge">${escapeHtml(item.source)}</span>
             <span class="lang-chip">${escapeHtml(item.lang)}</span>
             <time class="feed-time" datetime="${escapeHtml(item.publishedAt)}">${escapeHtml(formatDate(item.publishedAt))}</time>
@@ -234,7 +234,7 @@ for (const item of items) {
 const homeRows = homePicks.map((item) => `
               <article class="row">
                 <a class="thumb" href="${escapeHtml(item.link)}" target="_blank" rel="noopener noreferrer nofollow" tabindex="-1" aria-hidden="true">
-                  <img src="assets/img/${item.art}.svg" alt="" width="92" height="72" loading="lazy">
+                  <img src="assets/img/${item.art}.jpg" alt="" width="92" height="72" loading="lazy">
                 </a>
                 <div>
                   <span class="kicker">${escapeHtml(item.source)}</span>
@@ -311,7 +311,7 @@ const page = `<!doctype html>
   <main id="konten" class="page">
     <div class="wrap">
       <header class="world-hero">
-        <img src="assets/img/dunia.svg" alt="Ilustrasi dunia">
+        <img src="assets/img/dunia.jpg" alt="Foto Bumi dari luar angkasa">
         <div class="world-hero-text">
           <span class="kicker">Dunia</span>
           <h1>Berita dari semua penjuru dunia.</h1>

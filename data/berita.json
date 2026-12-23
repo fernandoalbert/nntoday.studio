@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T03:46:07.631Z",
+  "updatedAt": "2026-12-23T03:57:35.886Z",
   "sources": [
     {
       "source": "BBC World",
@@ -84,14 +84,34 @@
   ],
   "items": [
     {
-      "title": "BEI Denda 3 Sekuritas Rp1,22 M Imbas Dugaan Manipulasi Saham",
-      "link": "https://www.cnnindonesia.com/ekonomi/20261223102100-92-1442141/bei-denda-3-sekuritas-rp122-m-imbas-dugaan-manipulasi-saham",
-      "summary": "BEI menjatuhkan sanksi denda Rp1,225 miliar kepada tiga sekuritas terkait dugaan manipulasi transaksi saham untuk emiten FUJI, CASA, dan NSSS.",
+      "title": "Reaksi Anak-anak Maradona usai 6 Tenaga Medis Dihukum Dipenjara",
+      "link": "https://www.cnnindonesia.com/olahraga/20261223104035-142-1442149/reaksi-anak-anak-maradona-usai-6-tenaga-medis-dihukum-dipenjara",
+      "summary": "Anak-anak Diego Maradona menyambut positif hukuman penjara bagi enam tenaga medis yang bertanggung jawab atas kematian sang legenda Argentina.",
       "source": "CNN Indonesia",
       "sourceHome": "https://www.cnnindonesia.com",
       "lang": "ID",
-      "art": "nasional",
-      "publishedAt": "2026-12-23T03:43:57.000Z"
+      "art": "transportasi-publik",
+      "publishedAt": "2026-12-23T03:51:37.000Z"
+    },
+    {
+      "title": "Hasil Pertemuan Perdana Trump dan Eisenkot, Bahas Iran hingga Nasib Gaza",
+      "link": "https://www.cnnindonesia.com/internasional/20261223094109-134-1442122/hasil-pertemuan-perdana-trump-eisenkot-bahas-iran-hingga-nasib-gaza",
+      "summary": "Pertemuan perdana Presiden AS Trump dan PM Israel Eisenkot menghasilkan beberapa sinyal penting terkait Iran, Gaza, hingga Suriah.",
+      "source": "CNN Indonesia",
+      "sourceHome": "https://www.cnnindonesia.com",
+      "lang": "ID",
+      "art": "transportasi-publik",
+      "publishedAt": "2026-12-23T03:50:00.000Z"
+    },
+    {
+      "title": "Terdakwa Kasus Motor Listrik BGN Klaim Tolak Tawaran Perusahaan China",
+      "link": "https://www.cnnindonesia.com/nasional/20261223102436-12-1442150/terdakwa-kasus-motor-listrik-bgn-klaim-tolak-tawaran-perusahaan-china",
+      "summary": "Terdakwa pengadaan motor listrik, Andri Mulyono, menolak tawaran investasi dari China untuk mendirikan pabrik di Indonesia.",
+      "source": "CNN Indonesia",
+      "sourceHome": "https://www.cnnindonesia.com",
+      "lang": "ID",
+      "art": "transportasi-publik",
+      "publishedAt": "2026-12-23T03:47:34.000Z"
     },
     {
       "title": "Trump leaves veto open for chip export curb Bill",
@@ -114,16 +134,6 @@
       "publishedAt": "2026-12-23T03:39:36.000Z"
     },
     {
-      "title": "Kemenko Pangan Resmi Luncurkan Buku \"Potret Nelayan di Indonesia\"",
-      "link": "https://www.cnnindonesia.com/ekonomi/20261223102441-97-1442142/kemenko-pangan-resmi-luncurkan-buku-potret-nelayan-di-indonesia",
-      "summary": "Buku ini menghadirkan potret nelayan, termasuk keberagaman karakteristiknya, yang diharapkan dapat digunakan untuk membangun kebijakan yang lebih baik.",
-      "source": "CNN Indonesia",
-      "sourceHome": "https://www.cnnindonesia.com",
-      "lang": "ID",
-      "art": "nasional",
-      "publishedAt": "2026-12-23T03:32:38.000Z"
-    },
-    {
       "title": "Thai fintech startup Finnomena drops more than 5% on market debut",
       "link": "https://www.channelnewsasia.com/business/thai-fintech-startup-finnomena-drops-more-5-market-debut-6733266",
       "summary": "",
@@ -132,16 +142,6 @@
       "lang": "EN",
       "art": "dunia",
       "publishedAt": "2026-12-23T03:31:43.000Z"
-    },
-    {
-      "title": "Pramugari Kerja saat Sakit Berujung Meninggal, Diduga Takut Ambil Cuti",
-      "link": "https://www.cnnindonesia.com/gaya-hidup/20261222160741-269-1441910/pramugari-kerja-saat-sakit-berujung-meninggal-diduga-takut-ambil-cuti",
-      "summary": "Pramugari asal Rusia dilaporkan meninggal dunia usai tetap bekerja saat sakit. Ia disebut sempat takut mengambil izin sakit sebelum menjalani penerbangan.",
-      "source": "CNN Indonesia",
-      "sourceHome": "https://www.cnnindonesia.com",
-      "lang": "ID",
-      "art": "nasional",
-      "publishedAt": "2026-12-23T03:30:08.000Z"
     },
     {
       "title": "Santillan banned for seven years for taking banned substance, tampering with investigation",
@@ -290,7 +290,7 @@
       "source": "BBC Indonesia",
       "sourceHome": "https://www.bbc.com/indonesia",
       "lang": "ID",
-      "art": "nasional",
+      "art": "transportasi-publik",
       "publishedAt": "2026-12-23T01:38:29.000Z"
     },
     {
@@ -330,7 +330,7 @@
       "source": "BBC Indonesia",
       "sourceHome": "https://www.bbc.com/indonesia",
       "lang": "ID",
-      "art": "nasional",
+      "art": "transportasi-publik",
       "publishedAt": "2026-12-22T23:48:09.000Z"
     },
     {
