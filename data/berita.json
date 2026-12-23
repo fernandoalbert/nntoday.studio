@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T03:44:36.797Z",
+  "updatedAt": "2026-12-23T03:46:07.631Z",
   "sources": [
     {
       "source": "BBC World",
@@ -84,6 +84,26 @@
   ],
   "items": [
     {
+      "title": "BEI Denda 3 Sekuritas Rp1,22 M Imbas Dugaan Manipulasi Saham",
+      "link": "https://www.cnnindonesia.com/ekonomi/20261223102100-92-1442141/bei-denda-3-sekuritas-rp122-m-imbas-dugaan-manipulasi-saham",
+      "summary": "BEI menjatuhkan sanksi denda Rp1,225 miliar kepada tiga sekuritas terkait dugaan manipulasi transaksi saham untuk emiten FUJI, CASA, dan NSSS.",
+      "source": "CNN Indonesia",
+      "sourceHome": "https://www.cnnindonesia.com",
+      "lang": "ID",
+      "art": "nasional",
+      "publishedAt": "2026-12-23T03:43:57.000Z"
+    },
+    {
+      "title": "Trump leaves veto open for chip export curb Bill",
+      "link": "https://www.channelnewsasia.com/world/donald-trump-leaves-chip-export-curb-bill-open-6733256",
+      "summary": "",
+      "source": "CNA",
+      "sourceHome": "https://www.channelnewsasia.com/asia",
+      "lang": "EN",
+      "art": "dunia",
+      "publishedAt": "2026-12-23T03:40:33.000Z"
+    },
+    {
       "title": "Adelaide MotoGP works paused after security guard's death in parklands",
       "link": "https://www.abc.net.au/news/2026-12-23/adelaide-motogp-works-paused-after-security-guard-died/107530896",
       "summary": "The South Australian premier says works for the MotoGP street circuit have halted temporarily after a security officer was fatally struck by an excavator in the Adelaide parklands yesterday.",
@@ -124,16 +144,6 @@
       "publishedAt": "2026-12-23T03:30:08.000Z"
     },
     {
-      "title": "VIDEO: Viral, Pagar Rumah Tetangga Dirobohkan Demi Hajatan",
-      "link": "https://www.cnnindonesia.com/tv/20261223094836-400-1442125/video-viral-pagar-rumah-tetangga-dirobohkan-demi-hajatan",
-      "summary": "Demi hajatan, pagar tetangga dirobohkan. Perselisihan antaranggota keluarga di Kabupaten Indramayu ini menjadi viral di media sosial.",
-      "source": "CNN Indonesia",
-      "sourceHome": "https://www.cnnindonesia.com",
-      "lang": "ID",
-      "art": "nasional",
-      "publishedAt": "2026-12-23T03:30:00.000Z"
-    },
-    {
       "title": "Santillan banned for seven years for taking banned substance, tampering with investigation",
       "link": "https://www.channelnewsasia.com/sport/santillan-banned-seven-years-taking-banned-substance-tampering-investigation-6733236",
       "summary": "",
@@ -164,16 +174,6 @@
       "publishedAt": "2026-12-23T03:10:30.000Z"
     },
     {
-      "title": "Trump backs Israel against Hamas, expects Israeli pullback from Syria",
-      "link": "https://www.channelnewsasia.com/world/donald-trump-backs-israel-pm-gadi-eisenkot-against-hamas-6732951",
-      "summary": "When asked how Israel should handle Hamas if it continues to refuse to lay down its weapons, Donald Trump said that was up to new Israeli Prime Minister Gadi Eisenkot.",
-      "source": "CNA",
-      "sourceHome": "https://www.channelnewsasia.com/asia",
-      "lang": "EN",
-      "art": "dunia",
-      "publishedAt": "2026-12-23T03:06:00.000Z"
-    },
-    {
       "title": "Queensland Origin forward signs with Cowboys after release from Dolphins",
       "link": "https://www.abc.net.au/news/2026-12-23/tom-gilbert-cowboys-deal-dolphins-release/107531920",
       "summary": "Queensland State of Origin forward Tom Gilbert has ended his time with the Dolphins effective immediately, returning to the North Queensland Cowboys.",
@@ -194,7 +194,7 @@
       "publishedAt": "2026-12-23T02:55:49.000Z"
     },
     {
-      "title": "Anthropic’s safety controls insufficient to stop rogue AI, researchers say",
+      "title": "Anthropic’s safety controls cannot stop rogue AI, report finds",
       "link": "https://www.aljazeera.com/economy/2026/12/23/anthropics-safety-controls-insufficient-to-stop-rogue-ai-researchers-say?traffic_source=rss",
       "summary": "AI agents had 'many straightforward opportunities' to subvert oversight, METR report says.",
       "source": "Al Jazeera",
