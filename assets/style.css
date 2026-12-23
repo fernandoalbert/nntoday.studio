@@ -1457,3 +1457,13 @@ button { font: inherit; cursor: pointer; }
   .feed-time { margin-left: 0; width: 100%; }
   .article-cover-img { max-height: 240px; }
 }
+
+.feed-card { display: grid; grid-template-columns: 220px 1fr; gap: 16px; align-items: start; padding: 18px 0; border-bottom: 1px solid var(--line); }
+.feed-media { display: block; }
+.feed-img { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; border-radius: 12px; display: block; background: #e9ecef; }
+.feed-body { min-width: 0; }
+.feed-top { display: flex; flex-wrap: wrap; gap: 8px 10px; align-items: center; margin-bottom: 8px; }
+.feed-card h3 { margin: 0 0 8px; font-size: 1.25rem; line-height: 1.3; }
+.feed-card p { margin: 0 0 10px; color: var(--muted); }
+.feed-link { font-weight: 600; color: var(--accent); }
+@media (max-width: 720px) { .feed-card { grid-template-columns: 1fr; } .feed-img { aspect-ratio: 16 / 9; } }

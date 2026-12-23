@@ -95,6 +95,13 @@ function tag(block, name) {
   return match ? match[1] : "";
 }
 
+function attr(block, name, attrName) {
+  const escaped = name.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+  const re = new RegExp(`<${escaped}[^>]*\\b${attrName}="([^"]+)"[^>]*>`, "i");
+  const m = block.match(re);
+  return m ? decodeEntities(m[1]).trim() : "";
+}
+
 function itemLink(block) {
   const plain = clean(tag(block, "link"));
   if (plain) {
@@ -102,6 +109,20 @@ function itemLink(block) {
   }
   const href = block.match(/<link[^>]*href="([^"]+)"[^>]*>/i);
   return href ? decodeEntities(href[1]).trim() : "";
+}
+
+function itemImage(block) {
+  const candidates = [
+    attr(block, "media:content", "url"),
+    attr(block, "media:thumbnail", "url"),
+    attr(block, "enclosure", "url"),
+    (() => { const m = block.match(/<img[^>]+src="([^"]+)"/i); return m ? decodeEntities(m[1]).trim() : ""; })(),
+  ];
+  for (const c of candidates) {
+    const u = safeUrl(c);
+    if (u && !/logo|icon|placeholder|default/i.test(u)) return u;
+  }
+  return "";
 }
 
 function safeUrl(value) {
@@ -148,6 +169,7 @@ function parseFeed(xml, feed) {
     }
     const rawSummary = tag(block, "description") || tag(block, "summary") || tag(block, "content:encoded");
     const summary = truncate(clean(rawSummary), SUMMARY_LIMIT);
+    const image = itemImage(block);
     const rawDate = clean(tag(block, "pubDate")) || clean(tag(block, "published")) || clean(tag(block, "updated")) || clean(tag(block, "dc:date"));
     const date = rawDate ? new Date(rawDate) : null;
     const timestamp = date && !Number.isNaN(date.getTime()) ? date.getTime() : 0;
@@ -155,6 +177,7 @@ function parseFeed(xml, feed) {
       title,
       link,
       summary,
+      image,
       source: feed.source,
       sourceHome: feed.home,
       lang: feed.lang,
@@ -229,20 +252,29 @@ const updatedAt = new Date().toISOString();
 const updatedLabel = `${dateFormatter.format(new Date(updatedAt))} WIB`;
 const sources = [...new Set(items.map((item) => item.source))];
 
-const cards = items.map((item) => `
+const cards = items.map((item) => {
+  const img = item.image ? escapeHtml(item.image) : `assets/img/${item.art}.jpg`;
+  const imgClass = item.image ? "feed-img feed-img-remote" : "feed-img";
+  const ref = item.image ? ` referrerpolicy="no-referrer"` : "";
+  return `
         <article class="feed-card">
-          <div class="feed-top">
-            <img class="feed-thumb" src="assets/img/${item.art}.jpg" alt="" width="44" height="44" loading="lazy">
-            <span class="source-badge">${escapeHtml(item.source)}</span>
-            <span class="lang-chip">${escapeHtml(item.lang)}</span>
-            <time class="feed-time" datetime="${escapeHtml(item.publishedAt)}">${escapeHtml(formatDate(item.publishedAt))}</time>
-          </div>
-          <h3><a href="${escapeHtml(item.link)}" target="_blank" rel="noopener noreferrer nofollow">${escapeHtml(item.title)}</a></h3>
-          ${item.summary ? `<p>${escapeHtml(item.summary)}</p>` : ""}
-          <a class="feed-link" href="${escapeHtml(item.link)}" target="_blank" rel="noopener noreferrer nofollow">Baca di ${escapeHtml(item.source)}
-            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M7 17 17 7M9 7h8v8"/></svg>
+          <a class="feed-media" href="${escapeHtml(item.link)}" target="_blank" rel="noopener noreferrer nofollow" tabindex="-1" aria-hidden="true">
+            <img class="${imgClass}" src="${img}" alt="" width="320" height="180" loading="lazy"${ref} onerror="this.onerror=null;this.src='assets/img/${item.art}.jpg';this.classList.remove('feed-img-remote');">
           </a>
-        </article>`).join("\n");
+          <div class="feed-body">
+            <div class="feed-top">
+              <span class="source-badge">${escapeHtml(item.source)}</span>
+              <span class="lang-chip">${escapeHtml(item.lang)}</span>
+              <time class="feed-time" datetime="${escapeHtml(item.publishedAt)}">${escapeHtml(formatDate(item.publishedAt))}</time>
+            </div>
+            <h3><a href="${escapeHtml(item.link)}" target="_blank" rel="noopener noreferrer nofollow">${escapeHtml(item.title)}</a></h3>
+            ${item.summary ? `<p>${escapeHtml(item.summary)}</p>` : ""}
+            <a class="feed-link" href="${escapeHtml(item.link)}" target="_blank" rel="noopener noreferrer nofollow">Baca selengkapnya di ${escapeHtml(item.source)}
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M7 17 17 7M9 7h8v8"/></svg>
+            </a>
+          </div>
+        </article>`;
+}).join("\n");
 
 const sourceLinks = sources.map((source) => {
   const feed = FEEDS.find((entry) => entry.source === source);
@@ -261,17 +293,21 @@ for (const item of items) {
   }
 }
 
-const homeRows = homePicks.map((item) => `
+const homeRows = homePicks.map((item) => {
+  const img = item.image ? escapeHtml(item.image) : `assets/img/${item.art}.jpg`;
+  const ref = item.image ? ` referrerpolicy="no-referrer"` : "";
+  return `
               <article class="row">
                 <a class="thumb" href="${escapeHtml(item.link)}" target="_blank" rel="noopener noreferrer nofollow" tabindex="-1" aria-hidden="true">
-                  <img src="assets/img/${item.art}.jpg" alt="" width="92" height="72" loading="lazy">
+                  <img src="${img}" alt="" width="92" height="72" loading="lazy"${ref} onerror="this.onerror=null;this.src='assets/img/${item.art}.jpg';">
                 </a>
                 <div>
                   <span class="kicker">${escapeHtml(item.source)}</span>
                   <h3><a href="${escapeHtml(item.link)}" target="_blank" rel="noopener noreferrer nofollow">${escapeHtml(item.title)}</a></h3>
                   <div class="meta"><span>${escapeHtml(formatShortDate(item.publishedAt))}</span><span class="sep"></span><span>${escapeHtml(item.lang)}</span></div>
                 </div>
-              </article>`).join("\n");
+              </article>`;
+}).join("\n");
 
 const page = `<!doctype html>
 <html lang="id">
@@ -366,7 +402,7 @@ ${cards}
       </div>
 
       <div class="feed-note">
-        <p><strong>Tentang halaman ini.</strong> NN Today menampilkan judul dan ringkasan singkat dengan atribusi dari sumber resmi yang menyediakan RSS/API terbuka. Hak cipta isi berita tetap milik masing-masing penerbit; tautan mengarah ke situs aslinya.</p>
+        <p><strong>Tentang halaman ini.</strong> NN Today menampilkan judul, ringkasan, dan gambar pratinjau yang disediakan feed RSS/API resmi dari masing-masing penerbit. Hak cipta isi dan gambar tetap milik penerbit sumber; klik judul atau tombol baca untuk membuka berita lengkap di situs aslinya.</p>
         <p><strong>Sumber:</strong> ${sourceLinks}</p>
         <p>Halaman ini dibuat otomatis oleh <code>scripts/fetch-news.mjs</code> setiap hari.</p>
       </div>
