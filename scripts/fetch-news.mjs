@@ -11,8 +11,8 @@ import { dirname, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), "..");
-const MAX_ITEMS = 30;
-const MAX_PER_SOURCE = 4;
+const MAX_ITEMS = 36;
+const MAX_PER_SOURCE = 3;
 const SUMMARY_LIMIT = 260;
 
 const FEEDS = [
@@ -21,6 +21,14 @@ const FEEDS = [
   { source: "The Guardian", url: "https://www.theguardian.com/world/rss", home: "https://www.theguardian.com/world", lang: "EN", art: "dunia" },
   { source: "NPR", url: "https://feeds.npr.org/1004/rss.xml", home: "https://www.npr.org", lang: "EN", art: "dunia" },
   { source: "The New York Times", url: "https://rss.nytimes.com/services/xml/rss/nyt/World.xml", home: "https://www.nytimes.com/section/world", lang: "EN", art: "dunia" },
+  { source: "DW", url: "https://rss.dw.com/rdf/rss-en-all", home: "https://www.dw.com/en/", lang: "EN", art: "dunia" },
+  { source: "France 24", url: "https://www.france24.com/en/rss", home: "https://www.france24.com/en/", lang: "EN", art: "dunia" },
+  { source: "CNA", url: "https://www.channelnewsasia.com/api/v1/rss-outbound-feed?_format=xml", home: "https://www.channelnewsasia.com/asia", lang: "EN", art: "dunia" },
+  { source: "ABC Australia", url: "https://www.abc.net.au/news/feed/51120/rss.xml", home: "https://www.abc.net.au/news", lang: "EN", art: "dunia" },
+  { source: "AllAfrica", url: "https://allafrica.com/tools/headlines/rdf/latest/headlines.rdf", home: "https://allafrica.com", lang: "EN", art: "dunia" },
+  { source: "Arab News", url: "https://www.arabnews.com/rss.xml", home: "https://www.arabnews.com", lang: "EN", art: "dunia" },
+  { source: "UN News", url: "https://news.un.org/feed/subscribe/en/news/all/rss.xml", home: "https://news.un.org/en/", lang: "EN", art: "dunia" },
+  { source: "El Pais", url: "https://feeds.elpais.com/mrss-s/pages/ep/site/english.elpais.com/portada", home: "https://english.elpais.com", lang: "EN", art: "dunia" },
   { source: "BBC Indonesia", url: "https://feeds.bbci.co.uk/indonesia/rss.xml", home: "https://www.bbc.com/indonesia", lang: "ID", art: "nasional" },
   { source: "Tempo", url: "https://rss.tempo.co/nasional", home: "https://www.tempo.co", lang: "ID", art: "nasional" },
   { source: "CNN Indonesia", url: "https://www.cnnindonesia.com/rss", home: "https://www.cnnindonesia.com", lang: "ID", art: "nasional" },
@@ -364,6 +372,7 @@ ${cards}
           <h4>Redaksi</h4>
           <ul>
             <li><a href="tentang.html">Tentang Kami</a></li>
+            <li><a href="redaksi.html">Pedoman &amp; Privasi</a></li>
             <li><a href="kontak.html">Kontak</a></li>
             <li><a href="mailto:fernandodamanik968@gmail.com?subject=Tips%20untuk%20NN%20Today">Kirim Tips</a></li>
             <li><a href="mailto:fernandodamanik968@gmail.com?subject=Kerja%20sama%20dengan%20NN%20Today">Kerja Sama</a></li>
