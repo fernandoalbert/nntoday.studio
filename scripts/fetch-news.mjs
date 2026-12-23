@@ -1,5 +1,5 @@
 /**
- * Mesin berita dunia NN Today.
+ * Mesin berita Indonesia & dunia NN Today.
  * Mengambil judul + ringkasan dari RSS resmi, lalu membuat dunia.html.
  * Tidak menyalin isi penuh artikel: pembaca diarahkan ke sumber aslinya.
  *
@@ -11,11 +11,34 @@ import { dirname, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), "..");
-const MAX_ITEMS = 36;
-const MAX_PER_SOURCE = 3;
+const MAX_ITEMS = 60;
+const MAX_PER_SOURCE = 2;
 const SUMMARY_LIMIT = 260;
 
 const FEEDS = [
+  // Indonesia (RSS resmi, terbuka)
+  { source: "Antara News", url: "https://www.antaranews.com/rss/terkini.xml", home: "https://www.antaranews.com", lang: "ID", art: "transportasi-publik" },
+  { source: "Antara Top News", url: "https://www.antaranews.com/rss/top-news.xml", home: "https://www.antaranews.com", lang: "ID", art: "transportasi-publik" },
+  { source: "Antara Dunia", url: "https://www.antaranews.com/rss/dunia.xml", home: "https://www.antaranews.com/dunia", lang: "ID", art: "dunia" },
+  { source: "Antara Ekonomi", url: "https://www.antaranews.com/rss/ekonomi.xml", home: "https://www.antaranews.com/ekonomi", lang: "ID", art: "umkm-digital" },
+  { source: "Antara Tekno", url: "https://www.antaranews.com/rss/tekno.xml", home: "https://www.antaranews.com/tekno", lang: "ID", art: "ai-ruang-kerja" },
+  { source: "BBC Indonesia", url: "https://feeds.bbci.co.uk/indonesia/rss.xml", home: "https://www.bbc.com/indonesia", lang: "ID", art: "transportasi-publik" },
+  { source: "CNN Indonesia", url: "https://www.cnnindonesia.com/nasional/rss", home: "https://www.cnnindonesia.com/nasional", lang: "ID", art: "transportasi-publik" },
+  { source: "CNN Indonesia Dunia", url: "https://www.cnnindonesia.com/internasional/rss", home: "https://www.cnnindonesia.com/internasional", lang: "ID", art: "dunia" },
+  { source: "CNN Indonesia Ekonomi", url: "https://www.cnnindonesia.com/ekonomi/rss", home: "https://www.cnnindonesia.com/ekonomi", lang: "ID", art: "umkm-digital" },
+  { source: "CNN Indonesia Teknologi", url: "https://www.cnnindonesia.com/teknologi/rss", home: "https://www.cnnindonesia.com/teknologi", lang: "ID", art: "ai-ruang-kerja" },
+  { source: "CNBC Indonesia", url: "https://www.cnbcindonesia.com/news/rss", home: "https://www.cnbcindonesia.com/news", lang: "ID", art: "umkm-digital" },
+  { source: "CNBC Indonesia Market", url: "https://www.cnbcindonesia.com/market/rss", home: "https://www.cnbcindonesia.com/market", lang: "ID", art: "umkm-digital" },
+  { source: "CNBC Indonesia Tech", url: "https://www.cnbcindonesia.com/tech/rss", home: "https://www.cnbcindonesia.com/tech", lang: "ID", art: "ai-ruang-kerja" },
+  { source: "Tempo", url: "https://rss.tempo.co/", home: "https://www.tempo.co", lang: "ID", art: "transportasi-publik" },
+  { source: "Tempo Nasional", url: "https://rss.tempo.co/nasional", home: "https://www.tempo.co/nasional", lang: "ID", art: "transportasi-publik" },
+  { source: "Detik", url: "https://news.detik.com/rss", home: "https://news.detik.com", lang: "ID", art: "transportasi-publik" },
+  { source: "Republika", url: "https://www.republika.co.id/rss", home: "https://www.republika.co.id", lang: "ID", art: "transportasi-publik" },
+  { source: "SINDOnews", url: "https://sindonews.com/feed", home: "https://www.sindonews.com", lang: "ID", art: "transportasi-publik" },
+  { source: "VOA Indonesia", url: "https://www.voaindonesia.com/api/", home: "https://www.voaindonesia.com", lang: "ID", art: "dunia" },
+  { source: "Antara (EN)", url: "https://en.antaranews.com/rss/news.xml", home: "https://en.antaranews.com", lang: "EN", art: "dunia" },
+
+  // Internasional (RSS resmi, terbuka)
   { source: "BBC World", url: "https://feeds.bbci.co.uk/news/world/rss.xml", home: "https://www.bbc.com/news/world", lang: "EN", art: "dunia" },
   { source: "Al Jazeera", url: "https://www.aljazeera.com/xml/rss/all.xml", home: "https://www.aljazeera.com", lang: "EN", art: "dunia" },
   { source: "The Guardian", url: "https://www.theguardian.com/world/rss", home: "https://www.theguardian.com/world", lang: "EN", art: "dunia" },
@@ -25,13 +48,20 @@ const FEEDS = [
   { source: "France 24", url: "https://www.france24.com/en/rss", home: "https://www.france24.com/en/", lang: "EN", art: "dunia" },
   { source: "CNA", url: "https://www.channelnewsasia.com/api/v1/rss-outbound-feed?_format=xml", home: "https://www.channelnewsasia.com/asia", lang: "EN", art: "dunia" },
   { source: "ABC Australia", url: "https://www.abc.net.au/news/feed/51120/rss.xml", home: "https://www.abc.net.au/news", lang: "EN", art: "dunia" },
+  { source: "ABC News", url: "https://www.abc.net.au/news/feed/2942460/rss.xml", home: "https://www.abc.net.au/news", lang: "EN", art: "dunia" },
+  { source: "UN News", url: "https://news.un.org/feed/subscribe/en/news/all/rss.xml", home: "https://news.un.org/en/", lang: "EN", art: "dunia" },
+  { source: "NBC News", url: "https://feeds.nbcnews.com/feeds/worldnews", home: "https://www.nbcnews.com/world", lang: "EN", art: "dunia" },
+  { source: "CBS News", url: "https://www.cbsnews.com/latest/rss/world", home: "https://www.cbsnews.com/world/", lang: "EN", art: "dunia" },
+  { source: "Euronews", url: "https://www.euronews.com/rss?level=theme&name=news", home: "https://www.euronews.com/news", lang: "EN", art: "dunia" },
+  { source: "TIME", url: "https://time.com/feed/", home: "https://time.com", lang: "EN", art: "dunia" },
+  { source: "Global News", url: "https://globalnews.ca/world/feed/", home: "https://globalnews.ca/world/", lang: "EN", art: "dunia" },
+  { source: "SCMP", url: "https://www.scmp.com/rss/91/feed", home: "https://www.scmp.com/news/world", lang: "EN", art: "dunia" },
+  { source: "The Japan Times", url: "https://www.japantimes.co.jp/feed/", home: "https://www.japantimes.co.jp", lang: "EN", art: "dunia" },
+  { source: "The Hindu", url: "https://www.thehindu.com/news/international/feeder/default.rss", home: "https://www.thehindu.com/news/international/", lang: "EN", art: "dunia" },
+  { source: "Al-Monitor", url: "https://www.al-monitor.com/rss", home: "https://www.al-monitor.com", lang: "EN", art: "dunia" },
   { source: "AllAfrica", url: "https://allafrica.com/tools/headlines/rdf/latest/headlines.rdf", home: "https://allafrica.com", lang: "EN", art: "dunia" },
   { source: "Arab News", url: "https://www.arabnews.com/rss.xml", home: "https://www.arabnews.com", lang: "EN", art: "dunia" },
-  { source: "UN News", url: "https://news.un.org/feed/subscribe/en/news/all/rss.xml", home: "https://news.un.org/en/", lang: "EN", art: "dunia" },
-  { source: "El Pais", url: "https://feeds.elpais.com/mrss-s/pages/ep/site/english.elpais.com/portada", home: "https://english.elpais.com", lang: "EN", art: "dunia" },
-  { source: "BBC Indonesia", url: "https://feeds.bbci.co.uk/indonesia/rss.xml", home: "https://www.bbc.com/indonesia", lang: "ID", art: "transportasi-publik" },
-  { source: "Tempo", url: "https://rss.tempo.co/nasional", home: "https://www.tempo.co", lang: "ID", art: "transportasi-publik" },
-  { source: "CNN Indonesia", url: "https://www.cnnindonesia.com/rss", home: "https://www.cnnindonesia.com", lang: "ID", art: "transportasi-publik" },
+  { source: "El Pais (EN)", url: "https://feeds.elpais.com/mrss-s/pages/ep/site/english.elpais.com/portada", home: "https://english.elpais.com", lang: "EN", art: "dunia" },
 ];
 
 const namedEntities = {
@@ -248,9 +278,9 @@ const page = `<!doctype html>
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Dunia - NN Today</title>
-  <meta name="description" content="Berita dunia terkini dari berbagai penjuru: politik, ekonomi, teknologi, dan kehidupan, dirangkum dengan tautan ke sumber aslinya.">
-  <meta property="og:title" content="Dunia - NN Today">
+  <title>Berita Terkini Indonesia & Dunia - NN Today</title>
+  <meta name="description" content="Berita terkini Indonesia dan dunia dari media resmi bersumber RSS/API terbuka, dirangkum dengan tautan ke sumber aslinya.">
+  <meta property="og:title" content="Berita Terkini Indonesia & Dunia - NN Today">
   <meta property="og:type" content="website">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23c62828'/%3E%3Ctext x='32' y='42' font-family='Georgia,serif' font-size='26' font-weight='bold' fill='white' text-anchor='middle'%3ENN%3C/text%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -313,9 +343,9 @@ const page = `<!doctype html>
       <header class="world-hero">
         <img src="assets/img/dunia.jpg" alt="Foto Bumi dari luar angkasa">
         <div class="world-hero-text">
-          <span class="kicker">Dunia</span>
-          <h1>Berita dari semua penjuru dunia.</h1>
-          <p>Judul dan ringkasan terbaru dari media internasional dan Indonesia, diperbarui otomatis setiap hari. Klik berita untuk membaca di sumber aslinya.</p>
+          <span class="kicker">Indonesia & Dunia</span>
+          <h1>Berita terkini Indonesia dan dunia.</h1>
+          <p>Judul dan ringkasan terbaru dari media resmi Indonesia dan internasional yang menyediakan RSS/API terbuka, diperbarui otomatis setiap hari. Klik berita untuk membaca di sumber aslinya.</p>
           <div class="meta">
             <strong>Diperbarui ${escapeHtml(updatedLabel)}</strong><span class="sep"></span>
             <span>${items.length} berita</span><span class="sep"></span>
@@ -325,7 +355,7 @@ const page = `<!doctype html>
       </header>
 
       <div class="sec-head" style="margin-top:38px;">
-        <h2 class="sec-title">Terkini dari dunia</h2>
+        <h2 class="sec-title">Terkini Indonesia & dunia</h2>
         <a class="sec-more" href="kategori.html">Arsip portal
           <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
         </a>
@@ -336,7 +366,7 @@ ${cards}
       </div>
 
       <div class="feed-note">
-        <p><strong>Tentang halaman ini.</strong> NN Today menampilkan judul dan ringkasan singkat dengan atribusi. Hak cipta isi berita tetap milik masing-masing penerbit; tautan mengarah ke situs aslinya.</p>
+        <p><strong>Tentang halaman ini.</strong> NN Today menampilkan judul dan ringkasan singkat dengan atribusi dari sumber resmi yang menyediakan RSS/API terbuka. Hak cipta isi berita tetap milik masing-masing penerbit; tautan mengarah ke situs aslinya.</p>
         <p><strong>Sumber:</strong> ${sourceLinks}</p>
         <p>Halaman ini dibuat otomatis oleh <code>scripts/fetch-news.mjs</code> setiap hari.</p>
       </div>

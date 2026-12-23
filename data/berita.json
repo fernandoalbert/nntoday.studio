@@ -1,6 +1,106 @@
 {
-  "updatedAt": "2026-12-23T03:57:35.886Z",
+  "updatedAt": "2026-12-23T04:32:09.055Z",
   "sources": [
+    {
+      "source": "Antara News",
+      "home": "https://www.antaranews.com",
+      "lang": "ID"
+    },
+    {
+      "source": "Antara Top News",
+      "home": "https://www.antaranews.com",
+      "lang": "ID"
+    },
+    {
+      "source": "Antara Dunia",
+      "home": "https://www.antaranews.com/dunia",
+      "lang": "ID"
+    },
+    {
+      "source": "Antara Ekonomi",
+      "home": "https://www.antaranews.com/ekonomi",
+      "lang": "ID"
+    },
+    {
+      "source": "Antara Tekno",
+      "home": "https://www.antaranews.com/tekno",
+      "lang": "ID"
+    },
+    {
+      "source": "BBC Indonesia",
+      "home": "https://www.bbc.com/indonesia",
+      "lang": "ID"
+    },
+    {
+      "source": "CNN Indonesia",
+      "home": "https://www.cnnindonesia.com/nasional",
+      "lang": "ID"
+    },
+    {
+      "source": "CNN Indonesia Dunia",
+      "home": "https://www.cnnindonesia.com/internasional",
+      "lang": "ID"
+    },
+    {
+      "source": "CNN Indonesia Ekonomi",
+      "home": "https://www.cnnindonesia.com/ekonomi",
+      "lang": "ID"
+    },
+    {
+      "source": "CNN Indonesia Teknologi",
+      "home": "https://www.cnnindonesia.com/teknologi",
+      "lang": "ID"
+    },
+    {
+      "source": "CNBC Indonesia",
+      "home": "https://www.cnbcindonesia.com/news",
+      "lang": "ID"
+    },
+    {
+      "source": "CNBC Indonesia Market",
+      "home": "https://www.cnbcindonesia.com/market",
+      "lang": "ID"
+    },
+    {
+      "source": "CNBC Indonesia Tech",
+      "home": "https://www.cnbcindonesia.com/tech",
+      "lang": "ID"
+    },
+    {
+      "source": "Tempo",
+      "home": "https://www.tempo.co",
+      "lang": "ID"
+    },
+    {
+      "source": "Tempo Nasional",
+      "home": "https://www.tempo.co/nasional",
+      "lang": "ID"
+    },
+    {
+      "source": "Detik",
+      "home": "https://news.detik.com",
+      "lang": "ID"
+    },
+    {
+      "source": "Republika",
+      "home": "https://www.republika.co.id",
+      "lang": "ID"
+    },
+    {
+      "source": "SINDOnews",
+      "home": "https://www.sindonews.com",
+      "lang": "ID"
+    },
+    {
+      "source": "VOA Indonesia",
+      "home": "https://www.voaindonesia.com",
+      "lang": "ID"
+    },
+    {
+      "source": "Antara (EN)",
+      "home": "https://en.antaranews.com",
+      "lang": "EN"
+    },
     {
       "source": "BBC World",
       "home": "https://www.bbc.com/news/world",
@@ -47,6 +147,61 @@
       "lang": "EN"
     },
     {
+      "source": "ABC News",
+      "home": "https://www.abc.net.au/news",
+      "lang": "EN"
+    },
+    {
+      "source": "UN News",
+      "home": "https://news.un.org/en/",
+      "lang": "EN"
+    },
+    {
+      "source": "NBC News",
+      "home": "https://www.nbcnews.com/world",
+      "lang": "EN"
+    },
+    {
+      "source": "CBS News",
+      "home": "https://www.cbsnews.com/world/",
+      "lang": "EN"
+    },
+    {
+      "source": "Euronews",
+      "home": "https://www.euronews.com/news",
+      "lang": "EN"
+    },
+    {
+      "source": "TIME",
+      "home": "https://time.com",
+      "lang": "EN"
+    },
+    {
+      "source": "Global News",
+      "home": "https://globalnews.ca/world/",
+      "lang": "EN"
+    },
+    {
+      "source": "SCMP",
+      "home": "https://www.scmp.com/news/world",
+      "lang": "EN"
+    },
+    {
+      "source": "The Japan Times",
+      "home": "https://www.japantimes.co.jp",
+      "lang": "EN"
+    },
+    {
+      "source": "The Hindu",
+      "home": "https://www.thehindu.com/news/international/",
+      "lang": "EN"
+    },
+    {
+      "source": "Al-Monitor",
+      "home": "https://www.al-monitor.com",
+      "lang": "EN"
+    },
+    {
       "source": "AllAfrica",
       "home": "https://allafrica.com",
       "lang": "EN"
@@ -57,101 +212,391 @@
       "lang": "EN"
     },
     {
-      "source": "UN News",
-      "home": "https://news.un.org/en/",
-      "lang": "EN"
-    },
-    {
-      "source": "El Pais",
+      "source": "El Pais (EN)",
       "home": "https://english.elpais.com",
       "lang": "EN"
-    },
-    {
-      "source": "BBC Indonesia",
-      "home": "https://www.bbc.com/indonesia",
-      "lang": "ID"
-    },
-    {
-      "source": "Tempo",
-      "home": "https://www.tempo.co",
-      "lang": "ID"
-    },
-    {
-      "source": "CNN Indonesia",
-      "home": "https://www.cnnindonesia.com",
-      "lang": "ID"
     }
   ],
   "items": [
     {
-      "title": "Reaksi Anak-anak Maradona usai 6 Tenaga Medis Dihukum Dipenjara",
-      "link": "https://www.cnnindonesia.com/olahraga/20261223104035-142-1442149/reaksi-anak-anak-maradona-usai-6-tenaga-medis-dihukum-dipenjara",
-      "summary": "Anak-anak Diego Maradona menyambut positif hukuman penjara bagi enam tenaga medis yang bertanggung jawab atas kematian sang legenda Argentina.",
-      "source": "CNN Indonesia",
-      "sourceHome": "https://www.cnnindonesia.com",
+      "title": "Video: Israel Beri Tenggat 3 Bulan untuk Hamas Lucuti Senjata",
+      "link": "https://www.cnbcindonesia.com/news/20261223084243-8-796595/video-israel-beri-tenggat-3-bulan-untuk-hamas-lucuti-senjata",
+      "summary": "Israel memberikan tenggat waktu tiga bulan kepada kelompok Hamas untuk melucuti persenjataan",
+      "source": "CNBC Indonesia",
+      "sourceHome": "https://www.cnbcindonesia.com/news",
+      "lang": "ID",
+      "art": "umkm-digital",
+      "publishedAt": "2026-12-23T04:30:50.000Z"
+    },
+    {
+      "title": "Pacu Eksplorasi dan Infrastruktur Gas, Pemerintah Garap 69 Cekungan Migas yang Belum Terjamah",
+      "link": "https://www.antaranews.com/berita/5933972/pacu-eksplorasi-dan-infrastruktur-gas-pemerintah-garap-69-cekungan-migas-yang-belum-terjamah",
+      "summary": "Jakarta (ANTARA) - Pemerintah mempercepat eksplorasi minyak dan gas bumi (migas) serta pembangunan infrastruktur ...",
+      "source": "Antara News",
+      "sourceHome": "https://www.antaranews.com",
       "lang": "ID",
       "art": "transportasi-publik",
-      "publishedAt": "2026-12-23T03:51:37.000Z"
+      "publishedAt": "2026-12-23T04:30:33.000Z"
+    },
+    {
+      "title": "Gubernur Kalteng Gelar Safari Natal di Katingan, Beri Bansos dan KHBS",
+      "link": "https://www.cnnindonesia.com/nasional/20261223111634-25-1442185/gubernur-kalteng-gelar-safari-natal-di-katingan-beri-bansos-dan-khbs",
+      "summary": "Kehadiran di tengah masyarakat disebut Gubernur Kalteng sebagai wujud tanggung jawab dan komitmen pemerintah dalam memberikan perlindungan dan pelayanan.",
+      "source": "CNN Indonesia",
+      "sourceHome": "https://www.cnnindonesia.com/nasional",
+      "lang": "ID",
+      "art": "transportasi-publik",
+      "publishedAt": "2026-12-23T04:30:10.000Z"
+    },
+    {
+      "title": "SEGA ATLUS PLAY WEEKEND 2027 Hadir di Jakarta, Penggemar Bisa Jajal Tiga Game Anyar",
+      "link": "https://skor.id/posts/799339/sega-atlus-play-weekend-2027-hadir-di-jakarta-penggemar-bisa-jajal-tiga-game-anyar",
+      "summary": "Ilustrasi gameSKOR.id - SEGA kembali menghadirkan kesempatan bagi para penggemar gim di Indonesia untuk menjajal sejumlah judul terbarunya. Melalui gelaran SEGA ATLUS PLAY WEEKEND 2027, perusahaan gim asal Jepang...",
+      "source": "Republika",
+      "sourceHome": "https://www.republika.co.id",
+      "lang": "ID",
+      "art": "transportasi-publik",
+      "publishedAt": "2026-12-23T04:30:01.000Z"
+    },
+    {
+      "title": "Mahasiswa UBSI Kampus Bogor Kembangkan Website Kejaksaan Negeri Kabupaten Bogor Saat Magang",
+      "link": "https://news.republika.co.id/berita/tqhb6v490/mahasiswa-ubsi-kampus-bogor-kembangkan-website-kejaksaan-negeri-kabupaten-bogor-saat-magang",
+      "summary": "BOGOR -- Mahasiswa penerima Beasiswa Jalur Undangan (BJU) Universitas Bina Sarana Informatika (UBSI) kampus Bogor, Muhammad Naufal Aksyal, menyelesaikan program magang di Kejaksaan Negeri Kabupaten Bogor pada Jumat (4/12/2026) lalu....",
+      "source": "Republika",
+      "sourceHome": "https://www.republika.co.id",
+      "lang": "ID",
+      "art": "transportasi-publik",
+      "publishedAt": "2026-12-23T04:30:00.000Z"
+    },
+    {
+      "title": "ICC names Japan and 10 other countries to new group for contacting nonmembers",
+      "link": "https://www.japantimes.co.jp/news/2026/12/23/japan/politics/icc-dialogue-group/",
+      "summary": "The Japanese government hopes to draw on its alliance with the U.S. to play an active role in efforts to have U.S. sanctions against the court lifted.",
+      "source": "The Japan Times",
+      "sourceHome": "https://www.japantimes.co.jp",
+      "lang": "EN",
+      "art": "dunia",
+      "publishedAt": "2026-12-23T04:30:00.000Z"
+    },
+    {
+      "title": "Wastewater blockage leads to 'unpleasant' smell that woke riverside Sydney residents",
+      "link": "https://www.abc.net.au/news/2026-12-23/cooks-river-stench-keeping-sydney-residents-awake/107532128",
+      "summary": "Sydney Water says it has located and remedied the source of an unpleasant stench that has been noticed across several suburbs along the Cooks River in the city's south-west.",
+      "source": "ABC Australia",
+      "sourceHome": "https://www.abc.net.au/news",
+      "lang": "EN",
+      "art": "dunia",
+      "publishedAt": "2026-12-23T04:29:16.000Z"
+    },
+    {
+      "title": "Mulai Besok, KAI Dukung Angkutan Motor Gratis Nataru, 6.119 Calon Peserta Telah Terverifikasi",
+      "link": "https://www.antaranews.com/berita/5933969/mulai-besok-kai-dukung-angkutan-motor-gratis-nataru-6119-calon-peserta-telah-terverifikasi",
+      "summary": "PT Kereta Api Indonesia (Persero) siap mendukung pelaksanaan program Angkutan Motor Gratis (Motis) Natal 2026 dan ...",
+      "source": "Antara News",
+      "sourceHome": "https://www.antaranews.com",
+      "lang": "ID",
+      "art": "transportasi-publik",
+      "publishedAt": "2026-12-23T04:28:55.000Z"
+    },
+    {
+      "title": "Trump rules out immediate joint Iran offensive after meeting Israeli PM Eisenkot",
+      "link": "https://www.euronews.com/2026/12/23/trump-rules-out-immediate-joint-iran-offensive-after-meeting-israeli-pm-eisenkot",
+      "summary": "After meeting new Israeli Prime Minister Gadi Eisenkot at Mar-a-Lago, the US president said there are no immediate plans for a joint offensive in Iran. The pair also discussed disarming Hamas and potential Israeli troop withdrawals from Syria.",
+      "source": "Euronews",
+      "sourceHome": "https://www.euronews.com/news",
+      "lang": "EN",
+      "art": "dunia",
+      "publishedAt": "2026-12-23T04:27:00.000Z"
+    },
+    {
+      "title": "Nunggak Pajak, Bisa Disandera DJP Sampai Utang Lunas",
+      "link": "https://www.cnbcindonesia.com/news/20261223103217-4-796666/nunggak-pajak-bisa-disandera-djp-sampai-utang-lunas",
+      "summary": "Direktorat Jenderal Pajak mengungkapkan bahwa wajib pajak yang menunggak dapat dikenai penyanderaan. Proses ini adalah langkah terakhir dalam penagihan pajak.",
+      "source": "CNBC Indonesia",
+      "sourceHome": "https://www.cnbcindonesia.com/news",
+      "lang": "ID",
+      "art": "umkm-digital",
+      "publishedAt": "2026-12-23T04:25:50.000Z"
+    },
+    {
+      "title": "Didemo Terus, Mungkinkah PM Baru Israel Gadi Eisenkot Dilengserkan?",
+      "link": "https://www.cnnindonesia.com/internasional/20261223092046-120-1442112/bisakah-demo-israel-lengserkan-pemerintahan-pm-gadi-eisenkot",
+      "summary": "Demo besar-besaran masih berlangsung di jalanan ibu kota Tel Aviv demi menentang perdana menteri baru Israel, Gadi Eisenkot.",
+      "source": "CNN Indonesia Dunia",
+      "sourceHome": "https://www.cnnindonesia.com/internasional",
+      "lang": "ID",
+      "art": "dunia",
+      "publishedAt": "2026-12-23T04:25:00.000Z"
+    },
+    {
+      "title": "IKN Jadi Destinasi Wisata, Istana Presiden dan Wapres Dibuka untuk Umum",
+      "link": "https://ekbis.sindonews.com/read/1786477/34/ikn-jadi-destinasi-wisata-istana-presiden-dan-wapres-dibuka-untuk-umum-1797999123",
+      "summary": "Ibu Kota Nusantara (IKN) memanfaatkan momen libur Natal 2026 dan Tahun Baru 2027 (Nataru) untuk menarik kunjungan masyarakat.",
+      "source": "SINDOnews",
+      "sourceHome": "https://www.sindonews.com",
+      "lang": "ID",
+      "art": "transportasi-publik",
+      "publishedAt": "2026-12-23T04:23:23.000Z"
+    },
+    {
+      "title": "Honda says it will end existing joint projects with GM",
+      "link": "https://www.japantimes.co.jp/business/2026/12/23/companies/honda-gm-partnership-ends/",
+      "summary": "The partnership began in 1999, when they unveiled plans for joint engine supply, before moving to cooperation on EVs and fuel cell vehicles.",
+      "source": "The Japan Times",
+      "sourceHome": "https://www.japantimes.co.jp",
+      "lang": "EN",
+      "art": "dunia",
+      "publishedAt": "2026-12-23T04:23:00.000Z"
+    },
+    {
+      "title": "Ramai Warga Isi Tumbler di CFD, Pramono Minta Water Station PAM Jaya Ditambah",
+      "link": "https://news.detik.com/berita/d-8810420/ramai-warga-isi-tumbler-di-cfd-pramono-minta-water-station-pam-jaya-ditambah",
+      "summary": "Gubernur DKI Jakarta Pramono Anung minta PAM Jaya tambah water station gratis. Fasilitas ini penting untuk akses air bersih masyarakat, terutama saat CFD.",
+      "source": "Detik",
+      "sourceHome": "https://news.detik.com",
+      "lang": "ID",
+      "art": "transportasi-publik",
+      "publishedAt": "2026-12-23T04:22:48.000Z"
+    },
+    {
+      "title": "Backlash sparked as NSW rejects calls for moratorium on waste incinerators",
+      "link": "https://www.abc.net.au/news/2026-12-23/nsw-government-rejects-moratorium-waste-energy-projects/107531608",
+      "summary": "The NSW government rejects a parliamentary inquiry's recommendation for a moratorium on waste-to-energy technology as it looks for ways to deal with red-bin rubbish.",
+      "source": "ABC Australia",
+      "sourceHome": "https://www.abc.net.au/news",
+      "lang": "EN",
+      "art": "dunia",
+      "publishedAt": "2026-12-23T04:21:34.000Z"
+    },
+    {
+      "title": "Pramono Minta Pohon Tua di Jakarta Dipangkas Buntut Insiden Pemotor Tewas",
+      "link": "https://news.detik.com/berita/d-8810418/pramono-minta-pohon-tua-di-jakarta-dipangkas-buntut-insiden-pemotor-tewas",
+      "summary": "Gubernur DKI Jakarta Pramono Anung minta pemangkasan pohon tua setelah insiden pohon tumbang yang menewaskan pengendara motor",
+      "source": "Detik",
+      "sourceHome": "https://news.detik.com",
+      "lang": "ID",
+      "art": "transportasi-publik",
+      "publishedAt": "2026-12-23T04:21:33.000Z"
+    },
+    {
+      "title": "Indonesia Sends US$154.5mn in Aid to Rebuild Homes After Disasters",
+      "link": "https://en.tempo.co/read/2126230/indonesia-sends-us154-5mn-in-aid-to-rebuild-homes-after-disasters",
+      "summary": "Indonesia has disbursed Rp2.85tn (US$154.5mn) to help rebuild 126,638 disaster-damaged homes in Aceh, North Sumatra and West Sumatra.",
+      "source": "Tempo",
+      "sourceHome": "https://www.tempo.co",
+      "lang": "ID",
+      "art": "transportasi-publik",
+      "publishedAt": "2026-12-23T04:21:32.000Z"
+    },
+    {
+      "title": "Yogyakarta deports 29 foreigners for immigration violations",
+      "link": "https://en.antaranews.com/news/451145/yogyakarta-deports-29-foreigners-for-immigration-violations",
+      "summary": "<img src=\"https://img.antaranews.com/cache/255x170/2026/12/21/300955.jpg\" align=\"left\" border=\"0\">Yogyakarta&#39;s regional immigration office deported 29 foreign nationals in 2026 for immigration violations, ...",
+      "source": "Antara (EN)",
+      "sourceHome": "https://en.antaranews.com",
+      "lang": "EN",
+      "art": "dunia",
+      "publishedAt": "2026-12-23T04:19:00.000Z"
+    },
+    {
+      "title": "BPS Buka Suara soal Video Pengeluaran Rp22 Ribu Bukan Kategori Miskin",
+      "link": "https://www.cnnindonesia.com/ekonomi/20261223103904-92-1442148/bps-buka-suara-soal-video-pengeluaran-rp22-ribu-bukan-kategori-miskin",
+      "summary": "BPS klarifikasi video yang menyebut pengeluaran Rp22 ribu per hari tak masuk kategori miskin. BPS juga mengimbau warga untuk lebih kritis memverifikasi konten.",
+      "source": "CNN Indonesia Ekonomi",
+      "sourceHome": "https://www.cnnindonesia.com/ekonomi",
+      "lang": "ID",
+      "art": "umkm-digital",
+      "publishedAt": "2026-12-23T04:17:47.000Z"
+    },
+    {
+      "title": "From Unforgiven to Million Dollar Baby: Clint Eastwood's top films",
+      "link": "https://www.channelnewsasia.com/lifestyle/entertainment/unforgiven-million-dollar-baby-clint-eastwoods-top-films-6733251",
+      "summary": "The prolific actor and director died on Tuesday (Dec 22) at age 96.&nbsp;",
+      "source": "CNA",
+      "sourceHome": "https://www.channelnewsasia.com/asia",
+      "lang": "EN",
+      "art": "dunia",
+      "publishedAt": "2026-12-23T04:16:14.000Z"
+    },
+    {
+      "title": "Apple Peringatkan Pengguna iPhone, Ada Ancaman Serangan Hacker",
+      "link": "https://www.cnnindonesia.com/teknologi/20261223103225-185-1442146/apple-peringatkan-pengguna-iphone-ada-ancaman-serangan-hacker",
+      "summary": "Apple peringatkan pengguna iPhone tentang celah keamanan yang dapat dieksploitasi hacker. Pembaruan iOS 27.3.1 telah dirilis untuk mengatasi masalah ini.",
+      "source": "CNN Indonesia Teknologi",
+      "sourceHome": "https://www.cnnindonesia.com/teknologi",
+      "lang": "ID",
+      "art": "ai-ruang-kerja",
+      "publishedAt": "2026-12-23T04:15:36.000Z"
+    },
+    {
+      "title": "North Korea threatens to target Japan over military buildup: KCNA",
+      "link": "https://www.channelnewsasia.com/east-asia/north-korea-threatens-target-japan-military-buildup-6733381",
+      "summary": "Japan has been beefing up defence spending and security cooperation in Asia in response to frostier ties with Beijing, and has also pledged to consider acquiring nuclear-powered submarines.",
+      "source": "CNA",
+      "sourceHome": "https://www.channelnewsasia.com/asia",
+      "lang": "EN",
+      "art": "dunia",
+      "publishedAt": "2026-12-23T04:15:00.000Z"
+    },
+    {
+      "title": "Tembok Jalur Penyelamat Purworejo Ambrol: 2 Tertimpa, 1 Masih Hilang",
+      "link": "https://www.cnnindonesia.com/nasional/20261223105004-20-1442167/tembok-jalur-penyelamat-purworejo-ambrol-2-tertimpa-1-masih-hilang",
+      "summary": "Dua orang tertimbun material setelah tembok proyek di Purworejo runtuh. Satu korban berhasil dievakuasi, satu lagi masih dalam pencarian.",
+      "source": "CNN Indonesia",
+      "sourceHome": "https://www.cnnindonesia.com/nasional",
+      "lang": "ID",
+      "art": "transportasi-publik",
+      "publishedAt": "2026-12-23T04:13:24.000Z"
+    },
+    {
+      "title": "IDX Finds Suspected Stock Trading Manipulation in FUJI, CASA, NSSS",
+      "link": "https://en.tempo.co/read/2126228/idx-finds-suspected-stock-trading-manipulation-in-fuji-casa-nsss",
+      "summary": "The IDX has fined three brokerages a total of Rp1.225 billion over suspected stock trading manipulation involving FUJI, CASA, and NSSS shares.",
+      "source": "Tempo",
+      "sourceHome": "https://www.tempo.co",
+      "lang": "ID",
+      "art": "transportasi-publik",
+      "publishedAt": "2026-12-23T04:08:35.000Z"
+    },
+    {
+      "title": "Australian government bodies shut down online services over Christmas break amid cyber-attack crisis",
+      "link": "https://www.theguardian.com/australia-news/2026/dec/23/several-government-bodies-shut-down-online-services-over-christmas-break-amid-australias-cyber-attack-crisis",
+      "summary": "<p>Corporate regulator Asic apologises for disruption to business as blood donor medical records at research institute exposed</p><ul><li><p>Get our <a href=\"https://www.theguardian.com/email-newsletters?CMP=cvau_sfl\">breaking news email</a>, <a…",
+      "source": "The Guardian",
+      "sourceHome": "https://www.theguardian.com/world",
+      "lang": "EN",
+      "art": "dunia",
+      "publishedAt": "2026-12-23T04:05:09.000Z"
+    },
+    {
+      "title": "BEI Ungkap Dugaan Manipulasi Saham NSSS, Samuel Sekuritas Kena Sanksi",
+      "link": "https://www.cnbcindonesia.com/market/20261223105947-17-796681/bei-ungkap-dugaan-manipulasi-saham-nsss-samuel-sekuritas-kena-sanksi",
+      "summary": "BEI temukan indikasi manipulasi transaksi saham PT Nusantara Sawit Sejahtera. Sanksi dikenakan kepada PT Samuel Sekuritas Indonesia.",
+      "source": "CNBC Indonesia Market",
+      "sourceHome": "https://www.cnbcindonesia.com/market",
+      "lang": "ID",
+      "art": "umkm-digital",
+      "publishedAt": "2026-12-23T04:04:43.000Z"
+    },
+    {
+      "title": "Mantan Kepala PPATK Dihadirkan sebagai Ahli dalam Sidang Kasus Febrie Adriansyah",
+      "link": "https://nasional.sindonews.com/read/1786473/13/mantan-kepala-ppatk-dihadirkan-sebagai-ahli-dalam-sidang-kasus-febrie-adriansyah-1797999154",
+      "summary": "Mantan Kepala PPATK Yunus Husein dihadirkan sebagai ahli dalam sidang perkara dugaan pemerasan dan tindak pidana pencucian uang (TPPU) dengan terdakwa Febrie Adriansyah.",
+      "source": "SINDOnews",
+      "sourceHome": "https://www.sindonews.com",
+      "lang": "ID",
+      "art": "transportasi-publik",
+      "publishedAt": "2026-12-23T04:04:28.000Z"
+    },
+    {
+      "title": "Ukraine: IMF releases $1.6 billion, warns debt remains 'unsustainable'",
+      "link": "https://www.dw.com/en/ukraine-imf-releases-1-6-billion-warns-debt-remains-unsustainable/a-80283025?maca=en-rss-en-all-1573-rdf",
+      "summary": "The IMF approved another $1.6 billion for Kyiv but warned that public debt could exceed 130% of GDP by 2028, with the global lender expecting Russia's war to continue through next year.",
+      "source": "DW",
+      "sourceHome": "https://www.dw.com/en/",
+      "lang": "EN",
+      "art": "dunia",
+      "publishedAt": "2026-12-23T04:04:00.000Z"
+    },
+    {
+      "title": "Clint Eastwood, Oscar-winning director and actor, dies at 96",
+      "link": "https://www.dw.com/en/clint-eastwood-oscar-winning-director-and-actor-dies-at-96/a-80283027?maca=en-rss-en-all-1573-rdf",
+      "summary": "A spokesperson for Eastwood's family said he died peacefully of natural causes at his ranch in Carmel, California.",
+      "source": "DW",
+      "sourceHome": "https://www.dw.com/en/",
+      "lang": "EN",
+      "art": "dunia",
+      "publishedAt": "2026-12-23T04:01:00.000Z"
+    },
+    {
+      "title": "China’s modernising army makes running repairs on damaged drone with 3D printers",
+      "link": "https://www.scmp.com/news/china/military/article/3379068/chinas-modernising-army-makes-running-repairs-damaged-drone-3d-printers",
+      "summary": "Chinese military cadets have used 3D printing to repair a damaged unmanned aircraft during a field exercise, underscoring Beijing’s continuing push to modernise battle readiness. The exercise pointed to the potential of the technology to speed up equipment…",
+      "source": "SCMP",
+      "sourceHome": "https://www.scmp.com/news/world",
+      "lang": "EN",
+      "art": "dunia",
+      "publishedAt": "2026-12-23T04:00:12.000Z"
+    },
+    {
+      "title": "Agents take the wheel: Robinhood’s AI retail trading leap draws contrast with China",
+      "link": "https://www.scmp.com/business/china-business/article/3378990/agents-take-wheel-robinhoods-ai-retail-trading-leap-draws-contrast-china",
+      "summary": "US retail brokerage Robinhood has opened its platform to artificial intelligence agents that can trade stocks and other investments on behalf of clients, marking a deeper adoption of the cutting-edge technology in financial markets in contrast to China’s more…",
+      "source": "SCMP",
+      "sourceHome": "https://www.scmp.com/news/world",
+      "lang": "EN",
+      "art": "dunia",
+      "publishedAt": "2026-12-23T04:00:09.000Z"
+    },
+    {
+      "title": "Dugaan Manipulasi Saham CASA Terbongkar, Pacific Sekuritas Kena Sanksi",
+      "link": "https://www.cnbcindonesia.com/market/20261223104549-17-796671/dugaan-manipulasi-saham-casa-terbongkar-pacific-sekuritas-kena-sanksi",
+      "summary": "BEI temukan indikasi manipulasi transaksi saham PT Capital Financial Indonesia Tbk (CASA) dan menjatuhkan sanksi PT Pacific Sekuritas.",
+      "source": "CNBC Indonesia Market",
+      "sourceHome": "https://www.cnbcindonesia.com/market",
+      "lang": "ID",
+      "art": "umkm-digital",
+      "publishedAt": "2026-12-23T03:50:53.000Z"
     },
     {
       "title": "Hasil Pertemuan Perdana Trump dan Eisenkot, Bahas Iran hingga Nasib Gaza",
       "link": "https://www.cnnindonesia.com/internasional/20261223094109-134-1442122/hasil-pertemuan-perdana-trump-eisenkot-bahas-iran-hingga-nasib-gaza",
       "summary": "Pertemuan perdana Presiden AS Trump dan PM Israel Eisenkot menghasilkan beberapa sinyal penting terkait Iran, Gaza, hingga Suriah.",
-      "source": "CNN Indonesia",
-      "sourceHome": "https://www.cnnindonesia.com",
+      "source": "CNN Indonesia Dunia",
+      "sourceHome": "https://www.cnnindonesia.com/internasional",
       "lang": "ID",
-      "art": "transportasi-publik",
+      "art": "dunia",
       "publishedAt": "2026-12-23T03:50:00.000Z"
     },
     {
-      "title": "Terdakwa Kasus Motor Listrik BGN Klaim Tolak Tawaran Perusahaan China",
-      "link": "https://www.cnnindonesia.com/nasional/20261223102436-12-1442150/terdakwa-kasus-motor-listrik-bgn-klaim-tolak-tawaran-perusahaan-china",
-      "summary": "Terdakwa pengadaan motor listrik, Andri Mulyono, menolak tawaran investasi dari China untuk mendirikan pabrik di Indonesia.",
-      "source": "CNN Indonesia",
-      "sourceHome": "https://www.cnnindonesia.com",
+      "title": "Toshiba Starts Mass Production of TXZ+™ Family Entry-Class M4V Group, Standard Microcontrollers with Arm� Cortex�‑M4 Core for System Control Applications",
+      "link": "https://en.antaranews.com/news/451142/toshiba-starts-mass-production-of-txz-family-entry-class-m4v-group-standard-microcontrollers-with-arm-cortexm4-core-for-system-control-applications",
+      "summary": "<img src=\"https://img.antaranews.com/cache/255x170/2026/12/23/WhatsApp-Image-2026-12-23-at-09.52.32-1.jpg\" align=\"left\" border=\"0\">-Toshiba Electronic Devices &amp; Storage Corporation (&quot;Toshiba&quot;) has started mass production of the ...",
+      "source": "Antara (EN)",
+      "sourceHome": "https://en.antaranews.com",
+      "lang": "EN",
+      "art": "dunia",
+      "publishedAt": "2026-12-23T03:45:34.000Z"
+    },
+    {
+      "title": "BEI Denda 3 Sekuritas Rp1,22 M Imbas Dugaan Manipulasi Saham",
+      "link": "https://www.cnnindonesia.com/ekonomi/20261223102100-92-1442141/bei-denda-3-sekuritas-rp122-m-imbas-dugaan-manipulasi-saham",
+      "summary": "BEI menjatuhkan sanksi denda Rp1,225 miliar kepada tiga sekuritas terkait dugaan manipulasi transaksi saham untuk emiten FUJI, CASA, dan NSSS.",
+      "source": "CNN Indonesia Ekonomi",
+      "sourceHome": "https://www.cnnindonesia.com/ekonomi",
       "lang": "ID",
-      "art": "transportasi-publik",
-      "publishedAt": "2026-12-23T03:47:34.000Z"
+      "art": "umkm-digital",
+      "publishedAt": "2026-12-23T03:43:57.000Z"
     },
     {
-      "title": "Trump leaves veto open for chip export curb Bill",
-      "link": "https://www.channelnewsasia.com/world/donald-trump-leaves-chip-export-curb-bill-open-6733256",
-      "summary": "",
-      "source": "CNA",
-      "sourceHome": "https://www.channelnewsasia.com/asia",
-      "lang": "EN",
-      "art": "dunia",
-      "publishedAt": "2026-12-23T03:40:33.000Z"
+      "title": "Data Center Rp 830 Triliun Roboh, Pemilik Proyek Kehabisan Duit",
+      "link": "https://www.cnbcindonesia.com/tech/20261223095616-37-796639/data-center-rp-830-triliun-roboh-pemilik-proyek-kehabisan-duit",
+      "summary": "Sebuah data center senilai US$45 miliar di Virginia Barat runtuh sebagian akibat angin kencang.",
+      "source": "CNBC Indonesia Tech",
+      "sourceHome": "https://www.cnbcindonesia.com/tech",
+      "lang": "ID",
+      "art": "ai-ruang-kerja",
+      "publishedAt": "2026-12-23T03:35:00.000Z"
     },
     {
-      "title": "Adelaide MotoGP works paused after security guard's death in parklands",
-      "link": "https://www.abc.net.au/news/2026-12-23/adelaide-motogp-works-paused-after-security-guard-died/107530896",
-      "summary": "The South Australian premier says works for the MotoGP street circuit have halted temporarily after a security officer was fatally struck by an excavator in the Adelaide parklands yesterday.",
-      "source": "ABC Australia",
-      "sourceHome": "https://www.abc.net.au/news",
-      "lang": "EN",
-      "art": "dunia",
-      "publishedAt": "2026-12-23T03:39:36.000Z"
+      "title": "Link Hasil Tes Kemampuan Akademik 2026 SMA Dibuka Hari Ini",
+      "link": "https://www.cnbcindonesia.com/tech/20261223094643-37-796633/link-hasil-tes-kemampuan-akademik-2026-sma-dibuka-hari-ini",
+      "summary": "Hasil Tes Kemampuan Akademik (TKA) 2026 akan dirilis hari ini. Siswa dapat cek hasilnya secara online di pengumumantka.kemendikdasmen.go.id.",
+      "source": "CNBC Indonesia Tech",
+      "sourceHome": "https://www.cnbcindonesia.com/tech",
+      "lang": "ID",
+      "art": "ai-ruang-kerja",
+      "publishedAt": "2026-12-23T03:35:00.000Z"
     },
     {
-      "title": "Thai fintech startup Finnomena drops more than 5% on market debut",
-      "link": "https://www.channelnewsasia.com/business/thai-fintech-startup-finnomena-drops-more-5-market-debut-6733266",
-      "summary": "",
-      "source": "CNA",
-      "sourceHome": "https://www.channelnewsasia.com/asia",
-      "lang": "EN",
-      "art": "dunia",
-      "publishedAt": "2026-12-23T03:31:43.000Z"
-    },
-    {
-      "title": "Santillan banned for seven years for taking banned substance, tampering with investigation",
-      "link": "https://www.channelnewsasia.com/sport/santillan-banned-seven-years-taking-banned-substance-tampering-investigation-6733236",
-      "summary": "",
-      "source": "CNA",
-      "sourceHome": "https://www.channelnewsasia.com/asia",
-      "lang": "EN",
-      "art": "dunia",
-      "publishedAt": "2026-12-23T03:27:51.000Z"
+      "title": "Chip Nvidia Ditemukan di Drone Iran yang Serang Tentara AS",
+      "link": "https://www.cnnindonesia.com/teknologi/20261223101842-185-1442143/chip-nvidia-ditemukan-di-drone-iran-yang-serang-tentara-as",
+      "summary": "Badan Intelijen AS menemukan chip Nvidia dalam drone Iran yang menyerang fasilitas militer AS. Penemuan ini menyoroti masalah penyelundupan teknologi sensitif.",
+      "source": "CNN Indonesia Teknologi",
+      "sourceHome": "https://www.cnnindonesia.com/teknologi",
+      "lang": "ID",
+      "art": "ai-ruang-kerja",
+      "publishedAt": "2026-12-23T03:27:18.000Z"
     },
     {
       "title": "Plane’s dicey landing in Las Vegas",
@@ -167,7 +612,7 @@
       "title": "Picklum says spot at surfing's pinnacle 'indisputable' after latest title",
       "link": "https://www.abc.net.au/news/2026-12-23/surfing-picklum-indisputable-after-latest-world-title/107531918",
       "summary": "Molly Picklum reflects on her legacy after downing two giants of surfing to claim her latest world championship.",
-      "source": "ABC Australia",
+      "source": "ABC News",
       "sourceHome": "https://www.abc.net.au/news",
       "lang": "EN",
       "art": "dunia",
@@ -177,11 +622,21 @@
       "title": "Queensland Origin forward signs with Cowboys after release from Dolphins",
       "link": "https://www.abc.net.au/news/2026-12-23/tom-gilbert-cowboys-deal-dolphins-release/107531920",
       "summary": "Queensland State of Origin forward Tom Gilbert has ended his time with the Dolphins effective immediately, returning to the North Queensland Cowboys.",
-      "source": "ABC Australia",
+      "source": "ABC News",
       "sourceHome": "https://www.abc.net.au/news",
       "lang": "EN",
       "art": "dunia",
       "publishedAt": "2026-12-23T03:05:47.000Z"
+    },
+    {
+      "title": "PLN perkuat keandalan infrastruktur kelistrikan Papua jelang Nataru",
+      "link": "https://www.antaranews.com/berita/5933849/pln-perkuat-keandalan-infrastruktur-kelistrikan-papua-jelang-nataru",
+      "summary": "PT PLN (Persero) memperkuat kesiapan infrastruktur kelistrikan di Papua untuk menjaga keandalan pasokan listrik selama ...",
+      "source": "Antara Top News",
+      "sourceHome": "https://www.antaranews.com",
+      "lang": "ID",
+      "art": "transportasi-publik",
+      "publishedAt": "2026-12-23T02:55:57.000Z"
     },
     {
       "title": "UN says ‘exceptional’ El Nino will peak in January, then remain strong",
@@ -194,14 +649,14 @@
       "publishedAt": "2026-12-23T02:55:49.000Z"
     },
     {
-      "title": "Anthropic’s safety controls cannot stop rogue AI, report finds",
-      "link": "https://www.aljazeera.com/economy/2026/12/23/anthropics-safety-controls-insufficient-to-stop-rogue-ai-researchers-say?traffic_source=rss",
-      "summary": "AI agents had 'many straightforward opportunities' to subvert oversight, METR report says.",
-      "source": "Al Jazeera",
-      "sourceHome": "https://www.aljazeera.com",
-      "lang": "EN",
-      "art": "dunia",
-      "publishedAt": "2026-12-23T02:55:23.000Z"
+      "title": "Penerbangan di Bandara Babullah Ternate kembali beroperasi normal",
+      "link": "https://www.antaranews.com/berita/5933840/penerbangan-di-bandara-babullah-ternate-kembali-beroperasi-normal",
+      "summary": "Aktivitas penerbangan di Bandara Sultan Babullah Ternate, Maluku Utara, Rabu, kembali berjalan normal setelah ...",
+      "source": "Antara Top News",
+      "sourceHome": "https://www.antaranews.com",
+      "lang": "ID",
+      "art": "transportasi-publik",
+      "publishedAt": "2026-12-23T02:50:15.000Z"
     },
     {
       "title": "Jess Wilson fails in bid to pass protest laws ahead of Invasion Day rally as Victorian Greens, Labor and One Nation join forces",
@@ -234,14 +689,14 @@
       "publishedAt": "2026-12-23T02:22:24.000Z"
     },
     {
-      "title": "Australian government bodies shut down online services over Christmas break amid cyber-attack crisis",
-      "link": "https://www.theguardian.com/australia-news/2026/dec/23/several-government-bodies-shut-down-online-services-over-christmas-break-amid-australias-cyber-attack-crisis",
-      "summary": "<p>Corporate regulator Asic apologises for disruption to business as blood donor medical records at research institute exposed</p><ul><li><p>Get our <a href=\"https://www.theguardian.com/email-newsletters?CMP=cvau_sfl\">breaking news email</a>, <a…",
-      "source": "The Guardian",
-      "sourceHome": "https://www.theguardian.com/world",
+      "title": "Key takeaways from Donald Trump-Gadi Eisenkot meeting",
+      "link": "https://www.thehindu.com/news/international/key-takeaways-from-donald-trump-gadi-eisenkot-meeting/article71847566.ece",
+      "summary": "This is the first meeting between the two leaders after Mr. Eisenkot had taken charge as new Israeli PM",
+      "source": "The Hindu",
+      "sourceHome": "https://www.thehindu.com/news/international/",
       "lang": "EN",
       "art": "dunia",
-      "publishedAt": "2026-12-23T02:12:44.000Z"
+      "publishedAt": "2026-12-23T02:19:00.000Z"
     },
     {
       "title": "Hollywood star and Oscar-winning director Clint Eastwood dies at 96",
@@ -254,14 +709,14 @@
       "publishedAt": "2026-12-23T02:10:52.000Z"
     },
     {
-      "title": "Clint Eastwood, colossus of American cinema over eight decades, dies aged 96",
-      "link": "https://www.theguardian.com/film/2026/dec/23/clint-eastwood-dies-actor-director-dead-aged-96",
-      "summary": "<p>After the ‘training ground’ of TV western Rawhide, Eastwood went on to huge success directing and acting across many genres in a landmark Hollywood career</p><ul><li><p><a…",
-      "source": "The Guardian",
-      "sourceHome": "https://www.theguardian.com/world",
+      "title": "Severe storms threaten to snarl holiday travel in U.S. as Seattle faces lingering power outages",
+      "link": "https://www.thehindu.com/news/international/severe-storms-threaten-to-snarl-holiday-travel-in-us-as-seattle-faces-lingering-power-outages/article71847531.ece",
+      "summary": "Transportation officials are racing to get the nation’s airports and highways ready for severe weather as storms threaten to disrupt holiday travel",
+      "source": "The Hindu",
+      "sourceHome": "https://www.thehindu.com/news/international/",
       "lang": "EN",
       "art": "dunia",
-      "publishedAt": "2026-12-23T02:07:09.000Z"
+      "publishedAt": "2026-12-23T01:56:38.000Z"
     },
     {
       "title": "Clint Eastwood, iconic movie star and Oscar-winning director, dies at 96",
@@ -274,17 +729,7 @@
       "publishedAt": "2026-12-23T01:55:50.000Z"
     },
     {
-      "title": "Senegal secures $2 billion IMF loan as debt restructuring looms",
-      "link": "https://www.france24.com/en/africa/20261223-senegal-secures-2-billion-imf-loan-as-debt-restructuring-looms",
-      "summary": "On Monday, Senegal secured a $2 billion IMF rescue programme as it confronts a debt crisis fuelled by years of undisclosed borrowing. The West African nation must now negotiate $6.55 billion in creditor relief to help close an $11.3 billion financing gap and…",
-      "source": "France 24",
-      "sourceHome": "https://www.france24.com/en/",
-      "lang": "EN",
-      "art": "dunia",
-      "publishedAt": "2026-12-23T01:54:07.000Z"
-    },
-    {
-      "title": "Satgas Tim Penatar Pemerintah (TPP) lawan disinformasi mulai bekerja Januari 2027 – 'Ini seperti humas pemerintah dan rawan bungkam suara kritis'",
+      "title": "Satgas disinformasi mulai bekerja Januari 2027 – 'Ini seperti humas pemerintah dan rawan bungkam suara kritis'",
       "link": "https://www.bbc.com/indonesia/articles/cqm22nr4xnk4o?at_medium=RSS&at_campaign=rss",
       "summary": "Pembentukan Satgas Tim Penatar Pemerintah (TPP) untuk melawan disinformasi dinilai akademisi dan masyarakat sipil tidak tepat sasaran dan cenderung berfungsi sebagai humas pemerintah. Bahkan keberadaannya rawan membungkam suara kritis yang selama ini muncul.",
       "source": "BBC Indonesia",
@@ -292,6 +737,16 @@
       "lang": "ID",
       "art": "transportasi-publik",
       "publishedAt": "2026-12-23T01:38:29.000Z"
+    },
+    {
+      "title": "Eisenkot holds first face-to-face meeting with Trump",
+      "link": "https://www.cbsnews.com/news/gadi-eisenkot-president-trump-iran-regime-change-funding-first-meeting/",
+      "summary": "In a joint news briefing, President Trump indicated that both Eisenkot and his predecessor, former Israeli Prime Minister Benjamin Netanyahu, understood that the U.S. was halting military aid to Israel.",
+      "source": "CBS News",
+      "sourceHome": "https://www.cbsnews.com/world/",
+      "lang": "EN",
+      "art": "dunia",
+      "publishedAt": "2026-12-23T01:14:00.000Z"
     },
     {
       "title": "Trump confirms deal to sell historic property near White House to his library foundation",
@@ -314,14 +769,24 @@
       "publishedAt": "2026-12-23T00:55:43.000Z"
     },
     {
-      "title": "IMF warns on Ukraine debt despite $1.6 billion funding as war drags on",
-      "link": "https://www.arabnews.com/world/imf-warns-on-ukraine-debt-despite-16-billion-funding-as-war-drags-on-3017477",
-      "summary": "The International Monetary Fund warned that Ukraine’s debt remained “unsustainable” without further restructuring as Russia’s prolonged war increased its financing needs, despite approving about $1.6 billion in fresh funding. The IMF’s board on Tuesday…",
-      "source": "Arab News",
-      "sourceHome": "https://www.arabnews.com",
+      "title": "What we know about MERS as Chinese officials report 3 confirmed cases",
+      "link": "https://www.cbsnews.com/video/what-we-know-mers-chinese-officials-report-3-confirmed-cases/",
+      "summary": "Health officials are looking into MERS, or Middle East respiratory syndrome, in China. At least one person among three known cases has died, according to Chinese officials. Dr. Jon LaPook has more on the coronavirus infection.",
+      "source": "CBS News",
+      "sourceHome": "https://www.cbsnews.com/world/",
       "lang": "EN",
       "art": "dunia",
-      "publishedAt": "2026-12-23T00:52:30.000Z"
+      "publishedAt": "2026-12-23T00:27:29.000Z"
+    },
+    {
+      "title": "How Trump and Eisenkot's wartime partnership could affect relations in the Middle East",
+      "link": "https://www.nbcnews.com/video/how-trump-and-eisenkot-s-wartime-partnership-could-affect-relations-in-the-middle-east-275754053998",
+      "summary": "President Trump met with Israeli Prime Minister Gadi Eisenkot for the first time after the latter replaced Benjamin Netanyahu. NBC News' Matt Bradley and Garrett Haake discuss how the leaders' new partnership could affect relations with Iran, Gaza, the West…",
+      "source": "NBC News",
+      "sourceHome": "https://www.nbcnews.com/world",
+      "lang": "EN",
+      "art": "dunia",
+      "publishedAt": "2026-12-23T00:13:14.000Z"
     },
     {
       "title": "Tujuh penemuan sains terbesar 2026, termasuk penemuan lukisan gua tertua di dunia di Indonesia",
@@ -334,6 +799,16 @@
       "publishedAt": "2026-12-22T23:48:09.000Z"
     },
     {
+      "title": "US warns hostilities with Iran may “escalate rapidly” as Iranian attacks and Hormuz clashes intensify",
+      "link": "https://www.euronews.com/2026/12/23/us-warns-hostilities-with-iran-may-escalate-rapidly-as-iranian-attacks-and-hormuz-clashes-",
+      "summary": "A sudden increase in the cycle of violence between the US and Iran, together with new attacks in Hormuz, bring renewed volatility to the Gulf, while the UN is citing a rare \"progress\" in talks to secure humanitarian vessels passage through the key waterway.",
+      "source": "Euronews",
+      "sourceHome": "https://www.euronews.com/news",
+      "lang": "EN",
+      "art": "dunia",
+      "publishedAt": "2026-12-22T23:21:40.000Z"
+    },
+    {
       "title": "On Israeli Streets and U.S. Media, Netanyahu Pushes to Topple New Government",
       "link": "https://www.nytimes.com/2026/12/22/world/middleeast/netanyahu-undermine-eisenkot-government.html",
       "summary": "The former prime minister took his campaign to the American airwaves shortly before his successor, Gadi Eisenkot, was set to meet President Trump.",
@@ -342,106 +817,6 @@
       "lang": "EN",
       "art": "dunia",
       "publishedAt": "2026-12-22T23:21:32.000Z"
-    },
-    {
-      "title": "Trump meets new Israeli PM Eisenkot for first time",
-      "link": "https://www.dw.com/en/trump-meets-new-israeli-pm-eisenkot-for-first-time/a-80282555?maca=en-rss-en-all-1573-rdf",
-      "summary": "The two leaders met for the first time since Eisenkot took over as Israel's leader. Trump said that \"there's no immediate plan\" for a new attack on Iran.",
-      "source": "DW",
-      "sourceHome": "https://www.dw.com/en/",
-      "lang": "EN",
-      "art": "dunia",
-      "publishedAt": "2026-12-22T22:22:00.000Z"
-    },
-    {
-      "title": "New Israeli PM Eisenkot meets Trump for first time, with Iran high on agenda",
-      "link": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
-      "summary": "Israel's new prime minister flies to Florida on a trip which will set the tone of his relationship with Donald Trump.",
-      "source": "BBC World",
-      "sourceHome": "https://www.bbc.com/news/world",
-      "lang": "EN",
-      "art": "dunia",
-      "publishedAt": "2026-12-22T22:17:03.000Z"
-    },
-    {
-      "title": "Russia strikes Kyiv ahead of Christmas ceasefire — mayor",
-      "link": "https://www.dw.com/en/russia-strikes-kyiv-ahead-of-christmas-ceasefire-mayor/a-80282545?maca=en-rss-en-all-1573-rdf",
-      "summary": "Russian attacks on the southern Ukrainian city of Zaporizhzhia killed six people and wounded nine others, including a child, Ukraine’s State Emergency Service said.",
-      "source": "DW",
-      "sourceHome": "https://www.dw.com/en/",
-      "lang": "EN",
-      "art": "dunia",
-      "publishedAt": "2026-12-22T21:59:00.000Z"
-    },
-    {
-      "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
-      "link": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
-      "summary": "The strikes on bridges come as Ukraine says it has successfully launched a new domestically produced ballistic missile.",
-      "source": "BBC World",
-      "sourceHome": "https://www.bbc.com/news/world",
-      "lang": "EN",
-      "art": "dunia",
-      "publishedAt": "2026-12-22T21:32:03.000Z"
-    },
-    {
-      "title": "SpaceX achieves historic milestone in bid for fully reusable rockets",
-      "link": "https://www.dw.com/en/spacex-achieves-historic-milestone-in-bid-for-fully-reusable-rockets/a-80282430?maca=en-rss-en-all-1573-rdf",
-      "summary": "SpaceX has successfully recovered both stages of its Starship rocket from a single mission for the first time, marking a major step toward reducing spaceflight costs.",
-      "source": "DW",
-      "sourceHome": "https://www.dw.com/en/",
-      "lang": "EN",
-      "art": "dunia",
-      "publishedAt": "2026-12-22T21:25:00.000Z"
-    },
-    {
-      "title": "Prosecutors Say a Vampire Novel Inspired a Murder. They Arrested Its Author.",
-      "link": "https://www.nytimes.com/2026/12/22/world/americas/mexico-novel-killing-author-arrested.html",
-      "summary": "The Mexican authorities charged the author of a 2013 novel with inspiring a crime that took place last year.",
-      "source": "The New York Times",
-      "sourceHome": "https://www.nytimes.com/section/world",
-      "lang": "EN",
-      "art": "dunia",
-      "publishedAt": "2026-12-22T21:00:49.000Z"
-    },
-    {
-      "title": "Pets, the new darlings of a China shaped by the one-child policy",
-      "link": "https://english.elpais.com/international/2026-12-22/pets-the-new-darlings-of-a-china-shaped-by-the-one-child-policy.html",
-      "summary": "In 2025, there were more than 120 million pet dogs and cats in urban areas, fueling an industry worth $45 billion a year",
-      "source": "El Pais",
-      "sourceHome": "https://english.elpais.com",
-      "lang": "EN",
-      "art": "dunia",
-      "publishedAt": "2026-12-22T20:26:04.000Z"
-    },
-    {
-      "title": "Sufjan Stevens and the miracle of beautiful Christmas carols",
-      "link": "https://english.elpais.com/culture/2026-12-22/sufjan-stevens-and-the-miracle-of-beautiful-christmas-carols.html",
-      "summary": "The Detroit singer-songwriter elevates this music like no one else with an anthology drawn from his 10 holiday albums. And no other seasonal release, from Alanis Morissette to Lana Del Rey, comes close",
-      "source": "El Pais",
-      "sourceHome": "https://english.elpais.com",
-      "lang": "EN",
-      "art": "dunia",
-      "publishedAt": "2026-12-22T19:32:11.000Z"
-    },
-    {
-      "title": "Nathan Fielder, the master of awkwardness behind ‘You Can See Everything’: ‘I love meeting weird people’",
-      "link": "https://english.elpais.com/people/2026-12-22/nathan-fielder-the-master-of-awkwardness-behind-you-can-see-everything-i-love-meeting-weird-people.html",
-      "summary": "The Canadian filmmaker is generating Oscar buzz with his portrait of Elizabeth Holmes, the convicted Theranos founder, in a documentary that challenges audiences to distinguish fact from fiction",
-      "source": "El Pais",
-      "sourceHome": "https://english.elpais.com",
-      "lang": "EN",
-      "art": "dunia",
-      "publishedAt": "2026-12-22T17:45:25.000Z"
-    },
-    {
-      "title": "Nigeria: 2027 - We'll Back Candidates Committed to Protecting Lives - Northern Christians",
-      "link": "https://allafrica.com/stories/202612220523.html",
-      "summary": "[Leadership] The Arewa Christians and Indigenous Pastors Association (ACIPA) has said it will endorse only candidates committed to protecting lives and property in the 2027 general elections.",
-      "source": "AllAfrica",
-      "sourceHome": "https://allafrica.com",
-      "lang": "EN",
-      "art": "dunia",
-      "publishedAt": "2026-12-22T16:01:15.000Z"
     }
   ]
 }
