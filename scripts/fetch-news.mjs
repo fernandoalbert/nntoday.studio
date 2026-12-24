@@ -314,9 +314,9 @@ const page = `<!doctype html>
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Berita Terkini Indonesia & Dunia - NN Today</title>
+  <title>Berita Terkini Berita Terkini - NN Today</title>
   <meta name="description" content="Berita terkini Indonesia dan dunia dari media resmi bersumber RSS/API terbuka, dirangkum dengan tautan ke sumber aslinya.">
-  <meta property="og:title" content="Berita Terkini Indonesia & Dunia - NN Today">
+  <meta property="og:title" content="Berita Terkini Berita Terkini - NN Today">
   <meta property="og:type" content="website">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23c62828'/%3E%3Ctext x='32' y='42' font-family='Georgia,serif' font-size='26' font-weight='bold' fill='white' text-anchor='middle'%3ENN%3C/text%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -361,7 +361,7 @@ const page = `<!doctype html>
     <nav class="mainnav" id="mainnav" aria-label="Navigasi utama">
       <div class="wrap mainnav-in">
         <a href="index.html">Beranda</a>
-        <a href="dunia.html" class="active">Dunia</a>
+        <a href="dunia.html" class="active">Terkini</a>
         <a href="kategori.html?kategori=nasional">Nasional</a>
         <a href="kategori.html?kategori=bisnis">Bisnis</a>
         <a href="kategori.html?kategori=teknologi">Teknologi</a>
@@ -379,7 +379,7 @@ const page = `<!doctype html>
       <header class="world-hero">
         <img src="assets/img/dunia.jpg" alt="Foto Bumi dari luar angkasa">
         <div class="world-hero-text">
-          <span class="kicker">Indonesia & Dunia</span>
+          <span class="kicker">Berita Terkini</span>
           <h1>Berita terkini Indonesia dan dunia.</h1>
           <p>Judul dan ringkasan terbaru dari media resmi Indonesia dan internasional yang menyediakan RSS/API terbuka, diperbarui otomatis setiap hari. Klik berita untuk membaca di sumber aslinya.</p>
           <div class="meta">
@@ -430,7 +430,7 @@ ${cards}
           <ul>
             <li><a href="kategori.html?kategori=hiburan">Hiburan</a></li>
             <li><a href="kategori.html?kategori=gaya">Gaya Hidup</a></li>
-            <li><a href="dunia.html">Dunia</a></li>
+            <li><a href="dunia.html">Terkini</a></li>
             <li><a href="kategori.html">Semua Berita</a></li>
           </ul>
         </div>
