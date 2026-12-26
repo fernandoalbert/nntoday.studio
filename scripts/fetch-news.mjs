@@ -288,26 +288,56 @@ for (const item of items) {
     homePicks.push(item);
     homeSources.add(item.source);
   }
-  if (homePicks.length === 3) {
+  if (homePicks.length === 5) {
     break;
   }
 }
 
-const homeRows = homePicks.map((item) => {
+const homeRows = homePicks.map((item, idx) => {
   const img = item.image ? escapeHtml(item.image) : `assets/img/${item.art}.jpg`;
   const ref = item.image ? ` referrerpolicy="no-referrer"` : "";
+  const safeTitle = escapeHtml(item.title);
+  const safeLink = escapeHtml(item.link);
+  const safeSource = escapeHtml(item.source);
+  const safeDate = escapeHtml(formatShortDate(item.publishedAt));
+  const safeLang = escapeHtml(item.lang);
+  const safeSummary = escapeHtml(item.summary || "");
+  if (idx === 0) {
+    return `
+              <article class="feed-lead">
+                <a class="feed-lead-media" href="${safeLink}" target="_blank" rel="noopener noreferrer nofollow" tabindex="-1" aria-hidden="true">
+                  <img src="${img}" alt="" width="960" height="540" loading="lazy"${ref} onerror="this.onerror=null;this.src='assets/img/${item.art}.jpg';">
+                </a>
+                <div class="feed-lead-body">
+                  <div class="feed-top">
+                    <span class="source-badge">${safeSource}</span>
+                    <span class="lang-chip">${safeLang}</span>
+                    <time class="feed-time" datetime="${escapeHtml(item.publishedAt)}">${safeDate}</time>
+                  </div>
+                  <h3><a href="${safeLink}" target="_blank" rel="noopener noreferrer nofollow">${safeTitle}</a></h3>
+                  ${safeSummary ? `<p>${safeSummary}</p>` : ""}
+                  <a class="feed-link" href="${safeLink}" target="_blank" rel="noopener noreferrer nofollow">Baca selengkapnya di ${safeSource}
+                    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M7 17 17 7M9 7h8v8"/></svg>
+                  </a>
+                </div>
+              </article>`;
+  }
   return `
-              <article class="row">
-                <a class="thumb" href="${escapeHtml(item.link)}" target="_blank" rel="noopener noreferrer nofollow" tabindex="-1" aria-hidden="true">
-                  <img src="${img}" alt="" width="92" height="72" loading="lazy"${ref} onerror="this.onerror=null;this.src='assets/img/${item.art}.jpg';">
+              <article class="feed-mini">
+                <a class="thumb" href="${safeLink}" target="_blank" rel="noopener noreferrer nofollow" tabindex="-1" aria-hidden="true">
+                  <img src="${img}" alt="" width="120" height="84" loading="lazy"${ref} onerror="this.onerror=null;this.src='assets/img/${item.art}.jpg';">
                 </a>
                 <div>
-                  <span class="kicker">${escapeHtml(item.source)}</span>
-                  <h3><a href="${escapeHtml(item.link)}" target="_blank" rel="noopener noreferrer nofollow">${escapeHtml(item.title)}</a></h3>
-                  <div class="meta"><span>${escapeHtml(formatShortDate(item.publishedAt))}</span><span class="sep"></span><span>${escapeHtml(item.lang)}</span></div>
+                  <div class="feed-top"><span class="source-badge">${safeSource}</span><time class="feed-time" datetime="${escapeHtml(item.publishedAt)}">${safeDate}</time></div>
+                  <h4><a href="${safeLink}" target="_blank" rel="noopener noreferrer nofollow">${safeTitle}</a></h4>
                 </div>
               </article>`;
 }).join("\n");
+
+const homeBlock = homePicks.length ? `
+            <div class="feed-home">
+${homeRows}
+            </div>` : homeRows;
 
 const page = `<!doctype html>
 <html lang="id">
@@ -465,7 +495,7 @@ await writeFile(resolve(root, "data", "berita.json"), JSON.stringify({
 }, null, 2) + "\n", "utf8");
 await writeFile(resolve(root, "dunia.html"), page, "utf8");
 
-// Perbarui blok "Dari Dunia" di beranda bila penandanya tersedia.
+// Perbarui blok "Berita Terkini" di beranda bila penandanya tersedia.
 try {
   const indexPath = resolve(root, "index.html");
   let indexHtml = await readFile(indexPath, "utf8");
@@ -474,9 +504,9 @@ try {
   const startAt = indexHtml.indexOf(start);
   const endAt = indexHtml.indexOf(end);
   if (startAt !== -1 && endAt > startAt) {
-    indexHtml = indexHtml.slice(0, startAt + start.length) + "\n" + homeRows + "\n              " + indexHtml.slice(endAt);
+    indexHtml = indexHtml.slice(0, startAt + start.length) + "\n" + homeBlock + "\n              " + indexHtml.slice(endAt);
     await writeFile(indexPath, indexHtml, "utf8");
-    console.log("Beranda diperbarui dengan 3 berita dunia terbaru.");
+    console.log("Beranda diperbarui dengan 5 berita terkini.");
   }
 } catch (error) {
   console.warn(`[lewati] beranda: ${error.message}`);

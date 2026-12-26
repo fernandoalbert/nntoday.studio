@@ -1467,3 +1467,24 @@ button { font: inherit; cursor: pointer; }
 .feed-card p { margin: 0 0 10px; color: var(--muted); }
 .feed-link { font-weight: 600; color: var(--accent); }
 @media (max-width: 720px) { .feed-card { grid-template-columns: 1fr; } .feed-img { aspect-ratio: 16 / 9; } }
+
+/* Portal home: Berita Terkini */
+.portal-top { margin: 8px 0 34px; padding-bottom: 28px; border-bottom: 1px solid var(--line); }
+.feed-home { display: grid; grid-template-columns: minmax(0, 1.55fr) minmax(0, 1fr); gap: 30px; align-items: start; }
+.feed-lead-media { display:block; }
+.feed-lead-media img { width:100%; aspect-ratio:16/9; object-fit:cover; border-radius: 12px; display:block; background:#e9ecef; }
+.feed-lead-body { padding-top: 14px; }
+.feed-lead h3 { margin: 8px 0 10px; font-size: clamp(1.6rem, 2.8vw, 2.35rem); line-height: 1.18; font-family: var(--serif, Georgia, serif); letter-spacing: -0.01em; }
+.feed-lead h3 a { color: inherit; text-decoration: none; }
+.feed-lead h3 a:hover { color: var(--accent); }
+.feed-lead p { margin: 0 0 12px; color: var(--muted); font-size: 1rem; line-height: 1.7; }
+.feed-mini { display:grid; grid-template-columns: 118px 1fr; gap: 14px; padding: 14px 0; border-bottom: 1px solid var(--line); align-items: start; }
+.feed-mini:first-of-type { padding-top: 0; }
+.feed-mini .thumb img { width:118px; height:84px; object-fit:cover; border-radius: 10px; display:block; background:#e9ecef; }
+.feed-mini h4 { margin: 6px 0 0; font-size: 1rem; line-height: 1.38; font-family: var(--serif, Georgia, serif); }
+.feed-mini h4 a { color: inherit; text-decoration: none; }
+.feed-mini h4 a:hover { color: var(--accent); }
+.feed-mini .feed-top { margin-bottom: 0; gap: 6px 8px; }
+.feed-home .feed-link { display:inline-flex; align-items:center; gap:8px; }
+@media (max-width: 980px) { .feed-home { grid-template-columns: 1fr; gap: 10px; } .feed-lead { padding-bottom: 18px; border-bottom: 1px solid var(--line); } }
+@media (max-width: 720px) { .feed-mini { grid-template-columns: 92px 1fr; } .feed-mini .thumb img { width:92px; height:72px; } }
