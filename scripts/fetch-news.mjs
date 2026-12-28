@@ -17,6 +17,7 @@ const SUMMARY_LIMIT = 260;
 
 const FEEDS = [
   // Indonesia (RSS resmi, terbuka)
+  { source: "iNews.id", url: "https://www.inews.id/feed", home: "https://www.inews.id", lang: "ID", art: "transportasi-publik" },
   { source: "Antara News", url: "https://www.antaranews.com/rss/terkini.xml", home: "https://www.antaranews.com", lang: "ID", art: "transportasi-publik" },
   { source: "Antara Top News", url: "https://www.antaranews.com/rss/top-news.xml", home: "https://www.antaranews.com", lang: "ID", art: "transportasi-publik" },
   { source: "Antara Dunia", url: "https://www.antaranews.com/rss/dunia.xml", home: "https://www.antaranews.com/dunia", lang: "ID", art: "dunia" },
@@ -170,6 +171,7 @@ function parseFeed(xml, feed) {
     const rawSummary = tag(block, "description") || tag(block, "summary") || tag(block, "content:encoded");
     const summary = truncate(clean(rawSummary), SUMMARY_LIMIT);
     const image = itemImage(block);
+    const kanal = clean(tag(block, "category")) || feed.source;
     const rawDate = clean(tag(block, "pubDate")) || clean(tag(block, "published")) || clean(tag(block, "updated")) || clean(tag(block, "dc:date"));
     const date = rawDate ? new Date(rawDate) : null;
     const timestamp = date && !Number.isNaN(date.getTime()) ? date.getTime() : 0;
@@ -178,6 +180,7 @@ function parseFeed(xml, feed) {
       link,
       summary,
       image,
+      kanal,
       source: feed.source,
       sourceHome: feed.home,
       lang: feed.lang,
