@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T13:03:34.424Z",
+  "updatedAt": "2027-01-02T13:10:34.520Z",
   "sources": [
     {
       "source": "iNews.id",
@@ -224,6 +224,30 @@
   ],
   "items": [
     {
+      "title": "Hezbollah condemns ‘Israeli-American aggression’ against Iran",
+      "link": "https://www.arabnews.com/middle-east/hezbollah-condemns-israeli-american-aggression-against-iran-3018576",
+      "summary": "BEIRUT: Lebanon’s Hezbollah condemned on Saturday what it called “barbaric Israeli-American aggression” against its chief backer Iran, with which it expressed its “full solidarity.” The group said it “stood alongside” Tehran, which it backed in the first…",
+      "image": "https://assets.maestronewsroom.com/media/shared/wires/ap/20261227/12710f082957-Lebanon_Israel_Hezbollah_335_--35712.jpg",
+      "kanal": "Middle East",
+      "source": "Arab News",
+      "sourceHome": "https://www.arabnews.com",
+      "lang": "EN",
+      "art": "dunia",
+      "publishedAt": "2027-01-02T13:09:58.000Z"
+    },
+    {
+      "title": "Pencarian 14 Korban Banjir di Parimo Nihil, Operasi SAR Dilanjut Besok",
+      "link": "https://www.cnnindonesia.com/nasional/20270102185648-20-1445521/pencarian-14-korban-banjir-di-parimo-nihil-operasi-sar-dilanjut-besok",
+      "summary": "Pencarian 14 korban banjir di Parigi Moutong hari ini nihil. Operasi SAR akan dilanjutkan pada Minggu, 3 Januari besok.",
+      "image": "https://akcdn.detik.net.id/visual/2027/01/02/banjir-parigi-moutong-1798869695279_169.jpeg?w=360&q=90",
+      "kanal": "CNN Indonesia",
+      "source": "CNN Indonesia",
+      "sourceHome": "https://www.cnnindonesia.com/nasional",
+      "lang": "ID",
+      "art": "transportasi-publik",
+      "publishedAt": "2027-01-02T13:08:00.000Z"
+    },
+    {
       "title": "Live Updates: Iran Fires Missiles Across Middle East in Retaliation for U.S.-Israeli Strikes",
       "link": "https://www.nytimes.com/live/2027/01/02/world/iran-war-trump-strikes",
       "summary": "The massive U.S.-Israeli assault plunged the region back into uncertainty without a clear end game. President Trump has yet to clearly define his war aims, other than telling The New York Times that he wanted “victory.”",
@@ -233,7 +257,79 @@
       "sourceHome": "https://www.nytimes.com/section/world",
       "lang": "EN",
       "art": "dunia",
-      "publishedAt": "2027-01-02T13:01:26.000Z"
+      "publishedAt": "2027-01-02T13:07:57.000Z"
+    },
+    {
+      "title": "Why Some Seoul Nightclubs Won’t Let You in if You’re Over 29",
+      "link": "https://www.nytimes.com/2027/01/02/world/asia/seoul-korea-hongdae-nightclubs-age-limit.html",
+      "summary": "Unofficial restrictions at clubs in Seoul cater to Gen Z revelers by keeping millennials out. They reflect gentrification and South Korean social norms.",
+      "image": "",
+      "kanal": "Bars and Nightclubs",
+      "source": "The New York Times",
+      "sourceHome": "https://www.nytimes.com/section/world",
+      "lang": "EN",
+      "art": "dunia",
+      "publishedAt": "2027-01-02T13:06:19.000Z"
+    },
+    {
+      "title": "Gubernur Maluku ajak pemuda teladani patriotisme M.C Tijahahu",
+      "link": "https://www.antaranews.com/berita/5947571/gubernur-maluku-ajak-pemuda-teladani-patriotisme-mc-tijahahu",
+      "summary": "Gubernur Maluku Hendrik Lewerissa mengajak generasi muda meneladani semangat patriotisme Pahlawan Nasional Martha ...",
+      "image": "https://img.antaranews.com/cache/800x533/2027/01/02/PHOTO-2027-01-02-20-40-33.jpg",
+      "kanal": "Antara News",
+      "source": "Antara News",
+      "sourceHome": "https://www.antaranews.com",
+      "lang": "ID",
+      "art": "transportasi-publik",
+      "publishedAt": "2027-01-02T13:04:47.000Z"
+    },
+    {
+      "title": "Kepala Bakom Sebut Peringatan 'Poco-Poco' Wapres Amran Sejalan Pemikiran Presiden Prabowo",
+      "link": "https://news.republika.co.id/berita/tr0kb8430/kepala-bakom-sebut-peringatan-pocopoco-wapres-amran-sejalan-pemikiran-presiden-prabowo",
+      "summary": "JAKARTA — Kepala Badan Komunikasi Pemerintah (Bakom) RI Syahganda Nainggolan menyambut positif pernyataan Wakil Presiden RI Amran Sulaiman. Amran mengingatkan Indonesia jangan sampai menjadi negara 'poco-poco', yakni dua langkah...",
+      "image": "https://cdn.republika.co.id/uploads/images/detailnews/kepala-badan-komunikasi-pemerintah-bakom-ri-syahganda_270102200351-321.jpg",
+      "kanal": "Nasional News",
+      "source": "Republika",
+      "sourceHome": "https://www.republika.co.id",
+      "lang": "ID",
+      "art": "transportasi-publik",
+      "publishedAt": "2027-01-02T13:04:20.000Z"
+    },
+    {
+      "title": "7 Hal Tentang AS-Israel yang Kembali Serang Iran",
+      "link": "https://news.detik.com/internasional/d-8824431/7-hal-tentang-as-israel-yang-kembali-serang-iran",
+      "summary": "Serangan gabungan AS dan Israel menghantam Iran di awal tahun ini. Sedikitnya 13 orang tewas di wilayah Provinsi Fars, Iran bagian selatan.",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2027/01/02/serangan-baru-as-dan-israel-guncang-iran-khamenei-jadi-target-1798878256432_169.jpeg?w=360&q=90",
+      "kanal": "Detik",
+      "source": "Detik",
+      "sourceHome": "https://news.detik.com",
+      "lang": "ID",
+      "art": "transportasi-publik",
+      "publishedAt": "2027-01-02T13:04:13.000Z"
+    },
+    {
+      "title": "400 ribu kendaraan belum kembali ke Jakarta jelang puncak arus balik",
+      "link": "https://www.antaranews.com/berita/5947567/400-ribu-kendaraan-belum-kembali-ke-jakarta-jelang-puncak-arus-balik",
+      "summary": "Korps Lalu Lintas (Korlantas) Polri menyebut bahwa sebanyak 400 ribu kendaraan belum kembali ke Jakarta sampai dengan ...",
+      "image": "https://img.antaranews.com/cache/800x533/2027/01/02/1000100087.jpg",
+      "kanal": "Antara News",
+      "source": "Antara News",
+      "sourceHome": "https://www.antaranews.com",
+      "lang": "ID",
+      "art": "transportasi-publik",
+      "publishedAt": "2027-01-02T13:03:55.000Z"
+    },
+    {
+      "title": "RI Kecam Serangan AS-Israel, Dorong Isu Nuklir Iran Diselesaikan Lewat IAEA",
+      "link": "https://news.detik.com/berita/d-8824429/ri-kecam-serangan-as-israel-dorong-isu-nuklir-iran-diselesaikan-lewat-iaea",
+      "summary": "Kementerian Luar Negeri RI menyampaikan keprihatinan atas serangan AS dan Israel ke Iran. RI menyerukan penghentian kekerasan dan pentingnya diplomasi.",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2018/01/04/9b2cd403-724b-482d-8416-99749b9dc432_169.jpeg?w=360&q=90",
+      "kanal": "Detik",
+      "source": "Detik",
+      "sourceHome": "https://news.detik.com",
+      "lang": "ID",
+      "art": "transportasi-publik",
+      "publishedAt": "2027-01-02T13:02:30.000Z"
     },
     {
       "title": "RI Kecam AS dan Israel Serang Instalasi Nuklir Iran",
@@ -244,18 +340,6 @@
       "source": "CNN Indonesia Dunia",
       "sourceHome": "https://www.cnnindonesia.com/internasional",
       "lang": "ID",
-      "art": "dunia",
-      "publishedAt": "2027-01-02T13:01:24.000Z"
-    },
-    {
-      "title": "What sites have been targeted by the U.S., Israel and Iran?",
-      "link": "https://www.nytimes.com/2027/01/02/world/middleeast/iran-war-us-strikes-israel-targets.html",
-      "summary": "After a heavy U.S.-Israeli attack on Iran, Tehran said it launched retaliatory strikes on American military targets in the region. At least six countries reported incoming missile fire, and at least two U.S. embassies came under attack.",
-      "image": "https://static01.nyt.com/images/2027/02/01/multimedia/01iran-blog-targets-ghwv/01iran-blog-targets-ghwv-mediumSquareAt3X.jpg",
-      "kanal": "US and Israeli Attack on Iran (2026)",
-      "source": "The New York Times",
-      "sourceHome": "https://www.nytimes.com/section/world",
-      "lang": "EN",
       "art": "dunia",
       "publishedAt": "2027-01-02T13:01:24.000Z"
     },
@@ -296,18 +380,6 @@
       "publishedAt": "2027-01-02T13:00:00.000Z"
     },
     {
-      "title": "Trump restarts Iran war with massive strikes, says leader may have been killed",
-      "link": "https://www.channelnewsasia.com/world/us-israel-strikes-iran-leader-killed-6746776",
-      "summary": "Iran confirmed the deaths of senior figures, including the deputy head of its security council, Ali Bagheri Kani, and Saeed Jalili, a former chief nuclear negotiator.",
-      "image": "https://dam.mediacorp.sg/image/upload/s--MbUmtBeE--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/mediacorp/cna/image/2027/01/02/2027-01-02t121324z_1628621414_rc2ckpazk8xm_rtrmadp_3_iran-crisis-iraq.JPG?itok=HDF_JBmS",
-      "kanal": "World",
-      "source": "CNA",
-      "sourceHome": "https://www.channelnewsasia.com/asia",
-      "lang": "EN",
-      "art": "dunia",
-      "publishedAt": "2027-01-02T12:59:55.000Z"
-    },
-    {
       "title": "Dignity Kitchen appeals for help finding staff new jobs ahead of Hong Kong closure",
       "link": "https://www.scmp.com/news/hong-kong/society/article/3380130/dignity-kitchen-appeals-help-finding-staff-new-jobs-ahead-hong-kong-closure",
       "summary": "A Singapore-based social enterprise restaurant has announced it will close its Hong Kong branch at the end of this month, issuing an urgent appeal for employers to hire its 46 staff members, most of whom have disabilities. Announcing the January 31 closure on…",
@@ -318,6 +390,18 @@
       "lang": "EN",
       "art": "dunia",
       "publishedAt": "2027-01-02T12:59:38.000Z"
+    },
+    {
+      "title": "Trump restarts Iran war with massive strikes, says leader may have been killed",
+      "link": "https://www.channelnewsasia.com/world/us-israel-strikes-iran-leader-killed-6746776",
+      "summary": "Iran confirmed the deaths of senior figures, including the deputy head of its security council, Ali Bagheri Kani, and Saeed Jalili, a former chief nuclear negotiator.",
+      "image": "https://dam.mediacorp.sg/image/upload/s--3k3MQb__--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/mediacorp/cna/image/2027/01/02/2027-01-02t103033z_275118396_rc23kpahjofi_rtrmadp_3_iran-crisis.JPG?itok=_26Bsay3",
+      "kanal": "World",
+      "source": "CNA",
+      "sourceHome": "https://www.channelnewsasia.com/asia",
+      "lang": "EN",
+      "art": "dunia",
+      "publishedAt": "2027-01-02T12:59:00.000Z"
     },
     {
       "title": "U.S., Israel resume major attacks on Iran after 10 months of war",
@@ -335,7 +419,7 @@
       "title": "Media Israel Klaim Mojtaba Khamenei Tewas",
       "link": "https://www.cnbcindonesia.com/news/20270102195458-4-799236/media-israel-klaim-mojtaba-khamenei-tewas",
       "summary": "Pemimpin Tertinggi Iran, Mojtaba Khamenei, dilaporkan tewas dalam serangan AS-Israel. Namun, Iran membantah kabar tersebut. Simak perkembangan selanjutnya.",
-      "image": "https://awsimages.detik.net.id/visual/2026/03/13/pemimpin-tertinggi-iran-yang-baru-mojtaba-khamenei-putra-kedua-dari-mendiang-pemimpin-tertinggi-iran-ayatollah-ali-khamenei-me-1773404344321_169.jpeg?w=1200&q=90",
+      "image": "https://akcdn.detik.net.id/visual/2026/03/13/pemimpin-tertinggi-iran-yang-baru-mojtaba-khamenei-putra-kedua-dari-mendiang-pemimpin-tertinggi-iran-ayatollah-ali-khamenei-me-1773404344321_169.jpeg?w=1200&q=90",
       "kanal": "CNBC Indonesia",
       "source": "CNBC Indonesia",
       "sourceHome": "https://www.cnbcindonesia.com/news",
@@ -347,7 +431,7 @@
       "title": "Iran: US and Israel escalate war with major new strikes",
       "link": "https://www.france24.com/en/video/20270102-iran-us-and-israel-escalate-war-with-major-new-strikes",
       "summary": "At around 1.30am on Saturday, January 2, the United States and Israel launched a new wave of strikes against Iran, marking a major escalation after months of relative calm. The attacks hit at least 27 of Iran's 31 provinces. Iran's health ministry says nearly…",
-      "image": "",
+      "image": "https://s.france24.com/media/display/b5e2ded2-06ac-11f2-90d3-59ec80bf33d0/w:1024/p:16x9/EN-IRAN-V2-00-03-59-08-Immagine002.jpg",
       "kanal": "France 24",
       "source": "France 24",
       "sourceHome": "https://www.france24.com/en/",
@@ -392,18 +476,6 @@
       "publishedAt": "2027-01-02T12:53:09.000Z"
     },
     {
-      "title": "Ipswich Town resmi tunjuk Rafael Benitez sebagai pelatih baru",
-      "link": "https://www.antaranews.com/berita/5947563/ipswich-town-resmi-tunjuk-rafael-benitez-sebagai-pelatih-baru",
-      "summary": "Ipswich Town resmi menunjuk Rafael Benitez sebagai pelatih baru untuk menggantikan posisi pelatih sebelumnya, Gary ...",
-      "image": "https://img.antaranews.com/cache/800x533/2018/12/2018-12-26T162633Z_771671026_RC1B6E6D1D00_RTRMADP_3_SOCCER-ENGLAND-LIV-NEW.jpg",
-      "kanal": "Antara News",
-      "source": "Antara News",
-      "sourceHome": "https://www.antaranews.com",
-      "lang": "ID",
-      "art": "transportasi-publik",
-      "publishedAt": "2027-01-02T12:52:50.000Z"
-    },
-    {
       "title": "At least 97 people killed and hundreds wounded in joint US-Israel strikes on Iran, health ministry says – live",
       "link": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations",
       "summary": "<p>Iran claims Mojtaba Khamenei not dead, though no independent confirmation is available</p><ul><li><p><a href=\"https://www.theguardian.com/world/2027/jan/02/us-israel-airstrikes-missile-attacks-iran-donald-trump\">Full report: US-Israeli airstrikes provoke…",
@@ -416,18 +488,6 @@
       "publishedAt": "2027-01-02T12:52:34.000Z"
     },
     {
-      "title": "Pascakebakaran, PT FAM penuhi hak 256 pekerja terdampak PHK",
-      "link": "https://www.antaranews.com/berita/5947559/pascakebakaran-pt-fam-penuhi-hak-256-pekerja-terdampak-phk",
-      "summary": "PT Fonusa Agung Mulia (FAM) memastikan pemenuhan seluruh hak pekerja yang terdampak pemutusan hubungan kerja (PHK) ...",
-      "image": "https://img.antaranews.com/cache/800x533/2027/01/02/1001257134.jpg",
-      "kanal": "Antara News",
-      "source": "Antara News",
-      "sourceHome": "https://www.antaranews.com",
-      "lang": "ID",
-      "art": "transportasi-publik",
-      "publishedAt": "2027-01-02T12:52:18.000Z"
-    },
-    {
       "title": "Iran Says 97 Killed and 389 Injured in US-Israeli Strikes",
       "link": "https://en.tempo.co/read/2126760/iran-says-97-killed-and-389-injured-in-us-israeli-strikes",
       "summary": "Iran's Health Ministry reported 97 killed and 389 injured in US and Israeli airstrikes.",
@@ -438,6 +498,18 @@
       "lang": "ID",
       "art": "transportasi-publik",
       "publishedAt": "2027-01-02T12:51:53.000Z"
+    },
+    {
+      "title": "Politikus PDIP Minta Masyarakat Sekitar Pertambangan Disejahterakan",
+      "link": "https://nasional.sindonews.com/read/1789497/15/politikus-pdip-minta-masyarakat-sekitar-pertambangan-disejahterakan-1798891270",
+      "summary": "Anggota Komisi XII DPR RI dari PDIP Yulian Gunhar mendukung kebijakan pemerintah yang secara resmi memberlakukan Peraturan Menteri Keuangan (PMK) Nomor 95 Tahun 2026 pada 28 Desember 2026. Regulasi tersebut mengatur tambahan Penerimaan Negara Bukan Pajak…",
+      "image": "https://pict.sindonews.com/dyn/850/pena/news/2027/01/02/15/1789497/politikus-pdip-minta-masyarakat-sekitar-pertambangan-disejahterakan-gpz.JPG",
+      "kanal": "Nasional",
+      "source": "SINDOnews",
+      "sourceHome": "https://www.sindonews.com",
+      "lang": "ID",
+      "art": "transportasi-publik",
+      "publishedAt": "2027-01-02T12:51:48.000Z"
     },
     {
       "title": "Kemlu Pastikan Tak Ada Korban WNI Imbas Serangan AS ke Iran",
@@ -486,30 +558,6 @@
       "lang": "EN",
       "art": "dunia",
       "publishedAt": "2027-01-02T12:46:06.000Z"
-    },
-    {
-      "title": "Sempat Dirawat, Pemotor Ditabrak Delman Lawan Arah di Bogor Meninggal Dunia",
-      "link": "https://news.detik.com/berita/d-8824410/sempat-dirawat-pemotor-ditabrak-delman-lawan-arah-di-bogor-meninggal-dunia",
-      "summary": "Seorang pemotor di Bogor meninggal setelah ditabrak delman yang melawan arah. Korban sebelumnya dirawat akibat luka berat.",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2023/04/11/ilustrasi-kecelakaan_169.jpeg?w=360&q=90",
-      "kanal": "Detik",
-      "source": "Detik",
-      "sourceHome": "https://news.detik.com",
-      "lang": "ID",
-      "art": "transportasi-publik",
-      "publishedAt": "2027-01-02T12:43:12.000Z"
-    },
-    {
-      "title": "PMB Universitas Nusa Mandiri 2027: Syarat, Jadwal, dan Persiapan Masuk Kuliah",
-      "link": "https://news.republika.co.id/berita/tr0j5x425/pmb-universitas-nusa-mandiri-2027-syarat-jadwal-dan-persiapan-masuk-kuliah",
-      "summary": "JAKARTA — Liburan akhir tahun 2026 menjadi momentum ideal bagi lulusan SMA/SMK, mahasiswa tingkat akhir, maupun profesional untuk menentukan jurusan kuliah dan mendaftar di Universitas Nusa Mandiri (UNM) tanpa...",
-      "image": "https://cdn.republika.co.id/uploads/images/detailnews/_270102193533-623.png",
-      "kanal": "Pendidikan",
-      "source": "Republika",
-      "sourceHome": "https://www.republika.co.id",
-      "lang": "ID",
-      "art": "transportasi-publik",
-      "publishedAt": "2027-01-02T12:39:33.000Z"
     },
     {
       "title": "Rafael Benitez appointed relegation-threatened Ipswich Town’s new manager",
@@ -572,18 +620,6 @@
       "publishedAt": "2027-01-02T12:31:31.000Z"
     },
     {
-      "title": "Rusia-Ukraina Bertukar Tawanan Saat Gencatan Senjata Tahun Baru",
-      "link": "https://news.detik.com/bbc-world/d-8824405/rusia-ukraina-bertukar-tawanan-saat-gencatan-senjata-tahun-baru",
-      "summary": "Rusia dan Ukraina bertukar 700 tawanan perang pada hari pertama gencatan senjata Tahun Baru yang jatuh pada 30 Desember 2026 waktu setempat.",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2027/01/02/rusia-ukraina-bertukar-tawanan-saat-gencatan-senjata-tahun-baru-mereka-mulai-mengebom-lagi-ketika-berakhir-tidak-tahu-kapan-ak-1798893070102.png?w=360&q=90",
-      "kanal": "Detik",
-      "source": "Detik",
-      "sourceHome": "https://news.detik.com",
-      "lang": "ID",
-      "art": "transportasi-publik",
-      "publishedAt": "2027-01-02T12:31:10.000Z"
-    },
-    {
       "title": "Air spaces shut, flights diverted after US-Israel strikes on Iran",
       "link": "https://www.al-monitor.com/originals/2027/01/air-spaces-shut-flights-diverted-after-us-israel-strikes-iran",
       "summary": "<p>Renewed US-Israeli air strikes on Iran, and Tehran's retaliation, disrupted air travel on Saturday throughout the region and beyond.&nbsp;&nbsp;</p> <p>Here is a rundown of the impact on air travel.</p> <p>&nbsp;</p> <h2>- United Arab Emirates -</h2>…",
@@ -608,18 +644,6 @@
       "publishedAt": "2027-01-02T12:30:22.000Z"
     },
     {
-      "title": "2 Remaja Meninggal Terseret Arus saat Memancing di Bendungan Labandu",
-      "link": "https://www.cnnindonesia.com/nasional/20270102173435-20-1445513/2-remaja-meninggal-terseret-arus-saat-memancing-di-bendungan-labandu",
-      "summary": "Dua remaja diduga terpeleset dan terseret arus saat memancing di Sungai Bendungan Labandu, Kabupaten Barru, Sulawesi Selatan, ditemukan dalam kondisi meninggal.",
-      "image": "https://akcdn.detik.net.id/visual/2018/08/24/ca0b6319-3d8e-4930-997e-f25dd1479c26_169.jpeg?w=360&q=90",
-      "kanal": "CNN Indonesia",
-      "source": "CNN Indonesia",
-      "sourceHome": "https://www.cnnindonesia.com/nasional",
-      "lang": "ID",
-      "art": "transportasi-publik",
-      "publishedAt": "2027-01-02T12:30:08.000Z"
-    },
-    {
       "title": "Kemlu Ungkap Kondisi Terkini 261 WNI di Iran Pascaserangan Amerika-Israel",
       "link": "https://nasional.sindonews.com/read/1789491/15/kemlu-ungkap-kondisi-terkini-261-wni-di-iran-pascaserangan-amerika-israel-1798891272",
       "summary": "Kementerian Luar Negeri (Kemlu) memastikan sebanyak 261 Warga Negara Indonesia (WNI) berada di Iran di tengah meningkatnya eskalasi konflik menyusul serangan Amerika Serikat (AS) dan Israel ke sejumlah wilayah Iran pada Sabtu (2/1/2027).",
@@ -630,18 +654,6 @@
       "lang": "ID",
       "art": "transportasi-publik",
       "publishedAt": "2027-01-02T12:19:09.000Z"
-    },
-    {
-      "title": "Arus Balik Libur Tahun Baru 2027, 146 Ribu Kendaraan Kembali ke Jakarta",
-      "link": "https://daerah.sindonews.com/read/1789489/6/arus-balik-libur-tahun-baru-2027-146-ribu-kendaraan-kembali-ke-jakarta-1798891279",
-      "summary": "PT Jasa Marga (Persero) Tbk mencatat 146.962 kendaraan kembali ke Jakarta pada Jumat (1/1/2027) masa liburan Tahun Baru 2027. Angka tersebut merupakan akumulasi arus lalu lintas (lalin) dari empat Gerbang Tol (GT) Utama yaitu GT Cikampek Utama (dari arah…",
-      "image": "https://pict.sindonews.com/dyn/850/pena/news/2027/01/02/6/1789489/arus-balik-libur-tahun-baru-2027-146-ribu-kendaraan-kembali-ke-jakarta-ytk.jpg",
-      "kanal": "Daerah",
-      "source": "SINDOnews",
-      "sourceHome": "https://www.sindonews.com",
-      "lang": "ID",
-      "art": "transportasi-publik",
-      "publishedAt": "2027-01-02T12:17:51.000Z"
     },
     {
       "title": "Chinese nationals top foreign resident permits in Kalimantan",
@@ -659,7 +671,7 @@
       "title": "Pencari Kerja Bisa Naik MRT-LRT Gratis, Ini Caranya",
       "link": "https://www.cnbcindonesia.com/news/20270102125015-4-799185/pencari-kerja-bisa-naik-mrt-lrt-gratis-ini-caranya",
       "summary": "Pemprov DKI Jakarta memperluas fasilitas transportasi umum gratis untuk 21 golongan mulai 1 Januari 2027, termasuk pencari kerja dan korban bencana.",
-      "image": "https://awsimages.detik.net.id/visual/2026/06/22/calon-penumpang-saat-menaiki-ke-menaiki-kereta-mrt-moda-raya-terpadu-di-stasiun-mrt-blok-m-jakarta-senin-2262026-1782120108499_169.jpeg?w=1200&q=90",
+      "image": "https://akcdn.detik.net.id/visual/2026/06/22/calon-penumpang-saat-menaiki-ke-menaiki-kereta-mrt-moda-raya-terpadu-di-stasiun-mrt-blok-m-jakarta-senin-2262026-1782120108499_169.jpeg?w=1200&q=90",
       "kanal": "CNBC Indonesia",
       "source": "CNBC Indonesia",
       "sourceHome": "https://www.cnbcindonesia.com/news",
@@ -788,22 +800,10 @@
       "publishedAt": "2027-01-02T12:00:00.000Z"
     },
     {
-      "title": "Georgina Rodriguez jets through winter, from New York to Riyadh",
-      "link": "https://www.arabnews.com/lifestyle/georgina-rodriguez-jets-through-winter-from-new-york-to-riyadh-3018556",
-      "summary": "DUBAI: Argentine model Georgina Rodriguez has spent a busy winter jetting between countries, with appearances in New York and Dubai before she started the new year in Riyadh. The Riyadh-based star, who is married to Portuguese footballer Cristiano Ronaldo,…",
-      "image": "https://assets.maestronewsroom.com/media/30f6532d-717b-4366-9158-9c455299fcd9/1798890813860-7246ed27b692150d.png",
-      "kanal": "Lifestyle",
-      "source": "Arab News",
-      "sourceHome": "https://www.arabnews.com",
-      "lang": "EN",
-      "art": "dunia",
-      "publishedAt": "2027-01-02T11:58:54.000Z"
-    },
-    {
       "title": "BTN Buka KPR Subsidi Kelas Menengah Tanggung di Januari 2027",
       "link": "https://www.cnbcindonesia.com/market/20270102185055-17-799234/btn-buka-kpr-subsidi-kelas-menengah-tanggung-di-januari-2027",
       "summary": "BTN siapkan KPR bersubsidi berpenghasilan tanggung pada Januari 2027, dengan suku bunga tetap dan tenor hingga 30 tahun.",
-      "image": "https://awsimages.detik.net.id/visual/2020/02/17/0aaf0d40-7fef-425e-bf93-2e8e3ef0bc6d_169.jpeg?w=1200&q=90",
+      "image": "https://akcdn.detik.net.id/visual/2020/02/17/0aaf0d40-7fef-425e-bf93-2e8e3ef0bc6d_169.jpeg?w=1200&q=90",
       "kanal": "CNBC Indonesia Market",
       "source": "CNBC Indonesia Market",
       "sourceHome": "https://www.cnbcindonesia.com/market",
@@ -863,7 +863,7 @@
       "title": "147 Ribu Kendaraan Pulang Ke Jakarta, Puncak Arus Balik Besok",
       "link": "https://www.cnbcindonesia.com/market/20270102175753-17-799225/147-ribu-kendaraan-pulang-ke-jakarta-puncak-arus-balik-besok",
       "summary": "Jasa Marga mencatat 146.962 kendaraan masuk Jakarta pada 1 Januari 2027. Puncak arus balik diprediksi terjadi 3 Januari.",
-      "image": "https://awsimages.detik.net.id/visual/2026/03/23/awas-3-tanggal-ini-jadi-puncak-arus-balik-2026-1774252394278_169.png?w=1200&q=90",
+      "image": "https://akcdn.detik.net.id/visual/2026/03/23/awas-3-tanggal-ini-jadi-puncak-arus-balik-2026-1774252394278_169.png?w=1200&q=90",
       "kanal": "CNBC Indonesia Market",
       "source": "CNBC Indonesia Market",
       "sourceHome": "https://www.cnbcindonesia.com/market",

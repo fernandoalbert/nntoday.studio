@@ -337,11 +337,6 @@ const homeRows = homePicks.map((item, idx) => {
               </article>`;
 }).join("\n");
 
-const homeBlock = homePicks.length ? `
-            <div class="feed-home">
-${homeRows}
-            </div>` : homeRows;
-
 
 const hero = items.find(i => i.image) || items[0] || null;
 const heroImg = hero && hero.image ? hero.image : "assets/img/dunia.jpg";
@@ -374,6 +369,40 @@ const roundupBody = [
   sectionHtml("Bisnis & Ekonomi", "Bisnis", bisnis),
   sectionHtml("Teknologi", "Teknologi", tekno),
 ].join("\n");
+const leadSummary = hero && hero.summary ? escapeHtml(hero.summary) : "Berita penting Indonesia dan dunia hari ini, dirangkum dari sumber resmi.";
+const leadTitle = "Rangkuman Berita Hari Ini";
+const leadDek = escapeHtml((indo[0] && indo[0].title) || (items[0] && items[0].title) || "Kabar Terkini");
+const leadImg = heroImg.startsWith("http") ? heroImg : heroImg;
+const leadImgAttr = heroImg.startsWith("http") ? ' referrerpolicy="no-referrer"' : "";
+const homeBlock = `
+            <article class="lead" style="margin-bottom:28px;">
+              <a class="lead-img" href="artikel/rangkuman-hari-ini.html" aria-hidden="true" tabindex="-1">
+                <img src="${escapeHtml(leadImg)}" alt="Foto berita hari ini" width="1280" height="720" loading="eager"${leadImgAttr} onerror="this.onerror=null;this.src='assets/img/dunia.jpg';">
+              </a>
+              <div class="lead-body">
+                <span class="kicker">Rangkuman Harian</span>
+                <h2><a href="artikel/rangkuman-hari-ini.html">${leadTitle}</a></h2>
+                <p><strong>Topik utama:</strong> ${leadDek}. ${leadSummary}</p>
+                <div class="meta">
+                  <strong>Redaksi NN Today</strong><span class="sep"></span>
+                  <span>${escapeHtml(updatedLabel)}</span><span class="sep"></span>
+                  <span>${items.length} berita dari ${sources.length} sumber</span>
+                </div>
+                <p style="margin-top:14px;"><a class="feed-link" href="artikel/rangkuman-hari-ini.html" style="font-weight:700;">Baca rangkuman lengkap
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M7 17 17 7M9 7h8v8"/></svg>
+                </a></p>
+              </div>
+            </article>
+            <div class="sec-head" style="margin-top:10px;">
+              <h2 class="sec-title">Berita Terkini Lainnya</h2>
+              <a class="sec-more" href="dunia.html">Semua berita terkini
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+              </a>
+            </div>
+            <div class="feed-home">
+${homeRows}
+            </div>`;
+
 
 const roundupImg = heroImg.startsWith("http") ? heroImg : "../" + heroImg;
 const roundupPage = `<!doctype html>
