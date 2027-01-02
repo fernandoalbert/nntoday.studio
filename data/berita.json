@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T13:10:34.520Z",
+  "updatedAt": "2027-01-02T13:13:41.185Z",
   "sources": [
     {
       "source": "iNews.id",
@@ -224,6 +224,42 @@
   ],
   "items": [
     {
+      "title": "What is the 'Mother of All Bombs' that US forces dropped on Iran?",
+      "link": "https://www.euronews.com/2027/01/02/what-is-the-mother-of-all-bombs-that-us-forces-dropped-on-iran",
+      "summary": "The US is thought to have used the 21,000-lb bomb just once before, in a 2017 strike on a cave complex in Afghanistan.",
+      "image": "",
+      "kanal": "Euronews",
+      "source": "Euronews",
+      "sourceHome": "https://www.euronews.com/news",
+      "lang": "EN",
+      "art": "dunia",
+      "publishedAt": "2027-01-02T13:12:51.000Z"
+    },
+    {
+      "title": "BMKG Records 2,810 Earthquakes Across Papua in 2026",
+      "link": "https://en.tempo.co/read/2126761/bmkg-records-2810-earthquakes-across-papua-in-2026",
+      "summary": "BMKG recorded 2,810 earthquakes across Papua, Highland Papua, and South Papua from January to December 2026.",
+      "image": "",
+      "kanal": "Tempo",
+      "source": "Tempo",
+      "sourceHome": "https://www.tempo.co",
+      "lang": "ID",
+      "art": "transportasi-publik",
+      "publishedAt": "2027-01-02T13:11:47.000Z"
+    },
+    {
+      "title": "Geger Sungai Kini Jadi Hamparan Pasir, Muncul Pulau-Tumbuh Rumput",
+      "link": "https://www.cnbcindonesia.com/news/20261231193455-7-798956/geger-sungai-kini-jadi-hamparan-pasir-muncul-pulau-tumbuh-rumput",
+      "summary": "Gambar udara memperlihatkan hamparan pasir yang muncul di permukaan Sungai Vistula. Berita foto ini menjadi salah satu yang terpopuler di 2026.",
+      "image": "https://awsimages.detik.net.id/visual/2026/08/05/tampilan-dari-drone-memperlihatkan-gosong-pasir-yang-muncul-di-permukaan-sungai-vistula-dekat-jozefowdi-pinggiran-warsawa-pola-1785897303805_169.jpeg?w=1200&q=90",
+      "kanal": "CNBC Indonesia",
+      "source": "CNBC Indonesia",
+      "sourceHome": "https://www.cnbcindonesia.com/news",
+      "lang": "ID",
+      "art": "umkm-digital",
+      "publishedAt": "2027-01-02T13:10:40.000Z"
+    },
+    {
       "title": "Hezbollah condemns ‘Israeli-American aggression’ against Iran",
       "link": "https://www.arabnews.com/middle-east/hezbollah-condemns-israeli-american-aggression-against-iran-3018576",
       "summary": "BEIRUT: Lebanon’s Hezbollah condemned on Saturday what it called “barbaric Israeli-American aggression” against its chief backer Iran, with which it expressed its “full solidarity.” The group said it “stood alongside” Tehran, which it backed in the first…",
@@ -234,6 +270,30 @@
       "lang": "EN",
       "art": "dunia",
       "publishedAt": "2027-01-02T13:09:58.000Z"
+    },
+    {
+      "title": "Live Updates: Iran Fires Missiles Across Middle East in Retaliation for U.S.-Israeli Strikes",
+      "link": "https://www.nytimes.com/live/2027/01/02/world/iran-war-trump-strikes",
+      "summary": "The massive U.S.-Israeli assault plunged the region back into uncertainty without a clear end game. President Trump has yet to clearly define his war aims, other than telling The New York Times that he wanted “victory.”",
+      "image": "https://static01.nyt.com/images/2027/01/02/multimedia/02iran-blog-promo-7am-ET-vfqc/02iran-blog-promo-7am-ET-vfqc-mediumSquareAt3X.jpg",
+      "kanal": "The New York Times",
+      "source": "The New York Times",
+      "sourceHome": "https://www.nytimes.com/section/world",
+      "lang": "EN",
+      "art": "dunia",
+      "publishedAt": "2027-01-02T13:09:07.000Z"
+    },
+    {
+      "title": "At least 97 people killed and hundreds wounded in joint US-Israel strikes on Iran, health ministry says – live",
+      "link": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations",
+      "summary": "<p>Iran claims Mojtaba Khamenei not dead, though no independent confirmation is available</p><ul><li><p><a href=\"https://www.theguardian.com/world/2027/jan/02/us-israel-airstrikes-missile-attacks-iran-donald-trump\">Full report: US-Israeli airstrikes provoke…",
+      "image": "https://i.guim.co.uk/img/media/b677732b4d6b93f15b281201fa5d374950d0d836/0_0_2118_1696/master/2118.jpg?width=140&quality=85&auto=format&fit=max&s=23220ef399aae713c8e81b2883d5c830",
+      "kanal": "US-Israel war on Iran",
+      "source": "The Guardian",
+      "sourceHome": "https://www.theguardian.com/world",
+      "lang": "EN",
+      "art": "dunia",
+      "publishedAt": "2027-01-02T13:08:57.000Z"
     },
     {
       "title": "Pencarian 14 Korban Banjir di Parimo Nihil, Operasi SAR Dilanjut Besok",
@@ -248,18 +308,6 @@
       "publishedAt": "2027-01-02T13:08:00.000Z"
     },
     {
-      "title": "Live Updates: Iran Fires Missiles Across Middle East in Retaliation for U.S.-Israeli Strikes",
-      "link": "https://www.nytimes.com/live/2027/01/02/world/iran-war-trump-strikes",
-      "summary": "The massive U.S.-Israeli assault plunged the region back into uncertainty without a clear end game. President Trump has yet to clearly define his war aims, other than telling The New York Times that he wanted “victory.”",
-      "image": "https://static01.nyt.com/images/2027/01/02/multimedia/02iran-blog-promo-7am-ET-vfqc/02iran-blog-promo-7am-ET-vfqc-mediumSquareAt3X.jpg",
-      "kanal": "The New York Times",
-      "source": "The New York Times",
-      "sourceHome": "https://www.nytimes.com/section/world",
-      "lang": "EN",
-      "art": "dunia",
-      "publishedAt": "2027-01-02T13:07:57.000Z"
-    },
-    {
       "title": "Why Some Seoul Nightclubs Won’t Let You in if You’re Over 29",
       "link": "https://www.nytimes.com/2027/01/02/world/asia/seoul-korea-hongdae-nightclubs-age-limit.html",
       "summary": "Unofficial restrictions at clubs in Seoul cater to Gen Z revelers by keeping millennials out. They reflect gentrification and South Korean social norms.",
@@ -270,6 +318,18 @@
       "lang": "EN",
       "art": "dunia",
       "publishedAt": "2027-01-02T13:06:19.000Z"
+    },
+    {
+      "title": "Trump to hold news conference on renewed attacks on Iran",
+      "link": "https://www.npr.org/2027/01/02/nx-s1-6099132/trump-iran-attacks-news-conference",
+      "summary": "President Trump says he had a \"duty to act\" after the U.S. and Israel launched a wave of strikes that put the region on high alert and drew criticism from incoming Democratic leadership in Congress.",
+      "image": "",
+      "kanal": "NPR",
+      "source": "NPR",
+      "sourceHome": "https://www.npr.org",
+      "lang": "EN",
+      "art": "dunia",
+      "publishedAt": "2027-01-02T13:06:16.000Z"
     },
     {
       "title": "Gubernur Maluku ajak pemuda teladani patriotisme M.C Tijahahu",
@@ -296,18 +356,6 @@
       "publishedAt": "2027-01-02T13:04:20.000Z"
     },
     {
-      "title": "7 Hal Tentang AS-Israel yang Kembali Serang Iran",
-      "link": "https://news.detik.com/internasional/d-8824431/7-hal-tentang-as-israel-yang-kembali-serang-iran",
-      "summary": "Serangan gabungan AS dan Israel menghantam Iran di awal tahun ini. Sedikitnya 13 orang tewas di wilayah Provinsi Fars, Iran bagian selatan.",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2027/01/02/serangan-baru-as-dan-israel-guncang-iran-khamenei-jadi-target-1798878256432_169.jpeg?w=360&q=90",
-      "kanal": "Detik",
-      "source": "Detik",
-      "sourceHome": "https://news.detik.com",
-      "lang": "ID",
-      "art": "transportasi-publik",
-      "publishedAt": "2027-01-02T13:04:13.000Z"
-    },
-    {
       "title": "400 ribu kendaraan belum kembali ke Jakarta jelang puncak arus balik",
       "link": "https://www.antaranews.com/berita/5947567/400-ribu-kendaraan-belum-kembali-ke-jakarta-jelang-puncak-arus-balik",
       "summary": "Korps Lalu Lintas (Korlantas) Polri menyebut bahwa sebanyak 400 ribu kendaraan belum kembali ke Jakarta sampai dengan ...",
@@ -320,18 +368,6 @@
       "publishedAt": "2027-01-02T13:03:55.000Z"
     },
     {
-      "title": "RI Kecam Serangan AS-Israel, Dorong Isu Nuklir Iran Diselesaikan Lewat IAEA",
-      "link": "https://news.detik.com/berita/d-8824429/ri-kecam-serangan-as-israel-dorong-isu-nuklir-iran-diselesaikan-lewat-iaea",
-      "summary": "Kementerian Luar Negeri RI menyampaikan keprihatinan atas serangan AS dan Israel ke Iran. RI menyerukan penghentian kekerasan dan pentingnya diplomasi.",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2018/01/04/9b2cd403-724b-482d-8416-99749b9dc432_169.jpeg?w=360&q=90",
-      "kanal": "Detik",
-      "source": "Detik",
-      "sourceHome": "https://news.detik.com",
-      "lang": "ID",
-      "art": "transportasi-publik",
-      "publishedAt": "2027-01-02T13:02:30.000Z"
-    },
-    {
       "title": "RI Kecam AS dan Israel Serang Instalasi Nuklir Iran",
       "link": "https://www.cnnindonesia.com/internasional/20270102195300-106-1445530/ri-kecam-as-israel-serang-instalasi-nuklir-iran",
       "summary": "RI mengecam serangan yang dilancarkan AS dan Israel ke instalasi nuklir Iran karena bisa menimbulkan bahaya bagi warga dan lingkungan.",
@@ -342,6 +378,18 @@
       "lang": "ID",
       "art": "dunia",
       "publishedAt": "2027-01-02T13:01:24.000Z"
+    },
+    {
+      "title": "Bank of England faces biggest credibility test among G7 central banks, former officials warn",
+      "link": "https://www.theguardian.com/business/2027/jan/02/bank-of-england-g7-inflation",
+      "summary": "<p>Four ex-policymakers voice concerns over UK’s record on tackling inflation amid forecasts it could reach 5% next year</p><ul><li><p><a…",
+      "image": "https://i.guim.co.uk/img/media/1de633a37f63706bfa1bf28ef313ee24ceddf3a2/279_0_4874_3900/master/4874.jpg?width=140&quality=85&auto=format&fit=max&s=72861cb753cdd5acef17fb4b5cb05d41",
+      "kanal": "Bank of England",
+      "source": "The Guardian",
+      "sourceHome": "https://www.theguardian.com/world",
+      "lang": "EN",
+      "art": "dunia",
+      "publishedAt": "2027-01-02T13:00:48.000Z"
     },
     {
       "title": "Alat Masak Promo Mulai Rp70 Ribuan di Transmart, Cuma Berlaku Besok",
@@ -419,7 +467,7 @@
       "title": "Media Israel Klaim Mojtaba Khamenei Tewas",
       "link": "https://www.cnbcindonesia.com/news/20270102195458-4-799236/media-israel-klaim-mojtaba-khamenei-tewas",
       "summary": "Pemimpin Tertinggi Iran, Mojtaba Khamenei, dilaporkan tewas dalam serangan AS-Israel. Namun, Iran membantah kabar tersebut. Simak perkembangan selanjutnya.",
-      "image": "https://akcdn.detik.net.id/visual/2026/03/13/pemimpin-tertinggi-iran-yang-baru-mojtaba-khamenei-putra-kedua-dari-mendiang-pemimpin-tertinggi-iran-ayatollah-ali-khamenei-me-1773404344321_169.jpeg?w=1200&q=90",
+      "image": "https://awsimages.detik.net.id/visual/2026/03/13/pemimpin-tertinggi-iran-yang-baru-mojtaba-khamenei-putra-kedua-dari-mendiang-pemimpin-tertinggi-iran-ayatollah-ali-khamenei-me-1773404344321_169.jpeg?w=1200&q=90",
       "kanal": "CNBC Indonesia",
       "source": "CNBC Indonesia",
       "sourceHome": "https://www.cnbcindonesia.com/news",
@@ -474,18 +522,6 @@
       "lang": "EN",
       "art": "dunia",
       "publishedAt": "2027-01-02T12:53:09.000Z"
-    },
-    {
-      "title": "At least 97 people killed and hundreds wounded in joint US-Israel strikes on Iran, health ministry says – live",
-      "link": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations",
-      "summary": "<p>Iran claims Mojtaba Khamenei not dead, though no independent confirmation is available</p><ul><li><p><a href=\"https://www.theguardian.com/world/2027/jan/02/us-israel-airstrikes-missile-attacks-iran-donald-trump\">Full report: US-Israeli airstrikes provoke…",
-      "image": "https://i.guim.co.uk/img/media/b677732b4d6b93f15b281201fa5d374950d0d836/0_0_2118_1696/master/2118.jpg?width=140&quality=85&auto=format&fit=max&s=23220ef399aae713c8e81b2883d5c830",
-      "kanal": "US-Israel war on Iran",
-      "source": "The Guardian",
-      "sourceHome": "https://www.theguardian.com/world",
-      "lang": "EN",
-      "art": "dunia",
-      "publishedAt": "2027-01-02T12:52:34.000Z"
     },
     {
       "title": "Iran Says 97 Killed and 389 Injured in US-Israeli Strikes",
@@ -548,18 +584,6 @@
       "publishedAt": "2027-01-02T12:46:30.000Z"
     },
     {
-      "title": "Burnham urged Trump to consider ‘alternatives’ to Iran attacks in call",
-      "link": "https://www.theguardian.com/politics/2027/jan/02/burnham-urged-trump-to-consider-alternatives-to-iran-attacks-in-call",
-      "summary": "<p>British leader reiterated need for ‘meaningful diplomacy’ and ‘restraint’ in call with US president, No 10 says</p><ul><li><p><a href=\"https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations\">US and…",
-      "image": "https://i.guim.co.uk/img/media/94c2c64f8450bdd4d19bd704f1864a165b279cc4/401_0_4007_3205/master/4007.jpg?width=140&quality=85&auto=format&fit=max&s=d252852bfae1bd6848ce73a4e8fd56c5",
-      "kanal": "US-Israel war on Iran",
-      "source": "The Guardian",
-      "sourceHome": "https://www.theguardian.com/world",
-      "lang": "EN",
-      "art": "dunia",
-      "publishedAt": "2027-01-02T12:46:06.000Z"
-    },
-    {
       "title": "Rafael Benitez appointed relegation-threatened Ipswich Town’s new manager",
       "link": "https://www.aljazeera.com/sports/2027/1/2/rafael-benitez-ipswich-town-new-manager-relegation-premier-league?traffic_source=rss",
       "summary": "Ex-Real Madrid boss Benitez will be tasked with navigating Ipswich out of the Premier League relegation zone.",
@@ -570,18 +594,6 @@
       "lang": "EN",
       "art": "dunia",
       "publishedAt": "2027-01-02T12:39:03.000Z"
-    },
-    {
-      "title": "Taiwan's Vice President Visits Austria Amid China Tensions",
-      "link": "https://en.tempo.co/read/2126759/taiwans-vice-president-visits-austria-amid-china-tensions",
-      "summary": "Vice President Hsiao Bi-khim described the trip as \"cultural diplomacy\" after she returned to Taipei on Saturday.",
-      "image": "",
-      "kanal": "Tempo",
-      "source": "Tempo",
-      "sourceHome": "https://www.tempo.co",
-      "lang": "ID",
-      "art": "transportasi-publik",
-      "publishedAt": "2027-01-02T12:37:20.000Z"
     },
     {
       "title": "Trump says ‘easier to defeat Iran than do a deal’ – but what would it take?",
@@ -668,18 +680,6 @@
       "publishedAt": "2027-01-02T12:17:31.000Z"
     },
     {
-      "title": "Pencari Kerja Bisa Naik MRT-LRT Gratis, Ini Caranya",
-      "link": "https://www.cnbcindonesia.com/news/20270102125015-4-799185/pencari-kerja-bisa-naik-mrt-lrt-gratis-ini-caranya",
-      "summary": "Pemprov DKI Jakarta memperluas fasilitas transportasi umum gratis untuk 21 golongan mulai 1 Januari 2027, termasuk pencari kerja dan korban bencana.",
-      "image": "https://akcdn.detik.net.id/visual/2026/06/22/calon-penumpang-saat-menaiki-ke-menaiki-kereta-mrt-moda-raya-terpadu-di-stasiun-mrt-blok-m-jakarta-senin-2262026-1782120108499_169.jpeg?w=1200&q=90",
-      "kanal": "CNBC Indonesia",
-      "source": "CNBC Indonesia",
-      "sourceHome": "https://www.cnbcindonesia.com/news",
-      "lang": "ID",
-      "art": "umkm-digital",
-      "publishedAt": "2027-01-02T12:15:15.000Z"
-    },
-    {
       "title": "What is the ‘mother of all bombs’? US unleashes massive weapon over Iranian island",
       "link": "https://www.scmp.com/news/china/military/article/3380128/what-mother-all-bombs-us-unleashes-massive-weapon-over-iranian-island",
       "summary": "The US dropped the most powerful non-nuclear bomb in its arsenal – a nearly 10-tonne bomb nicknamed the “mother of all bombs”, or Moab – on an Iranian island in a fresh wave of strikes against Iran on Friday. A mushroom cloud rose from the target after the…",
@@ -752,18 +752,6 @@
       "publishedAt": "2027-01-02T12:02:29.000Z"
     },
     {
-      "title": "Iraq counts dead and wounded as US-Israeli strikes hit Karbala religious sites",
-      "link": "https://www.euronews.com/video/2027/01/02/iraq-counts-dead-and-wounded-as-us-israeli-strikes-hit-karbala-religious-sites",
-      "summary": "On Saturday 2 January 2027, rescue workers cleared rubble from damaged buildings and a destroyed Shia religious centre in Karbala following strikes amid renewed US-Israeli attacks on Iran. Across Iraq, strikes killed at least 28 people and wounded around 120,…",
-      "image": "",
-      "kanal": "Euronews",
-      "source": "Euronews",
-      "sourceHome": "https://www.euronews.com/news",
-      "lang": "EN",
-      "art": "dunia",
-      "publishedAt": "2027-01-02T12:01:26.000Z"
-    },
-    {
       "title": "Where the New Congress Members Stand on Clean Energy",
       "link": "https://time.com/article/2027/01/02/new-congress-democrats-climate-clean-energy/",
       "summary": "With many moderate Democrats taking office, a Democratic-controlled Congress might not pass the kind of ambitious climate policy many might expect.",
@@ -791,7 +779,7 @@
       "title": "Dunia Lumpuh: Microsoft, Meta, Mekari, hingga Biznet Gantian Down",
       "link": "https://www.cnbcindonesia.com/tech/20270101211537-37-799131/dunia-lumpuh-microsoft-meta-mekari-hingga-biznet-gantian-down",
       "summary": "Sejumlah layanan komputer global mengalami gangguan akibat serangan malware, termasuk Microsoft, Mekari, dan Biznet Gio Cloud. Simak detailnya di sini.",
-      "image": "https://awsimages.detik.net.id/visual/2026/11/04/deretan-lemari-pembeku-kosong-di-sebuah-toko-yang-mengalami-gangguan-akibat-serangan-siberyang-menyebabkan-sejumlah-lemari-pem-1793783046268_169.jpeg?w=1200&q=90",
+      "image": "https://akcdn.detik.net.id/visual/2026/11/04/deretan-lemari-pembeku-kosong-di-sebuah-toko-yang-mengalami-gangguan-akibat-serangan-siberyang-menyebabkan-sejumlah-lemari-pem-1793783046268_169.jpeg?w=1200&q=90",
       "kanal": "CNBC Indonesia Tech",
       "source": "CNBC Indonesia Tech",
       "sourceHome": "https://www.cnbcindonesia.com/tech",
@@ -839,7 +827,7 @@
       "title": "Bumi Dekati Matahari Besok, BMKG Ungkap Dampaknya ke Indonesia",
       "link": "https://www.cnbcindonesia.com/tech/20270102122141-37-799184/bumi-dekati-matahari-besok-bmkg-ungkap-dampaknya-ke-indonesia",
       "summary": "Fenomena Perihelion terjadi pada 3 Januari 2027, saat Bumi terdekat dengan Matahari. BMKG memastikan tidak ada dampak cuaca ekstrem.",
-      "image": "https://awsimages.detik.net.id/visual/2021/12/20/britain-christmas-lights_169.jpeg?w=1200&q=90",
+      "image": "https://akcdn.detik.net.id/visual/2021/12/20/britain-christmas-lights_169.jpeg?w=1200&q=90",
       "kanal": "CNBC Indonesia Tech",
       "source": "CNBC Indonesia Tech",
       "sourceHome": "https://www.cnbcindonesia.com/tech",
@@ -918,6 +906,18 @@
       "lang": "EN",
       "art": "dunia",
       "publishedAt": "2027-01-02T10:57:00.000Z"
+    },
+    {
+      "title": "Taiwan's vice president visits Austria amid China tensions",
+      "link": "https://www.dw.com/en/taiwan-s-vice-president-visits-austria-amid-china-tensions/a-80334913?maca=en-rss-en-all-1573-rdf",
+      "summary": "Vice President Hsiao Bi-khim described the trip as \"cultural diplomacy\" after she returned to Taipei on Saturday. Beijing often reacts sharply to any meetings between Taiwanese leaders and foreign officials.",
+      "image": "",
+      "kanal": "DW",
+      "source": "DW",
+      "sourceHome": "https://www.dw.com/en/",
+      "lang": "EN",
+      "art": "dunia",
+      "publishedAt": "2027-01-02T10:51:00.000Z"
     },
     {
       "title": "Mengenal sejarah panjang revolusi Kuba yang mengubah dunia",
