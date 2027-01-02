@@ -342,6 +342,92 @@ const homeBlock = homePicks.length ? `
 ${homeRows}
             </div>` : homeRows;
 
+
+const hero = items.find(i => i.image) || items[0] || null;
+const heroImg = hero && hero.image ? hero.image : "assets/img/dunia.jpg";
+const heroRef = hero && hero.image ? ' referrerpolicy="no-referrer"' : "";
+const heroCredit = hero && hero.image
+  ? '<span>Foto pratinjau: <a href="' + escapeHtml(hero.link) + '" target="_blank" rel="noopener noreferrer nofollow">' + escapeHtml(hero.source) + '</a> (via RSS)</span>'
+  : '<span>Foto: <a href="https://commons.wikimedia.org/wiki/File:The_Earth_seen_from_Apollo_17.jpg" target="_blank" rel="noopener">NASA</a> · Public domain</span>';
+
+function sectionHtml(title, kicker, list) {
+  if (!list.length) return "";
+  const lis = list.map(it => {
+    const sum = it.summary ? '<p>' + escapeHtml(it.summary) + '</p>' : "";
+    return '<article class="roundup-item">'
+      + '<div class="feed-top"><span class="source-badge">' + escapeHtml(it.source) + '</span><time class="feed-time" datetime="' + escapeHtml(it.publishedAt) + '">' + escapeHtml(formatDate(it.publishedAt)) + '</time></div>'
+      + '<h3><a href="' + escapeHtml(it.link) + '" target="_blank" rel="noopener noreferrer nofollow">' + escapeHtml(it.title) + '</a></h3>'
+      + sum
+      + '<p class="roundup-source">Sumber: <a href="' + escapeHtml(it.link) + '" target="_blank" rel="noopener noreferrer nofollow">' + escapeHtml(it.source) + '</a> · <a href="' + escapeHtml(it.link) + '" target="_blank" rel="noopener noreferrer nofollow">Baca selengkapnya</a></p>'
+      + '</article>';
+  }).join("\n");
+  return '<section class="roundup-sec"><span class="kicker">' + kicker + '</span><h2>' + title + '</h2>' + lis + '</section>';
+}
+
+const indo = items.filter(i => i.lang === "ID").slice(0, 6);
+const world = items.filter(i => i.lang === "EN").slice(0, 6);
+const bisnis = items.filter(i => i.art === "umkm-digital").slice(0, 4);
+const tekno = items.filter(i => i.art === "ai-ruang-kerja").slice(0, 4);
+const roundupBody = [
+  sectionHtml("Indonesia", "Nasional", indo),
+  sectionHtml("Dunia", "Internasional", world),
+  sectionHtml("Bisnis & Ekonomi", "Bisnis", bisnis),
+  sectionHtml("Teknologi", "Teknologi", tekno),
+].join("\n");
+
+const roundupImg = heroImg.startsWith("http") ? heroImg : "../" + heroImg;
+const roundupPage = `<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rangkuman Berita Hari Ini - NN Today</title>
+  <meta name="description" content="Rangkuman berita terkini Indonesia dan dunia dari sumber resmi, diperbarui otomatis setiap hari oleh NN Today.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23c62828'/%3E%3Ctext x='32' y='42' font-family='Georgia,serif' font-size='26' font-weight='bold' fill='white' text-anchor='middle'%3ENN%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/style.css">
+</head>
+<body data-base="../">
+  <a class="skip" href="#konten">Lewati ke konten</a>
+  <div class="topbar"><div class="wrap topbar-in">
+    <div class="topbar-left"><span class="live"><i></i> Live</span><span class="dot"></span><span>${escapeHtml(updatedLabel)}</span><span class="dot"></span><span>Jakarta, Indonesia</span></div>
+    <div class="topbar-right"><a href="../tentang.html">Tentang</a><a href="../kontak.html">Kontak</a></div>
+  </div></div>
+  <header class="masthead"><div class="wrap masthead-in">
+    <button class="nav-toggle" aria-label="Buka menu" aria-expanded="false" aria-controls="mainnav"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+    <a class="brand" href="../index.html" aria-label="NN Today - Beranda"><span class="brand-mark">NN</span><span class="brand-text"><strong>NN Today</strong><small>Kabar hari ini, jernih</small></span></a>
+  </div>
+  <nav class="mainnav" id="mainnav" aria-label="Navigasi utama"><div class="wrap mainnav-in">
+    <a href="../index.html">Beranda</a><a href="../dunia.html">Terkini</a><a href="../kategori.html?kategori=nasional">Nasional</a><a href="../kategori.html?kategori=bisnis">Bisnis</a><a href="../kategori.html?kategori=teknologi">Teknologi</a><a href="../kategori.html?kategori=olahraga">Olahraga</a><a href="../kategori.html?kategori=hiburan">Hiburan</a><a href="../kategori.html?kategori=gaya">Gaya Hidup</a>
+  </div></nav></header>
+  <main id="konten" class="page"><div class="wrap">
+    <nav class="breadcrumb" aria-label="Breadcrumb"><a href="../index.html">Beranda</a><span class="sep">/</span><a href="../dunia.html">Terkini</a><span class="sep">/</span><span>Rangkuman Hari Ini</span></nav>
+    <header class="article-head">
+      <span class="kicker">Rangkuman Harian</span>
+      <h1>Rangkuman Berita Hari Ini</h1>
+      <p class="dek">Berita penting Indonesia dan dunia yang kami rangkum dari sumber resmi. Diperbarui otomatis setiap hari, dengan tautan ke sumber asli untuk membaca laporan lengkap.</p>
+      <div class="meta"><strong>Redaksi NN Today</strong><span class="sep"></span><span>${escapeHtml(updatedLabel)}</span><span class="sep"></span><span>${items.length} berita · ${sources.length} sumber</span></div>
+    </header>
+    <figure class="article-cover">
+      <img class="article-cover-img" src="${escapeHtml(roundupImg)}" alt="Foto berita terkini" width="1280" height="720" loading="eager"${heroRef}>
+      <figcaption class="cover-caption">${heroCredit}<span>Rangkuman otomatis NN Today</span></figcaption>
+    </figure>
+    <article class="article-body">
+      <p>Berikut rangkuman berita pilihan hari ini. NN Today merangkum judul dan inti berita dari media resmi yang menyediakan RSS/API terbuka; untuk laporan lengkap, silakan buka sumber aslinya.</p>
+      ${roundupBody}
+      <div class="feed-note" style="margin-top:28px;">
+        <p><strong>Tentang rangkuman ini.</strong> Rangkuman dibuat otomatis dari judul dan ringkasan RSS sumber resmi. Hak cipta isi dan gambar tetap milik masing-masing penerbit. Tautan mengarah ke artikel asli.</p>
+        <p><strong>Sumber:</strong> ${sourceLinks}</p>
+      </div>
+    </article>
+  </div></main>
+  <footer class="footer"><div class="wrap"><div class="footer-bottom"><span>&copy; <span data-year>2026</span> NN Today.</span><nav aria-label="Tautan footer"><a href="../tentang.html">Tentang</a><a href="../kontak.html">Kontak</a></nav></div></div></footer>
+  <script src="../assets/app.js"></script>
+</body>
+</html>`;
+
 const page = `<!doctype html>
 <html lang="id">
 <head>
@@ -497,6 +583,9 @@ await writeFile(resolve(root, "data", "berita.json"), JSON.stringify({
   items: items.map(({ timestamp, ...item }) => item),
 }, null, 2) + "\n", "utf8");
 await writeFile(resolve(root, "dunia.html"), page, "utf8");
+await mkdir(resolve(root, "artikel"), { recursive: true });
+await writeFile(resolve(root, "artikel", "rangkuman-hari-ini.html"), roundupPage, "utf8");
+console.log("Rangkuman harian diperbarui -> artikel/rangkuman-hari-ini.html");
 
 // Perbarui blok "Berita Terkini" di beranda bila penandanya tersedia.
 try {

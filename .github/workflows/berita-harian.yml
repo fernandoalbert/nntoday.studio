@@ -36,12 +36,12 @@ jobs:
         run: |
           git config user.name "NN Today Bot"
           git config user.email "bot@nntoday.studio"
-          git add dunia.html data/berita.json index.html
+          git add dunia.html data/berita.json index.html artikel/rangkuman-hari-ini.html sitemap.xml
           if git diff --cached --quiet; then
             echo "Tidak ada perubahan."
             echo "changed=false" >> "$GITHUB_OUTPUT"
           else
-            git commit -m "chore: perbarui berita dunia $(date -u +'%Y-%m-%d')"
+            git commit -m "chore: perbarui berita harian $(date -u +'%Y-%m-%d')"
             git push
             echo "changed=true" >> "$GITHUB_OUTPUT"
           fi

@@ -1488,3 +1488,14 @@ button { font: inherit; cursor: pointer; }
 .feed-home .feed-link { display:inline-flex; align-items:center; gap:8px; }
 @media (max-width: 980px) { .feed-home { grid-template-columns: 1fr; gap: 10px; } .feed-lead { padding-bottom: 18px; border-bottom: 1px solid var(--line); } }
 @media (max-width: 720px) { .feed-mini { grid-template-columns: 92px 1fr; } .feed-mini .thumb img { width:92px; height:72px; } }
+
+/* Rangkuman harian */
+.roundup-sec { margin: 28px 0 8px; padding-top: 18px; border-top: 1px solid var(--line); }
+.roundup-sec h2 { margin: 6px 0 14px; font-size: 1.5rem; }
+.roundup-item { padding: 14px 0; border-bottom: 1px solid var(--line); }
+.roundup-item h3 { margin: 6px 0 8px; font-size: 1.15rem; line-height: 1.35; }
+.roundup-item h3 a { color: inherit; text-decoration: none; }
+.roundup-item h3 a:hover { color: var(--accent); }
+.roundup-item p { margin: 0 0 8px; color: var(--muted); }
+.roundup-source { font-size: 0.9rem; }
+.roundup-source a { color: var(--accent); font-weight: 600; }

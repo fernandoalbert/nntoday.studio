@@ -66,4 +66,9 @@
     <lastmod>2026-12-19</lastmod>
     <priority>0.7</priority>
   </url>
+  <url>
+    <loc>https://nntoday.studio/artikel/rangkuman-hari-ini.html</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
 </urlset>
