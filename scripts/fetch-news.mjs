@@ -626,6 +626,8 @@ try {
   const endAt = indexHtml.indexOf(end);
   if (startAt !== -1 && endAt > startAt) {
     indexHtml = indexHtml.slice(0, startAt + start.length) + "\n" + homeBlock + "\n              " + indexHtml.slice(endAt);
+    // perbarui tanggal topbar index
+    indexHtml = indexHtml.replace(/(<span class="live"><i><\/i> Live<\/span>\s*<span class="dot"><\/span>\s*<span>)([^<]+)(<\/span>)/, "$1" + updatedLabel.split(",")[0] + "$3");
     await writeFile(indexPath, indexHtml, "utf8");
     console.log("Beranda diperbarui dengan 5 berita terkini.");
   }

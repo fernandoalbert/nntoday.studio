@@ -178,6 +178,18 @@
     });
   });
 
+  /* ---------- Topbar date (auto, local visitor time) ---------- */
+  (function () {
+    var el = document.querySelector(".topbar-left span:nth-child(3)");
+    if (!el) { return; }
+    try {
+      var d = new Date();
+      var hari = ["Minggu","Senin","Selasa","Rabu","Kamis","Jumat","Sabtu"][d.getDay()];
+      var bulan = ["Januari","Februari","Maret","April","Mei","Juni","Juli","Agustus","September","Oktober","November","Desember"][d.getMonth()];
+      el.textContent = hari + ", " + d.getDate() + " " + bulan + " " + d.getFullYear();
+    } catch (e) {}
+  })();
+
   /* ---------- Year ---------- */
   Array.prototype.forEach.call(document.querySelectorAll("[data-year]"), function (el) {
     el.textContent = new Date().getFullYear();
