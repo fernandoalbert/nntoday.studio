@@ -616,6 +616,18 @@ await mkdir(resolve(root, "artikel"), { recursive: true });
 await writeFile(resolve(root, "artikel", "rangkuman-hari-ini.html"), roundupPage, "utf8");
 console.log("Rangkuman harian diperbarui -> artikel/rangkuman-hari-ini.html");
 
+function updateTicker(html, items) {
+  const tStart = "<!-- TICKER:START -->";
+  const tEnd = "<!-- TICKER:END -->";
+  const a = html.indexOf(tStart);
+  const b = html.indexOf(tEnd);
+  if (a === -1 || b <= a) {
+    return html;
+  }
+  const links = items.slice(0, 8).map((it) => '<a href="' + escapeHtml(it.link) + '" target="_blank" rel="noopener noreferrer nofollow">' + escapeHtml(it.title) + '</a>').join("");
+  return html.slice(0, a + tStart.length) + "\n          <div class=\"ticker-move\">" + links + "</div>\n          " + html.slice(b);
+}
+
 // Perbarui blok "Berita Terkini" di beranda bila penandanya tersedia.
 try {
   const indexPath = resolve(root, "index.html");
@@ -627,7 +639,9 @@ try {
   if (startAt !== -1 && endAt > startAt) {
     indexHtml = indexHtml.slice(0, startAt + start.length) + "\n" + homeBlock + "\n              " + indexHtml.slice(endAt);
     // perbarui tanggal topbar index
-    indexHtml = indexHtml.replace(/(<span class="live"><i><\/i> Live<\/span>\s*<span class="dot"><\/span>\s*<span>)([^<]+)(<\/span>)/, "$1" + updatedLabel.split(",")[0] + "$3");
+    const topbarDate = new Intl.DateTimeFormat("id-ID", { weekday: "long", day: "numeric", month: "long", year: "numeric", timeZone: "Asia/Jakarta" }).format(new Date(updatedAt));
+    indexHtml = indexHtml.replace(/(<span class="live"><i><\/i> Live<\/span>\s*<span class="dot"><\/span>\s*<span>)([^<]+)(<\/span>)/, "$1" + topbarDate + "$3");
+    indexHtml = updateTicker(indexHtml, items);
     await writeFile(indexPath, indexHtml, "utf8");
     console.log("Beranda diperbarui dengan 5 berita terkini.");
   }
